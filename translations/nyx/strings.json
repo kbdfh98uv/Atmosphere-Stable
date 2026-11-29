@@ -488,6 +488,61 @@
           "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_BATTERY_FULL\" Battery Info\", NULL);",
           "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_BATTERY_FULL\" Info. bateria\", NULL);",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lb_desc, \"#FFDD00 Failed to init eMMC!#\");",
+          "new": "lv_label_set_text(lb_desc, \"#FFDD00 Error al iniciar eMMC!#\");",
+          "count": 3
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#C7EA46 SD Vendor/Reserved Data#\\nPlease wait..\");",
+          "new": "lv_mbox_set_text(mbox, \"#C7EA46 Datos fabricante/reservados SD#\\nPlease wait..\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lb_desc, \"#FFDD00 Failed to init SD!#\");",
+          "new": "lv_label_set_text(lb_desc, \"#FFDD00 Error al iniciar SD!#\");",
+          "count": 2
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#C7EA46 SD Vendor/Reserved Data#\");",
+          "new": "lv_mbox_set_text(mbox, \"#C7EA46 Datos fabricante/reservados SD#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"Vendor ID:\\n\"\n\t\t\"Model:\\n\"\n\t\t\"Prod Rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Month/Year:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Cmd Classes:\\n\"\n\t\t\"Max Bus Rate:\\n\"\n\t\t\"Current Rate:\\n\"\n\t\t\"Enhanced Area:\\n\"\n\t\t\"Write Cache:\\n\\n\"\n\t\t\"Maintenance:\\n\"\n\t\t\"Estimated Life:\\n\"\n\t\t\"Reserved Used:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"Rev. producto:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Vel. bus max.:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Area mejorada:\\n\"\n\t\t\"Cache escritura:\\n\\n\"\n\t\t\"Mantenimiento:\\n\"\n\t\t\"Vida estimada:\\n\"\n\t\t\"Reserva usada:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"Vendor ID:\\n\"\n\t\t\"Model:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Month/Year:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Card-Specific Data#\\n\"\n\t\t\"Cmd Classes:\\n\"\n\t\t\"Capacity:\\n\"\n\t\t\"Capacity (LBA):\\n\"\n\t\t\"Bus Width:\\n\"\n\t\t\"Current Rate:\\n\"\n\t\t\"Max Bus Speed:\\n\"\n\t\t\"Speed Class:\\n\"\n\t\t\"UHS Classes:\\n\"\n\t\t\"Write Protect:\\n\"\n\t\t\"Vendor Info:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Datos de tarjeta#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Capacidad:\\n\"\n\t\t\"Capacidad (LBA):\\n\"\n\t\t\"Ancho bus:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Vel. bus max.:\\n\"\n\t\t\"Clase velocidad:\\n\"\n\t\t\"Clases UHS:\\n\"\n\t\t\"Prot. escritura:\\n\"\n\t\t\"Info fabricante:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF Fuel Gauge IC Info:#\\n\"\n\t\t\"Capacity now:\\n\"\n\t\t\"Capacity full:\\n\"\n\t\t\"Capacity (design):\\n\"\n\t\t\"Current now:\\n\"\n\t\t\"Current average:\\n\"\n\t\t\"Voltage now:\\n\"\n\t\t\"Voltage open-circuit:\\n\"\n\t\t\"Min voltage reached:\\n\"\n\t\t\"Max voltage reached:\\n\"\n\t\t\"Empty voltage:\\n\"\n\t\t\"Battery temp:\\n\\n\"\n\t\t\"#00DDFF PMIC IC Info:#\\n\"\n\t\t\"Main PMIC:\\n\\n\"\n\t\t\"CPU/GPU PMIC:\\n\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF Medidor de bateria:#\\n\"\n\t\t\"Capacidad actual:\\n\"\n\t\t\"Capacidad total:\\n\"\n\t\t\"Capacidad nominal:\\n\"\n\t\t\"Corriente actual:\\n\"\n\t\t\"Corriente media:\\n\"\n\t\t\"Voltaje actual:\\n\"\n\t\t\"Voltaje circuito abierto:\\n\"\n\t\t\"Voltaje min. alcanzado:\\n\"\n\t\t\"Voltaje max. alcanzado:\\n\"\n\t\t\"Voltaje de descarga:\\n\"\n\t\t\"Temp. bateria:\\n\\n\"\n\t\t\"#00DDFF Info del PMIC:#\\n\"\n\t\t\"PMIC principal:\\n\\n\"\n\t\t\"CPU/GPU PMIC:\\n\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Battery Charger IC Info:#\\n\"\n\t\t\"Input current limit:\\n\"\n\t\t\"System voltage limit:\\n\"\n\t\t\"Charge current limit:\\n\"\n\t\t\"Charge voltage limit:\\n\"\n\t\t\"Charge status:\\n\"\n\t\t\"Temperature status:\\n\\n\"\n\t\t\"#00DDFF USB-PD IC Info:#\\n\"\n\t\t\"Connection status:\\n\"\n\t\t\"Input Wattage Limit:\\n\"\n\t\t\"USB-PD Profiles:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Info del cargador:#\\n\"\n\t\t\"Limite corriente entrada:\\n\"\n\t\t\"Limite voltaje sistema:\\n\"\n\t\t\"Limite corriente carga:\\n\"\n\t\t\"Limite voltaje carga:\\n\"\n\t\t\"Estado de carga:\\n\"\n\t\t\"Estado temperatura:\\n\\n\"\n\t\t\"#00DDFF Info USB-PD:#\\n\"\n\t\t\"Estado conexion:\\n\"\n\t\t\"Limite potencia entrada:\\n\"\n\t\t\"Perfiles USB-PD:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt5,\n\t\t\"View info about the eMMC or microSD and their partition list.\\n\"\n\t\t\"Additionally you can benchmark read speeds.\");",
+          "new": "lv_label_set_static_text(label_txt5,\n\t\t\"Consulta info de eMMC o microSD y sus particiones.\\n\"\n\t\t\"Tambien puedes medir la velocidad de lectura.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt6,\n\t\t\"View battery and battery charger related info.\\n\"\n\t\t\"Additionally you can dump battery charger's registers.\\n\");",
+          "new": "lv_label_set_static_text(label_txt6,\n\t\t\"Consulta informacion de la bateria y su cargador.\\n\"\n\t\t\"Tambien puedes extraer los registros del cargador.\\n\");",
+          "count": 1
         }
       ]
     },

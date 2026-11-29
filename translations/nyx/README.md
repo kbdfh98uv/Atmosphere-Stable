@@ -39,3 +39,7 @@ Se añaden 68 ocurrencias de cambios en títulos de ventana y botones de diálog
 ## Fase 8 — instrucciones y rechazo de acciones desconocidas
 
 CI de fase 7 en verde: https://github.com/kbdfh98uv/Atmosphere-Stable/actions/runs/46295659523. Se incorporan 30 llamadas de presentación multilínea, revisadas sobre la fuente oficial y contrastadas con el ZIP ESP (mensajes de batería, SD, eMMC, configuración y ayudas). Se preservan argumentos, escapes, formatos y marcadores de color. Total: 236 sustituciones, incluida la regla funcional de selección eMMC. El selector ahora distingue ambas etiquetas explícitamente y rechaza cualquier otra en lugar de asumir restauración. No se considera validación de hardware; no usar binarios previos para eMMC. No se han añadido tildes, no se modifica el renderizador.
+
+## Fase 9 — diagnóstico de hardware
+
+Se traducen 62 cadenas de presentación dentro de 14 llamadas en gui_info.c, preservando el orden de etiquetas y saltos de línea, formatos, colores y unidades. Total acumulado: 250 sustituciones de reglas (un bloque puede contener varias cadenas). No se modifican registros, claves ni cálculos de diagnóstico. Los textos son todavía ASCII y deben comprobarse visualmente por posibles recortes. CI previo de fase 8: https://github.com/kbdfh98uv/Atmosphere-Stable/actions/runs/46296040052.
