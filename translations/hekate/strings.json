@@ -1,0 +1,454 @@
+{
+  "source_repository": "CTCaer/hekate",
+  "source_commit": "8e1392df4569ac501a115867056b13c361429e9e",
+  "translation_reference": {
+    "repository": "LopezTutoriales/Hekate-ESP",
+    "commit": "e3b4fbdab79d4ee57d9eff6325d19958c1b41107"
+  },
+  "status": "experimental-ascii",
+  "files": [
+    {
+      "path": "bootloader/main.c",
+      "sha256": "35dc23144eca7516db884dd609b3a2fc86df7667dd391034ddcd320e5c9fb1bf",
+      "rules": [
+        {
+          "old": "EPRINTFARGS(\"Payload file is missing!\\n(%s)\", path);",
+          "new": "EPRINTFARGS(\"No se encuentra el payload!\\n(%s)\", path);",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"Payload is too big!\");",
+          "new": "EPRINTF(\"Payload demasiado grande!\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"Failed to launch payload!\");",
+          "new": "EPRINTF(\"Error al iniciar el payload!\");",
+          "count": 1
+        },
+        {
+          "old": "ments[0].caption = \"Back\";",
+          "new": "ments[0].caption = \"Volver\";",
+          "count": 3
+        },
+        {
+          "old": "menu_t menu = { ments, \"Choose a payload\", 0, 0 };",
+          "new": "menu_t menu = { ments, \"Elige un payload\", 0, 0 };",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"No payloads found.\");",
+          "new": "EPRINTF(\"No hay payloads.\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"No .ini files in bootloader/ini!\");",
+          "new": "EPRINTF(\"No hay archivos .ini en bootloader/ini!\");",
+          "count": 1
+        },
+        {
+          "old": "ments, \"Launch ini entries\", 0, 0",
+          "new": "ments, \"Iniciar entradas ini\", 0, 0",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"emupath is wrong!\");",
+          "new": "EPRINTF(\"Ruta emupath incorrecta!\");",
+          "count": 3
+        },
+        {
+          "old": "EPRINTF(\"No extra configs found.\");",
+          "new": "EPRINTF(\"No hay configuraciones adicionales.\");",
+          "count": 1
+        },
+        {
+          "old": "ments[3].caption = \"More configs...\";",
+          "new": "ments[3].caption = \"Otras configuraciones...\";",
+          "count": 1
+        },
+        {
+          "old": "ments[sec_idx].caption = \"No main configs found...\";",
+          "new": "ments[sec_idx].caption = \"No hay configuraciones principales...\";",
+          "count": 1
+        },
+        {
+          "old": "ments, \"Launch configurations\", 0, 0",
+          "new": "ments, \"Configuraciones de arranque\", 0, 0",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"\\nPress any key...\\n\");",
+          "new": "gfx_printf(\"\\nPulsa cualquier tecla...\\n\");",
+          "count": 2
+        },
+        {
+          "old": "WPRINTF(\"Old Nyx GUI found! There will be dragons!\\n\");",
+          "new": "WPRINTF(\"Nyx antiguo detectado! Puede haber errores!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"\\nUpdate bootloader folder!\\n\\n\");",
+          "new": "WPRINTF(\"\\nActualiza la carpeta bootloader!\\n\\n\");",
+          "count": 2
+        },
+        {
+          "old": "WPRINTF(\"Press any key...\");",
+          "new": "WPRINTF(\"Pulsa cualquier tecla...\");",
+          "count": 2
+        },
+        {
+          "old": "WPRINTF(\"Failed to init or mount SD!\\n\");",
+          "new": "WPRINTF(\"Error al iniciar o montar la SD!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"Missing LP0 (sleep) lib!\\n\");",
+          "new": "WPRINTF(\"Falta la biblioteca LP0 (suspension)!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"Missing Minerva lib!\\n\");",
+          "new": "WPRINTF(\"Falta la biblioteca Minerva!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTFARGS(\"hekate exception occurred (LR %08X):\\n\", *excp_lr);",
+          "new": "WPRINTFARGS(\"Excepcion de Hekate (LR %08X):\\n\", *excp_lr);",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"Hang detected in LP0/Minerva!\");",
+          "new": "WPRINTF(\"Bloqueo detectado en LP0/Minerva!\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"L4T Kernel panic occurred!\\n\");",
+          "new": "WPRINTF(\"Fallo critico del kernel L4T!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"PSTORE saved to L4T_panic.bin\");",
+          "new": "WPRINTF(\"PSTORE guardado en L4T_panic.bin\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"Log saved to L4T_panic.txt\");",
+          "new": "WPRINTF(\"Registro guardado en L4T_panic.txt\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"HOS panic occurred!\\n\");",
+          "new": "WPRINTF(\"Fallo critico de HOS!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"Fuses\", print_fuseinfo),",
+          "new": "MDEF_HANDLER(\"Fusibles\", print_fuseinfo),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_CAPTION(\"-- Storage Info --\", TXT_CLR_CYAN_L),",
+          "new": "MDEF_CAPTION(\"-- Almacenamiento --\", TXT_CLR_CYAN_L),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"SD Card\", print_sdcard_info),",
+          "new": "MDEF_HANDLER(\"Tarjeta SD\", print_sdcard_info),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"Battery\", print_battery_info),",
+          "new": "MDEF_HANDLER(\"Bateria\", print_battery_info),",
+          "count": 1
+        },
+        {
+          "old": "menu_t menu_cinfo = { ment_cinfo, \"Console Info\", 0, 0 };",
+          "new": "menu_t menu_cinfo = { ment_cinfo, \"Info. consola\", 0, 0 };",
+          "count": 1
+        },
+        {
+          "old": "MDEF_CAPTION(\"-------- Other -------\", TXT_CLR_WARNING),",
+          "new": "MDEF_CAPTION(\"-------- Otros -------\", TXT_CLR_WARNING),",
+          "count": 1
+        },
+        {
+          "old": "menu_t menu_tools = { ment_tools, \"Tools\", 0, 0 };",
+          "new": "menu_t menu_tools = { ment_tools, \"Herramientas\", 0, 0 };",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"Launch\", _launch_config),",
+          "new": "MDEF_HANDLER(\"Iniciar\", _launch_config),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_MENU(\"Tools\",        &menu_tools),",
+          "new": "MDEF_MENU(\"Herramientas\",        &menu_tools),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_MENU(\"Console info\", &menu_cinfo),",
+          "new": "MDEF_MENU(\"Info. consola\", &menu_cinfo),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"Reload\", _ipl_reload),",
+          "new": "MDEF_HANDLER(\"Recargar\", _ipl_reload),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"Load Nyx\", launch_nyx),",
+          "new": "MDEF_HANDLER(\"Cargar Nyx\", launch_nyx),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER_EX(\"Reboot (OFW)\", &STATE_REBOOT_BYPASS_FUSES, power_set_state_ex),",
+          "new": "MDEF_HANDLER_EX(\"Reiniciar (OFW)\", &STATE_REBOOT_BYPASS_FUSES, power_set_state_ex),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER_EX(\"Reboot (RCM)\", &STATE_REBOOT_RCM,          power_set_state_ex),",
+          "new": "MDEF_HANDLER_EX(\"Reiniciar (RCM)\", &STATE_REBOOT_RCM,          power_set_state_ex),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER_EX(\"Power off\",    &STATE_POWER_OFF,           power_set_state_ex),",
+          "new": "MDEF_HANDLER_EX(\"Apagar\",    &STATE_POWER_OFF,           power_set_state_ex),",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"About\", _about),",
+          "new": "MDEF_HANDLER(\"Acerca de\", _about),",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/frontend/fe_tools.c",
+      "sha256": "d4654c8d128d6cdbd718eaea2b16fd5889c33a17dbc74a71ee18b5505ac38532",
+      "rules": [
+        {
+          "old": "gfx_printf(\"%kAutoRCM mode enabled!%k\",  TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kAutoRCM activado!%k\",  TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%kAutoRCM mode disabled!%k\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kAutoRCM desactivado!%k\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"\\n\\nPress any key...\\n\");",
+          "new": "gfx_printf(\"\\n\\nPulsa cualquier tecla...\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"This device is RCM patched and the\\nfunction is disabled to avoid BRICKS!\\n\");",
+          "new": "WPRINTF(\"El RCM de esta consola esta parcheado y la\\nfuncion se desactiva para evitar DANOS!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"Failed to init eMMC.\");",
+          "new": "EPRINTF(\"Error al iniciar eMMC.\");",
+          "count": 1
+        },
+        {
+          "old": "ments[0].caption = \"Back\";",
+          "new": "ments[0].caption = \"Volver\";",
+          "count": 1
+        },
+        {
+          "old": "ments[2].caption = \"Status: Disabled!\";",
+          "new": "ments[2].caption = \"Estado: Desactivado!\";",
+          "count": 1
+        },
+        {
+          "old": "ments[4].caption = \"Enable AutoRCM\";",
+          "new": "ments[4].caption = \"Activar AutoRCM\";",
+          "count": 1
+        },
+        {
+          "old": "ments[2].caption = \"Status: Enabled!\";",
+          "new": "ments[2].caption = \"Estado: Activado!\";",
+          "count": 1
+        },
+        {
+          "old": "ments[4].caption = \"Disable AutoRCM\";",
+          "new": "ments[4].caption = \"Desactivar AutoRCM\";",
+          "count": 1
+        },
+        {
+          "old": "menu_t menu = {ments, \"This corrupts BOOT0!\", 0, 0};",
+          "new": "menu_t menu = {ments, \"Esto corrompe BOOT0!\", 0, 0};",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/frontend/fe_info.c",
+      "sha256": "1366d2e6011b3f8910175a59906d30048161d0e7ec3a247b326a0df0654a93d3",
+      "rules": [
+        {
+          "old": "EPRINTF(\"Failed to init eMMC.\");",
+          "new": "EPRINTF(\"Error al iniciar eMMC.\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"Unknown CSD structure.\");",
+          "new": "EPRINTF(\"Estructura CSD desconocida.\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_puts(\"Acquiring FAT volume info...\\n\\n\");",
+          "new": "gfx_puts(\"Leyendo informacion del volumen FAT...\\n\\n\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"Failed to init SD card.\");",
+          "new": "EPRINTF(\"Error al iniciar la tarjeta SD.\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"Make sure that it is inserted.\");",
+          "new": "EPRINTF(\"Comprueba que este insertada.\");",
+          "count": 1
+        },
+        {
+          "old": "EPRINTF(\"SD Card Reader is not properly seated!\");",
+          "new": "EPRINTF(\"Lector SD mal conectado!\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%kFuel Gauge Info:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kMedidor de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Capacity now:           %3d%\\n\", value >> 8);",
+          "new": "gfx_printf(\"Capacidad actual:           %3d%\\n\", value >> 8);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Capacity now:           %4d mAh\\n\", value);",
+          "new": "gfx_printf(\"Capacidad actual:           %4d mAh\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Capacity full:          %4d mAh\\n\", value);",
+          "new": "gfx_printf(\"Capacidad total:          %4d mAh\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Capacity (design):      %4d mAh\\n\", value);",
+          "new": "gfx_printf(\"Capacidad nominal:      %4d mAh\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Current now:            %d mA\\n\", value / 1000);",
+          "new": "gfx_printf(\"Corriente actual:            %d mA\\n\", value / 1000);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Current average:        %d mA\\n\", value / 1000);",
+          "new": "gfx_printf(\"Corriente media:        %d mA\\n\", value / 1000);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Voltage now:            %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje actual:            %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Voltage open-circuit:   %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje circuito abierto:   %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Min voltage reached:    %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje min. alcanzado:    %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Max voltage reached:    %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje max. alcanzado:    %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Empty voltage (design): %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje descarga nominal: %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Battery temperature:    %d.%d oC\\n\", value / 10,",
+          "new": "gfx_printf(\"Temperatura bateria:    %d.%d oC\\n\", value / 10,",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%k\\n\\nBattery Charger Info:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%k\\n\\nInfo. cargador de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Input current limit:  %4d mA\\n\", value);",
+          "new": "gfx_printf(\"Limite corriente entrada:  %4d mA\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"System voltage limit: %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Limite voltaje sistema: %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Charge current limit: %4d mA\\n\", value);",
+          "new": "gfx_printf(\"Limite corriente carga: %4d mA\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Charge voltage limit: %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Limite voltaje carga: %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Charge status:        \");",
+          "new": "gfx_printf(\"Estado de carga:        \");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Not charging\\n\");",
+          "new": "gfx_printf(\"Sin cargar\\n\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Pre-charging\\n\");",
+          "new": "gfx_printf(\"Precarga\\n\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Fast charging\\n\");",
+          "new": "gfx_printf(\"Carga rapida\\n\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Charge terminated\\n\");",
+          "new": "gfx_printf(\"Carga finalizada\\n\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Unknown (%d)\\n\", value);",
+          "new": "gfx_printf(\"Desconocido (%d)\\n\", value);",
+          "count": 2
+        },
+        {
+          "old": "gfx_printf(\"Temperature status:   \");",
+          "new": "gfx_printf(\"Estado temperatura:   \");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%k\\n\\nBattery Fuel Gauge Registers:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%k\\n\\nRegistros medidor de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
