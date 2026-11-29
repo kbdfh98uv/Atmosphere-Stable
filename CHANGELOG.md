@@ -26,3 +26,10 @@ Pendiente: traducción total y cumplimiento de licencias. La configuración prob
 - Configuración ensayada: variante acentuada con identidad gráfica del commit `897007d7fa21f2876d238325b24f03e0cc169cf8`, CI `46309074643`. El ensamblado local en Windows verificó 98 archivos, sin diferencias.
 - El modelo de consola, versión del firmware y hashes individuales del ensayo no fueron aportados; la aprobación se limita a la configuración probada y no abarca todas las revisiones ni operaciones de escritura o restauración.
 - Se registra la solicitud de publicación y fusión del mantenedor. La localización integral y los 22 registros de cumplimiento público pendientes mantienen `release_ready: false`.
+
+## Revisiones adicionales (sin publicar)
+
+- Traducciones y diagnósticos: Hekate 167 y Nyx 475 sustituciones base; inventario de llamadas de presentación para revisión.
+- Conservación exacta de evidencias de licencia en Windows y pruebas CI específicas.
+- 51 rutas de avisos principales y 11 rutas de avisos de SDL/GLFW preservadas; auditoría de redistribución aún abierta.
+- Se conserva la aprobación física del commit 897007d; la revisión de textos posterior requiere nueva comprobación de la variante modificada.

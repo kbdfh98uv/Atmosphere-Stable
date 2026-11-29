@@ -361,6 +361,8 @@ jobs:
           python3 scripts/experiment_nyx_font.py accented-source
           git -C accented-source add -N .
           git -C accented-source diff --check
+      - name: Inventariar llamadas de presentación pendientes de revisión
+        run: python3 scripts/localization_inventory.py accented-source localization-inventory.json
       - name: Probar renderizador Hekate real en memoria
         run: |
           for sign in signed unsigned; do
@@ -370,6 +372,7 @@ jobs:
       - name: Guardar fuentes correspondientes antes de compilar
         run: |
           mkdir -p accented-kit
+          cp localization-inventory.json accented-kit/
           git -C accented-source diff > accented-kit/localization.patch
           tar --exclude=.git -czf accented-kit/source.tar.gz -C accented-source .
           cp accented-source/LICENSE accented-kit/LICENSE
@@ -405,7 +408,7 @@ jobs:
           cat accented-kit/verification.json
           python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["branded"]' "$stage/STABLE-INVENTORY.json"
           cp "$stage/STABLE-INVENTORY.json" accented-kit/
-          (cd accented-kit && sha256sum *.bin source.tar.gz localization.patch STABLE-INVENTORY.json verification.json > SHA256SUMS && sha256sum -c SHA256SUMS)
+          (cd accented-kit && sha256sum *.bin source.tar.gz localization.patch STABLE-INVENTORY.json verification.json localization-inventory.json > SHA256SUMS && sha256sum -c SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
           name: hekate-nyx-es-accented-validation
@@ -466,6 +469,7 @@ jobs:
           cp stable/release-readiness.json final-report/
           python3 scripts/source_provenance.py > final-report/source-provenance-summary.json
           cp -r stable/source-provenance final-report/source-provenance
+          cp evidence/accented/localization-inventory.json final-report/
           cp -r evidence/profiles final-report/
           mkdir -p final-report/combined final-report/accented
           cp evidence/combined/{STABLE-INVENTORY.json,verification.json,distribution-commit.txt} final-report/combined/

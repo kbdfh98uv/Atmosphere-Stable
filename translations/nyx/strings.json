@@ -492,6 +492,24 @@
           "new": "strcat(txt_buf, \"#FFDD00 Descon. pkg1 version!#\");",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Touchpad\");",
+          "new": "strcat(txt_buf, \"Panel\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 USB Mass Storage#\\n\\n#C7EA46 Device:# \");",
+          "new": "s_printf(txt_buf, \"#FF8000 USB almac.#\\n\\n#C7EA46 Equipo:# \");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_static_text(label_btn, SYMBOL_KEYBOARD\"  Touchpad\");",
+          "new": "lv_label_set_static_text(label_btn, SYMBOL_KEYBOARD\"  Panel\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -829,6 +847,36 @@
         {
           "old": "s_printf(txt_buf + strlen(txt_buf), \"#FFBA00 Idx Name                            Size     Offset    Sectors#\\n\");",
           "new": "s_printf(txt_buf + strlen(txt_buf), \"#FFBA00 Idx Nombre                          Tam.     Inicio    Sect.#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"#FF8000 CAL0 Version:#      %d\\n\"\n\t\t\"#FF8000 Update Count:#      %d\\n\"\n\t\t\"#FF8000 Serial Number:#     %s\\n\"\n\t\t\"#FF8000 WLAN MAC:#          %02X:%02X:%02X:%02X:%02X:%02X\\n\"\n\t\t\"#FF8000 Bluetooth MAC:#     %02X:%02X:%02X:%02X:%02X:%02X\\n\"\n\t\t\"#FF8000 Battery LOT:#       %s (%d)\\n\"\n\t\t\"#FF8000 LCD Vendor:#        \",\n\t\tcal0->version, cal0->update_cnt, cal0->serial_number,\n\t\tcal0->wlan_mac[0], cal0->wlan_mac[1], cal0->wlan_mac[2], cal0->wlan_mac[3], cal0->wlan_mac[4], cal0->wlan_mac[5],\n\t\tcal0->bd_mac[0], cal0->bd_mac[1], cal0->bd_mac[2], cal0->bd_mac[3], cal0->bd_mac[4], cal0->bd_mac[5],\n\t\tcal0->battery_lot, cal0->battery_ver);",
+          "new": "s_printf(txt_buf,\n\t\t\"#FF8000 Vers. CAL0:#      %d\\n\"\n\t\t\"#FF8000 Num. act.:#      %d\\n\"\n\t\t\"#FF8000 Num. serie:#     %s\\n\"\n\t\t\"#FF8000 WLAN MAC:#          %02X:%02X:%02X:%02X:%02X:%02X\\n\"\n\t\t\"#FF8000 Bluetooth MAC:#     %02X:%02X:%02X:%02X:%02X:%02X\\n\"\n\t\t\"#FF8000 Lote bat.:#       %s (%d)\\n\"\n\t\t\"#FF8000 Fab. LCD:#        \",\n\t\tcal0->version, cal0->update_cnt, cal0->serial_number,\n\t\tcal0->wlan_mac[0], cal0->wlan_mac[1], cal0->wlan_mac[2], cal0->wlan_mac[3], cal0->wlan_mac[4], cal0->wlan_mac[5],\n\t\tcal0->bd_mac[0], cal0->bd_mac[1], cal0->bd_mac[2], cal0->bd_mac[3], cal0->bd_mac[4], cal0->bd_mac[5],\n\t\tcal0->battery_lot, cal0->battery_ver);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"1: #96FF00 BOOT0#  Size: %6d KiB  Sectors: 0x%08X\\n\", boot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"1: #96FF00 BOOT0#  Tam.: %6d KiB  Sect.: 0x%08X\\n\", boot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"2: #96FF00 BOOT1#  Size: %6d KiB  Sectors: 0x%08X\\n\", boot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"2: #96FF00 BOOT1#  Tam.: %6d KiB  Sect.: 0x%08X\\n\", boot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"3: #96FF00 RPMB#   Size: %6d KiB  Sectors: 0x%08X\\n\", rpmb_size / 1024, rpmb_size / EMMC_BLOCKSIZE);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"3: #96FF00 RPMB#   Tam.: %6d KiB  Sect.: 0x%08X\\n\", rpmb_size / 1024, rpmb_size / EMMC_BLOCKSIZE);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"0: #96FF00 GPP#    Size: %6d MiB  Sectors: 0x%08X\\n\", emmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"0: #96FF00 GPP#    Tam.: %6d MiB  Sect.: 0x%08X\\n\", emmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
           "count": 1,
           "kind": "display-buffer"
         }
@@ -2185,6 +2233,18 @@
         {
           "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Partition 0 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 1 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 2 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 3 - Type: %02x, Start: %08x, Size: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
           "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Error:# Failed to open part %d#\", currPartIdx);",
+          "new": "s_printf(txt_buf, \"#FFDD00 Error:# No se abre parte %d#\", currPartIdx);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"#C7EA46 Status:# Found installation files and partition.\\n\"\n\t\t\"#00DDFF Offset:# %08x, #00DDFF Size:# %X, #00DDFF Image size:# %d MiB\\n\"\n\t\t\"\\nDo you want to continue?\", l4t_flash_ctxt.offset_sct, size_sct, l4t_flash_ctxt.image_size_sct >> 11);",
+          "new": "s_printf(txt_buf,\n\t\t\"#C7EA46 Estado:# Archivos y particion encontrados.\\n\"\n\t\t\"#00DDFF Inicio:# %08x, #00DDFF Tam.:# %X, #00DDFF Tam. img:# %d MiB\\n\"\n\t\t\"\\nQuieres continuar?\", l4t_flash_ctxt.offset_sct, size_sct, l4t_flash_ctxt.image_size_sct >> 11);",
           "count": 1,
           "kind": "display-buffer"
         }

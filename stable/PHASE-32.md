@@ -1,0 +1,3 @@
+# Fase 32 — mensajes compactos e inventario de revisión
+
+Se añadieron 10 sustituciones adicionales a Nyx (475 acumuladas), 1 acentuadas. Se revisan especialmente los diagnósticos de eMMC y particiones con literales compactos, conservando la longitud por literal y formatos. 1 candidatos se dejaron sin cambio. El nuevo inventario de CI enumera llamadas de presentación conocidas, sus literales y las llamadas dinámicas que requieren análisis adicional; usa indicios de palabras inglesas solamente para priorizar la revisión, no como porcentaje de cobertura. El inventario viaja con el kit acentuado y el informe consolidado, protegido por SHA-256. No se certifica una localización exhaustiva.

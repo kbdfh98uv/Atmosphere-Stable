@@ -605,6 +605,12 @@
           "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Partici\\365n 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"#C7EA46 Estado:# Archivos y particion encontrados.\\n\"\n\t\t\"#00DDFF Inicio:# %08x, #00DDFF Tam.:# %X, #00DDFF Tam. img:# %d MiB\\n\"\n\t\t\"\\nQuieres continuar?\", l4t_flash_ctxt.offset_sct, size_sct, l4t_flash_ctxt.image_size_sct >> 11);",
+          "new": "s_printf(txt_buf,\n\t\t\"#C7EA46 Estado:# Archivos y partici\\365n encontrados.\\n\"\n\t\t\"#00DDFF Inicio:# %08x, #00DDFF Tam.:# %X, #00DDFF Tam. img:# %d MiB\\n\"\n\t\t\"\\nQuieres continuar?\", l4t_flash_ctxt.offset_sct, size_sct, l4t_flash_ctxt.image_size_sct >> 11);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     }
