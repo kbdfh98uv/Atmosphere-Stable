@@ -73,8 +73,9 @@
     {
       "name": "sys-clk",
       "version": "2026-10-26",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "sys-clk"
     },
     {
       "name": "Status Monitor",
@@ -100,8 +101,9 @@
     {
       "name": "DBI",
       "version": "921",
-      "review": "pending",
-      "translation": "pending"
+      "review": "optional-local-only-license-pending",
+      "translation": "es419-available",
+      "asset_id": "dbi"
     },
     {
       "name": "Ascent Toolbox (DeepSea)",
@@ -113,8 +115,9 @@
     {
       "name": "EdiZon",
       "version": "2026-07-07",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "edizon-se"
     },
     {
       "name": "Goldleaf",
@@ -153,8 +156,9 @@
     {
       "name": "Sphaira",
       "version": "1.0.9",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "native-es-available",
+      "asset_id": "sphaira"
     },
     {
       "name": "SwitchTime",
@@ -411,6 +415,89 @@
       "translation": "pending",
       "redistribution": "pending",
       "status": "experimental"
+    }
+  ],
+  "tools_assets": [
+    {
+      "id": "sphaira",
+      "version": "1.1.1",
+      "source": "NaGaa95/sphaira",
+      "url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.1/sphaira.zip",
+      "sha256": "776eed26cfc46545e07ab04379761eec787dbad1fecde09321cc35ff9dbfc9df",
+      "format": "zip-member",
+      "redistribution": "pending",
+      "member": "sphaira.nro",
+      "destination": "switch/sphaira/sphaira.nro",
+      "translation": "native-es-available",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "edizon-se",
+      "version": "3.8.37a",
+      "source": "tomvita/EdiZon-SE",
+      "url": "https://github.com/tomvita/EdiZon-SE/releases/download/3.8.37a/edizon.zip",
+      "sha256": "6558c51561f685c53c7673a618465d1aa17df33b77eeabf819ab8d2cf10cbced",
+      "format": "zip-member",
+      "redistribution": "pending",
+      "member": "EdiZon.nro",
+      "destination": "switch/EdiZon/EdiZon.nro",
+      "translation": "pending",
+      "license": "GPL-2.0"
+    },
+    {
+      "id": "sys-clk",
+      "version": "2.0.2",
+      "source": "retronx-team/sys-clk",
+      "url": "https://github.com/retronx-team/sys-clk/releases/download/2.0.2/sys-clk-2.0.2.zip",
+      "sha256": "e22506d205fa0cda4c491c7d059efdba33a97fdcc910c8b50e5f8727a7925572",
+      "format": "zip-selected",
+      "redistribution": "pending",
+      "members": [
+        {
+          "path": "switch/sys-clk-manager.nro",
+          "destination": "switch/sys-clk-manager.nro",
+          "nro": true
+        },
+        {
+          "path": "switch/.overlays/sys-clk-overlay.ovl",
+          "destination": "switch/.overlays/sys-clk-overlay.ovl",
+          "nro": true
+        },
+        {
+          "path": "atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
+          "destination": "atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
+          "nro": false
+        }
+      ],
+      "translation": "pending",
+      "autostart": false,
+      "license": "pending"
+    }
+  ],
+  "optional_dbi_assets": [
+    {
+      "id": "dbi",
+      "version": "921",
+      "source": "rashevskyv/DBIPatcher",
+      "url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/DBI.nro",
+      "sha256": "1f8ccd8d9d8a944b3be3ef6d3c0ef9f4b433fb94d40747ce0b129be5ad310082",
+      "format": "file",
+      "redistribution": "pending",
+      "destination": "switch/DBI/DBI.nro",
+      "translation": "es419-available",
+      "license": "unverified-binary"
+    },
+    {
+      "id": "dbi-es419",
+      "version": "921",
+      "source": "rashevskyv/DBIPatcher",
+      "url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/translation_es419.bin",
+      "sha256": "567c6ba222b392a48d23ea801d81a02c1f3db02eb04626552fc9596ee84f9749",
+      "format": "file",
+      "redistribution": "pending",
+      "destination": "switch/DBI/translation.bin",
+      "translation": "es419",
+      "license": "translation-project-MIT-claimed"
     }
   ]
 }

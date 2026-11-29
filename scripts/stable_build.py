@@ -48,6 +48,28 @@ def install(root, asset, data, seen):
                     raise ValueError("Enlace simbólico no permitido")
                 if not item.is_dir():
                     write_file(root, item.filename, archive.read(item), seen)
+    elif asset["format"] == "zip-selected":
+        with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            index = {}
+            for item in archive.infolist():
+                path = safe_path(item.filename).as_posix().casefold()
+                if not item.is_dir():
+                    if path in index:
+                        raise ValueError("Ruta duplicada en ZIP")
+                    index[path] = item
+            for spec in asset["members"]:
+                wanted = safe_path(spec["path"]).as_posix().casefold()
+                matches = [item for path, item in index.items()
+                           if path == wanted or path.endswith("/" + wanted)]
+                if len(matches) != 1:
+                    raise ValueError(f"{asset['id']}: miembro ausente o ambiguo: {wanted}")
+                item = matches[0]
+                if stat.S_ISLNK(item.external_attr >> 16) or item.file_size > 64 * 1024 * 1024:
+                    raise ValueError("Miembro no permitido")
+                payload = archive.read(item)
+                if not payload or (spec["nro"] and payload[16:20] != b"NRO0"):
+                    raise ValueError("Cabecera de miembro invalida")
+                write_file(root, spec["destination"], payload, seen)
     elif asset["format"] == "zip-member":
         with zipfile.ZipFile(io.BytesIO(data)) as archive:
             matches = []
@@ -118,10 +140,11 @@ def install_localized_nyx(stage, binary, expected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--profile", choices=("base", "homebrew", "overlays", "extras"), default="base")
+    parser.add_argument("--profile", choices=("base", "homebrew", "overlays", "extras", "tools"), default="base")
     parser.add_argument("--experimental-boot", action="store_true")
     parser.add_argument("--nyx-bin", type=Path, help="Binario experimental de Nyx generado por CI")
     parser.add_argument("--nyx-sha256", help="SHA-256 esperado, obtenido del CI de confianza")
+    parser.add_argument("--local-dbi", action="store_true", help="Descarga local opcional; no implica permiso de redistribucion")
     args = parser.parse_args()
     if bool(args.nyx_bin) != bool(args.nyx_sha256):
         parser.error("--nyx-bin y --nyx-sha256 deben utilizarse juntos")
@@ -136,11 +159,15 @@ def main():
         stage = Path(work) / "sd"
         stage.mkdir()
         seen = {}
-        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile in ("homebrew", "overlays", "extras") else [])
-        if args.profile in ("overlays", "extras"):
+        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile in ("homebrew", "overlays", "extras", "tools") else [])
+        if args.profile in ("overlays", "extras", "tools"):
             assets += manifest["overlay_assets"]
-        if args.profile == "extras":
+        if args.profile in ("extras", "tools"):
             assets += manifest["extra_assets"]
+        if args.profile == "tools":
+            assets += manifest["tools_assets"]
+        if args.local_dbi:
+            assets += manifest["optional_dbi_assets"]
         for asset in assets:
             print(f"Verificando {asset['id']}...", flush=True)
             with urllib.request.urlopen(asset["url"], timeout=90) as response:
@@ -148,8 +175,12 @@ def main():
             if len(data) > 64 * 1024 * 1024:
                 raise ValueError("Descarga excede el límite")
             install(stage, asset, data, seen)
-        if args.profile in ("overlays", "extras"):
+        if args.profile in ("overlays", "extras", "tools"):
             configure_overlays(stage, seen)
+        if args.profile == "tools":
+            module = stage / "atmosphere/contents/00FF0000636C6BFF"
+            if list(module.rglob("boot2.flag")):
+                raise ValueError("sys-clk no debe iniciarse automaticamente")
         if args.experimental_boot:
             configure_boot(stage, seen)
         if args.nyx_bin:

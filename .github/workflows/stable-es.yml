@@ -27,6 +27,13 @@ jobs:
         run: python scripts/stable_build.py --profile overlays --output "${RUNNER_TEMP}/stable-overlays"
       - name: Ensamblar perfil extras experimental
         run: python scripts/stable_build.py --profile extras --output "${RUNNER_TEMP}/stable-extras"
+      - name: Ensamblar perfil tools experimental
+        run: python scripts/stable_build.py --profile tools --output "${RUNNER_TEMP}/stable-tools"
+      - name: Verificar servicios desactivados
+        run: |
+          test -f "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/exefs.nsp"
+          test ! -e "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
+          test ! -e "${RUNNER_TEMP}/stable-tools/atmosphere/contents/420000000007E51A/flags/boot2.flag"
   inventory:
     runs-on: ubuntu-latest
     steps:

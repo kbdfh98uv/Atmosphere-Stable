@@ -90,5 +90,31 @@ class StableBuildTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         install(root, asset, data, {})
 
+    def test_zip_selected(self):
+        payload = b"\x00" * 16 + b"NRO0" + b"sample"
+        for names, valid in [
+            (["root/switch/app.nro", "root/flags/boot2.flag"], True),
+            (["a/switch/app.nro", "b/switch/app.nro"], False),
+            (["other/app.nro"], False),
+            (["../bad", "switch/app.nro"], False),
+        ]:
+            stream = io.BytesIO()
+            with zipfile.ZipFile(stream, "w") as archive:
+                for name in names:
+                    archive.writestr(name, payload)
+            data = stream.getvalue()
+            asset = {"id": "example", "format": "zip-selected",
+                     "sha256": hashlib.sha256(data).hexdigest(),
+                     "members": [{"path":"switch/app.nro","destination":"switch/app.nro","nro":True}]}
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                if valid:
+                    install(root, asset, data, {})
+                    self.assertEqual((root / "switch/app.nro").read_bytes(), payload)
+                    self.assertFalse((root / "flags").exists())
+                else:
+                    with self.assertRaises(ValueError):
+                        install(root, asset, data, {})
+
 if __name__ == "__main__":
     unittest.main()
