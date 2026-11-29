@@ -45,14 +45,16 @@
     {
       "name": "Ultrahand",
       "version": "2026-10-26",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-development",
+      "translation": "native-es-configured",
+      "asset_id": "ultrahand"
     },
     {
       "name": "nx-ovlloader",
       "version": "2026-10-26",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-development",
+      "translation": "not-applicable",
+      "asset_id": "nx-ovlloader"
     },
     {
       "name": "ovl-sysmodules",
@@ -289,5 +291,26 @@
     "url": "https://github.com/rumla3434/Atmosphere-Stable/releases/download/1.12.2/AMS1.12.2-Stable-v261112.7z",
     "sha256": "55a9a927b1552584c603ca4756e40fc59e1c7d20d4a7635a4acf795e89ac1338",
     "size": 42586651
-  }
+  },
+  "overlay_assets": [
+    {
+      "id": "nx-ovlloader",
+      "version": "2.0.4",
+      "source": "ppkantorski/nx-ovlloader",
+      "url": "https://github.com/ppkantorski/nx-ovlloader/releases/download/v2.0.4/nx-ovlloader.zip",
+      "sha256": "5ec79246281349069d4fae1221d1107acd42f59d4efa65a787a78faa531a8605",
+      "format": "zip",
+      "redistribution": "pending"
+    },
+    {
+      "id": "ultrahand",
+      "version": "2.6.1",
+      "source": "ppkantorski/Ultrahand-Overlay",
+      "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/download/v2.6.1/ovlmenu.ovl",
+      "sha256": "b56b905288d4d2136921179e5289b8a1cced90c61ab851f602900251d0ed0718",
+      "format": "file",
+      "destination": "switch/.overlays/ovlmenu.ovl",
+      "redistribution": "pending"
+    }
+  ]
 }

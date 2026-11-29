@@ -1,5 +1,6 @@
 """Ensamblado de desarrollo de los componentes oficiales verificados."""
 import argparse
+import configparser
 import hashlib
 import io
 import json
@@ -52,10 +53,36 @@ def install(root, asset, data, seen):
     else:
         raise ValueError("Formato no admitido")
 
+def configure_overlays(stage, seen):
+    # The loader is installed but deliberately not started automatically.
+    module = stage / "atmosphere/contents/420000000007E51A"
+    if not (module / "exefs.nsp").is_file():
+        raise ValueError("No se encontró el módulo nx-ovlloader")
+    for flag in module.rglob("boot2.flag"):
+        flag.unlink()
+    config = stage / "config/ultrahand/config.ini"
+    settings = configparser.ConfigParser(interpolation=None)
+    if config.exists():
+        settings.read(config, encoding="utf-8")
+    if not settings.has_section("ultrahand"):
+        settings.add_section("ultrahand")
+    settings["ultrahand"]["default_lang"] = "es"
+    config.parent.mkdir(parents=True, exist_ok=True)
+    with config.open("w", encoding="utf-8") as handle:
+        settings.write(handle, space_around_delimiters=False)
+    translation = (ROOT / "translations/ultrahand/es.json").read_bytes()
+    json.loads(translation)
+    write_file(stage, "config/ultrahand/lang/es.json", translation, seen)
+    if not (stage / "switch/.overlays/ovlmenu.ovl").is_file():
+        raise ValueError("Falta el menú Ultrahand")
+    if list(module.rglob("boot2.flag")):
+        raise ValueError("El servicio no debe iniciarse automáticamente")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--profile", choices=("base", "homebrew"), default="base")
+    parser.add_argument("--profile", choices=("base", "homebrew", "overlays"), default="base")
     args = parser.parse_args()
     output = args.output.resolve()
     if output.exists():
@@ -66,7 +93,9 @@ def main():
         stage = Path(work) / "sd"
         stage.mkdir()
         seen = {}
-        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile == "homebrew" else [])
+        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile in ("homebrew", "overlays") else [])
+        if args.profile == "overlays":
+            assets += manifest["overlay_assets"]
         for asset in assets:
             print(f"Verificando {asset['id']}...", flush=True)
             with urllib.request.urlopen(asset["url"], timeout=90) as response:
@@ -74,6 +103,8 @@ def main():
             if len(data) > 64 * 1024 * 1024:
                 raise ValueError("Descarga excede el límite")
             install(stage, asset, data, seen)
+        if args.profile == "overlays":
+            configure_overlays(stage, seen)
         for name in ("atmosphere/package3", "hbmenu.nro", "bootloader/sys/nyx.bin",
                      "bootloader/payloads/fusee.bin", "payload.bin"):
             if not (stage / name).is_file():
