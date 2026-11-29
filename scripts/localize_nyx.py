@@ -30,8 +30,8 @@ def translate(source):
         changes.append((path, text.encode("utf-8")))
     # The backup/restore dispatch depends on the visible label in upstream.
     by_name = {path.name: data for path, data in changes}
-    caption = b\'SYMBOL_UPLOAD"  Copia eMMC"\'
-    if caption not in by_name["gui_tools.c"] or b\'strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), \' + caption not in by_name["gui_emmc_tools.c"]:
+    caption = b'SYMBOL_UPLOAD"  Copia eMMC"'
+    if caption not in by_name["gui_tools.c"] or b'strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), ' + caption not in by_name["gui_emmc_tools.c"]:
         raise ValueError("El boton de copia eMMC y su comparacion deben coincidir")
     for path, data in changes:
         path.write_bytes(data)
