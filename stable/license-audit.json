@@ -1,0 +1,153 @@
+{
+  "status": "preliminary-not-redistribution-approval",
+  "sources": [
+    {
+      "repository": "Atmosphere-NX/Atmosphere",
+      "github_default_branch_license": "GPL-2.0",
+      "source": "https://api.github.com/repos/Atmosphere-NX/Atmosphere",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "CTCaer/hekate",
+      "github_default_branch_license": "GPL-2.0",
+      "source": "https://api.github.com/repos/CTCaer/hekate",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "J-D-K/JKSV",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/J-D-K/JKSV",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "BernardoGiordano/Checkpoint",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/BernardoGiordano/Checkpoint",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "XorTroll/Goldleaf",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/XorTroll/Goldleaf",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "exploitz86/Ascent-Toolbox",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/exploitz86/Ascent-Toolbox",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "3096/switch-time",
+      "github_default_branch_license": "MIT",
+      "source": "https://api.github.com/repos/3096/switch-time",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "zdm65477730/NX-Activity-Log",
+      "github_default_branch_license": "MIT",
+      "source": "https://api.github.com/repos/zdm65477730/NX-Activity-Log",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "ppkantorski/Ultrahand-Overlay",
+      "github_default_branch_license": "GPL-2.0",
+      "source": "https://api.github.com/repos/ppkantorski/Ultrahand-Overlay",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "ppkantorski/nx-ovlloader",
+      "github_default_branch_license": "ISC",
+      "source": "https://api.github.com/repos/ppkantorski/nx-ovlloader",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "zdm65477730/ovl-sysmodules",
+      "github_default_branch_license": "GPL-2.0",
+      "source": "https://api.github.com/repos/zdm65477730/ovl-sysmodules",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "masagrator/Status-Monitor-Overlay",
+      "github_default_branch_license": "GPL-2.0",
+      "source": "https://api.github.com/repos/masagrator/Status-Monitor-Overlay",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "zdm65477730/EdiZon-Overlay",
+      "github_default_branch_license": null,
+      "source": "https://api.github.com/repos/zdm65477730/EdiZon-Overlay",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "Huntereb/Awoo-Installer",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/Huntereb/Awoo-Installer",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "mrdude2478/Tinwoo-Release",
+      "github_default_branch_license": null,
+      "source": "https://api.github.com/repos/mrdude2478/Tinwoo-Release",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "impeeza/linkalho",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/impeeza/linkalho",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "xfangfang/wiliwili",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/xfangfang/wiliwili",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "NaGaa95/sphaira",
+      "github_default_branch_license": "GPL-3.0",
+      "source": "https://api.github.com/repos/NaGaa95/sphaira",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "tomvita/EdiZon-SE",
+      "github_default_branch_license": "GPL-2.0",
+      "source": "https://api.github.com/repos/tomvita/EdiZon-SE",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "retronx-team/sys-clk",
+      "github_default_branch_license": "NOASSERTION",
+      "source": "https://api.github.com/repos/retronx-team/sys-clk",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    },
+    {
+      "repository": "rashevskyv/DBIPatcher",
+      "github_default_branch_license": null,
+      "source": "https://api.github.com/repos/rashevskyv/DBIPatcher",
+      "release_license_review": "pending",
+      "corresponding_source_review": "pending"
+    }
+  ],
+  "notes": "GitHub metadata is a preliminary signal only; version-specific license, bundled dependencies and corresponding source must be checked. DBIPatcher README claims MIT for translator, not DBI executable."
+}

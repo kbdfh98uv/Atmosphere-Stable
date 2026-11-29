@@ -120,3 +120,9 @@ jobs:
           cmp nyx-artifact/nyx.bin "${RUNNER_TEMP}/stable-nyx-es/bootloader/sys/nyx.bin"
           test -s "${RUNNER_TEMP}/stable-nyx-es/bootloader/hekate_ipl.ini"
           sha256sum "${RUNNER_TEMP}/stable-nyx-es/bootloader/sys/nyx.bin"
+  tools-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inventariar ZIP de herramientas por ruta
+        run: python3 scripts/audit_tools.py
