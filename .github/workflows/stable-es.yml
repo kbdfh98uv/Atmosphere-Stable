@@ -204,3 +204,27 @@ jobs:
           name: hekate-nyx-es-validation-kit
           path: validation-kit/
           if-no-files-found: error
+  nyx-font-experiment:
+    needs: nyx-localization
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: CTCaer/hekate
+          ref: 8e1392df4569ac501a115867056b13c361429e9e
+          path: font-source
+      - name: Prueba nativa del compositor de glifos
+        run: |
+          cc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined -Itranslations/nyx/font-experiment stable/test_es_glyphs.c -o "${RUNNER_TEMP}/test-es-glyphs"
+          "${RUNNER_TEMP}/test-es-glyphs"
+      - name: Aplicar prototipo aislado
+        run: |
+          python3 scripts/localize_nyx.py font-source
+          python3 scripts/experiment_nyx_font.py font-source
+          git -C font-source diff --check
+      - name: Compilar prototipo (sin publicar binario)
+        run: |
+          docker run --rm -v "$PWD/font-source:/src" -w /src devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5 bash -lc 'export DEVKITPRO=/opt/devkitpro DEVKITARM=/opt/devkitpro/devkitARM; export PATH="$DEVKITARM/bin:$PATH"; make -C nyx -j2'
+          test -s font-source/output/nyx.bin
