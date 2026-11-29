@@ -3,7 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from release_guard import load,validate,blockers,selected_copies,selected_notices
+from release_guard import load,validate,blockers,selected_copies,selected_notices,select_assets,require_public,LOCAL_ONLY,PROFILES
 
 class LicenseAuditTests(unittest.TestCase):
     def test_coverage_and_blockers(self):
@@ -21,6 +21,24 @@ class LicenseAuditTests(unittest.TestCase):
         self.assertIn("## hbl",text)
         self.assertIn("## hbmenu",text)
         self.assertNotIn("## dbi",text)
+    def test_public_candidates_exclude_local_only(self):
+        manifest,audit=load()
+        for profile in PROFILES:
+            ids={a["id"] for a in select_assets(manifest,profile)}
+            self.assertFalse(ids&LOCAL_ONLY)
+        ids={a["id"] for a in select_assets(manifest,"tools",["edizon-overlay","tinwoo","n-xplorer","tencent-switcher"],True)}
+        self.assertEqual(ids&LOCAL_ONLY,LOCAL_ONLY)
+        with self.assertRaises(ValueError):
+            require_public(audit,ids)
+        with self.assertRaises(ValueError):
+            require_public(audit,{a["id"] for a in select_assets(manifest,"tools")})
+        with self.assertRaises(ValueError):
+            select_assets(manifest,"tools",["tinwoo","tinwoo"])
+    def test_no_default_local_leak(self):
+        manifest,audit=load()
+        manifest["tools_assets"].append(manifest["optional_local_assets"][0])
+        with self.assertRaises(ValueError):
+            select_assets(manifest,"tools")
     def test_missing_or_stale_record(self):
         manifest,audit=load()
         changed=copy.deepcopy(audit)

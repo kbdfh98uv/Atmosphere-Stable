@@ -8,7 +8,7 @@ import zipfile
 
 root = Path(__file__).resolve().parents[1]
 manifest = json.loads((root / "stable/components.json").read_text(encoding="utf-8"))
-for asset in manifest["tools_assets"]:
+for asset in manifest["tools_assets"] + manifest["optional_local_assets"]:
     with urllib.request.urlopen(asset["url"], timeout=90) as response:
         data = response.read(64 * 1024 * 1024 + 1)
     if len(data) > 64 * 1024 * 1024 or hashlib.sha256(data).hexdigest() != asset["sha256"]:

@@ -1,0 +1,227 @@
+[
+  {
+    "repository": "Atmosphere-NX/Atmosphere",
+    "ref": "1.12.2",
+    "tree_sha": "4e3f37038d9e82dde7054897213ab32b2ecf651f",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e"
+      },
+      {
+        "path": "emummc/LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      },
+      {
+        "path": "libraries/LICENSE",
+        "blob": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e"
+      },
+      {
+        "path": "troposphere/daybreak/nanovg/LICENSE",
+        "blob": "53562c099dad82d732fa4296667a7300d044b60c"
+      },
+      {
+        "path": "troposphere/daybreak/nanovg/source/framework/LICENSE",
+        "blob": "183debc3e459b5ca1b045149440d3a72007973cf"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "CTCaer/hekate",
+    "ref": "v6.5.5",
+    "tree_sha": "9593272c54f8dc127a5a25f91e1ac90e1be6205d",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      },
+      {
+        "path": "bdk/libs/lvgl/licence.txt",
+        "blob": "beaef1d26edab7f6fc0906a31ede27f9793572bf"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "J-D-K/JKSV",
+    "ref": "12/02/2025",
+    "status": "unresolved",
+    "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"
+  },
+  {
+    "repository": "BernardoGiordano/Checkpoint",
+    "ref": "v5.3.0",
+    "tree_sha": "740f221a853db784401458fe74276977afcfa8b0",
+    "gitlinks": [
+      {
+        "path": "3rd-party/picoc",
+        "commit": "e9ab1c9186bcaeab9c68e449192df03e033e3ef4"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "3rd-party/ftpd/LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "path": "LICENSE",
+        "blob": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc"
+      },
+      {
+        "path": "switch/source/gfx/LICENSE",
+        "blob": "183debc3e459b5ca1b045149440d3a72007973cf"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "XorTroll/Goldleaf",
+    "ref": "1.2.1",
+    "tree_sha": "785c72f50f4d28fdc5906de06b3ae3afc3e82037",
+    "gitlinks": [
+      {
+        "path": "Plutonium",
+        "commit": "c98c7e1837c76824b27284709c48429d1407e390"
+      },
+      {
+        "path": "arc",
+        "commit": "ca625b36db7ebc69aad861d0f6d440a3af5d4423"
+      },
+      {
+        "path": "glaze",
+        "commit": "bebfd1bec5ef2df57b9d202b08ab811240a7a73b"
+      },
+      {
+        "path": "libnx-ext",
+        "commit": "0b19ea83a0770bcb908e137a262d0db4547b78b7"
+      },
+      {
+        "path": "libusbhsfs",
+        "commit": "b1ff8811a762adf1b585b762b21308d458d43bfa"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "3877ae0a7ff6f94ac222fd704e112723db776114"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "exploitz86/Ascent-Toolbox",
+    "ref": "1.1.0",
+    "tree_sha": "cb3aa2273991757e81219f7137af06a99a09dc32",
+    "gitlinks": [
+      {
+        "path": "SimpleIniParser",
+        "commit": "5c341008bcafeda1e9e91a88e9c44260ebe6ffd9"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "3096/switch-time",
+    "ref": "0.1.6",
+    "tree_sha": "f217800e766fc0568a84e6c06dc214576c720d16",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "6690be372d7290849e92b4ec52a6b621f8c615f8"
+      },
+      {
+        "path": "LICENSE-THIRD-PARTY",
+        "blob": "3cbeb88c9417e9241068a972e9fd52d792bc1b0b"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "zdm65477730/NX-Activity-Log",
+    "ref": "v1.6.0",
+    "tree_sha": "06aaf6094e50eb714513abd8ea26fe8b559a0d85",
+    "gitlinks": [
+      {
+        "path": "Application/libs/Aether",
+        "commit": "acb02c8f15ae7f9bfcb4b52044d9563e3af11d7c"
+      },
+      {
+        "path": "Application/libs/SimpleIniParser",
+        "commit": "625d49fb533a7648d4996a7d292ffcd51fb2a61d"
+      },
+      {
+        "path": "Application/libs/json",
+        "commit": "63258397761b3dd96dd171e5a5ad5aa915834c35"
+      },
+      {
+        "path": "Application/romfs/lang",
+        "commit": "7b791abae991fd2642768bf93ef6b43996a18ff4"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "Forwarder/LICENSE.md",
+        "blob": "a25f02b5b932d8c8b80c2429fe2273d7979a1684"
+      },
+      {
+        "path": "LICENSE",
+        "blob": "4c52139382a84bdf477086280d1c3dbff7612b25"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "ppkantorski/nx-ovlloader",
+    "ref": "v2.0.4",
+    "tree_sha": "ab272df516b098def492ad732801c61a51e7aceb",
+    "gitlinks": [
+      {
+        "path": "external/nx-ovlreloader",
+        "commit": "e18a4e3b686af71c380d340798bba1a8485b0485"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE.md",
+        "blob": "a25f02b5b932d8c8b80c2429fe2273d7979a1684"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "ppkantorski/Ultrahand-Overlay",
+    "ref": "v2.6.1",
+    "tree_sha": "6ac8f855801e27bec6e939f15ffaccda6a233855",
+    "gitlinks": [
+      {
+        "path": "lib/libultrahand",
+        "commit": "7b17ef896919682d5ca5a0555f7854d8d91f2e49"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      },
+      {
+        "path": "common/LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      },
+      {
+        "path": "extra/LICENSE",
+        "blob": "d60efe46d6b8428805b711f1c135af5e9fac6d25"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  }
+]

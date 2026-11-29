@@ -1,0 +1,23 @@
+{
+  "repository": "J-D-K/JKSV",
+  "ref": "12/02/2025",
+  "commit": "d39fd80a208b7c802d12edb12f362506a0addb47",
+  "tree_sha": "d39fd80a208b7c802d12edb12f362506a0addb47",
+  "gitlinks": [
+    {
+      "path": "Libraries/FsLib",
+      "commit": "382c7d490a68e4897fdc7d1ba37ac6e49cd6ac0e"
+    },
+    {
+      "path": "Libraries/SDLLib",
+      "commit": "9fa1be94b7c0393f479f47dc9a74908a38112fe8"
+    }
+  ],
+  "license_paths": [
+    {
+      "path": "LICENSE",
+      "blob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+    }
+  ],
+  "status": "source-tree-identified-not-binary-correspondence"
+}

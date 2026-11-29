@@ -35,6 +35,11 @@ Atmosphere Stable ES es una distribución independiente. Se conserva el LICENSE 
 | hbl | [2.4.5](https://github.com/switchbrew/nx-hbloader/tree/v2.4.5) | [ISC](stable/licenses/a25f02b5b932d8c8b80c2429fe2273d7979a1684.txt) | pending-compliance |
 | hbmenu | [3.6.1](https://github.com/switchbrew/nx-hbmenu/tree/v3.6.1) | [ISC](stable/licenses/a5704f43635bba0a0c7aef00fd2fbc484293f70e.txt) | pending-compliance |
 
+
+## Separación de perfiles públicos y módulos locales
+
+Los perfiles predeterminados excluyen permanentemente los seis activos con derechos no resueltos: EdiZon Overlay, TinWoo, N-Xplorer, Tencent Switcher GUI, DBI y DBI ES-419. Se descargan exclusivamente mediante `--local-module` (repetible) o `--local-dbi`. Los inventarios registran el ámbito local de los activos. El flag `--public` valida el subconjunto seleccionado antes de descargar, rechaza cualquier módulo opcional y sigue bloqueado mientras existan evidencias de cumplimiento pendientes. El hecho de excluir seis activos no aprueba automáticamente los otros veinte activos ni los dos componentes embebidos. Las referencias de fuente y dependencias directas se inventarían en `stable/source-provenance/`; su presencia no demuestra correspondencia con los ejecutables.
+
 ## Condiciones y cuestiones pendientes
 
 - **atmosphere** — Revisar fuente correspondiente exacta de los binarios 4e3f37038 y dependencias de la distribución.

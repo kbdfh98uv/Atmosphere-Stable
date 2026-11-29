@@ -1,0 +1,273 @@
+[
+  {
+    "repository": "zdm65477730/ovl-sysmodules",
+    "ref": "v1.3.2",
+    "tree_sha": "c9c3d6c88ea118b4d55d3d8aa5636be77c80f1cb",
+    "gitlinks": [
+      {
+        "path": "libs/SimpleIniParser",
+        "commit": "625d49fb533a7648d4996a7d292ffcd51fb2a61d"
+      },
+      {
+        "path": "libs/libtesla",
+        "commit": "bab07ee32ad2a4c528a5af7fa214095d48db4fd9"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "masagrator/Status-Monitor-Overlay",
+    "ref": "1.4.1",
+    "tree_sha": "ae76f39f46f02b6d25a7441809f777fd2bf42d32",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      },
+      {
+        "path": "lib/Atmosphere-libs/LICENSE",
+        "blob": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e"
+      },
+      {
+        "path": "lib/libtesla/LICENSE",
+        "blob": "89e08fb002e48e22363b7b3789a5470ffe71fea1"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "Huntereb/Awoo-Installer",
+    "ref": "1.3.6",
+    "tree_sha": "28364422c35efbf0c0ddff196458a6f49b8dff44",
+    "gitlinks": [
+      {
+        "path": "include/Plutonium",
+        "commit": "0ea923172f86364033db9b07fdd1db49a8a61a34"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "impeeza/linkalho",
+    "ref": "v2.0.2",
+    "tree_sha": "37a949cb7cb326b4474cfb2fd050e3bb8b191b0f",
+    "gitlinks": [
+      {
+        "path": "lib/borealis",
+        "commit": "25651d2ac7ecda88319d322383726a64ea22d3c8"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "path": "lib/zipper/LICENSE.md",
+        "blob": "5a2c504a3d8f7c360ad7af8082ccafab10fb8469"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "xfangfang/wiliwili",
+    "ref": "v1.6.0",
+    "tree_sha": "88e5876bea9502d06f46a8656e3530684d3aaf7d",
+    "gitlinks": [
+      {
+        "path": "library/MemoryModule",
+        "commit": "7739ba4b2d87395446bbdcad6ae8bf9131b4250b"
+      },
+      {
+        "path": "library/OpenCC",
+        "commit": "ccae908834c2fe41ba02141fa5d0eef178a45080"
+      },
+      {
+        "path": "library/QR-Code-generator",
+        "commit": "720f62bddb7226106071d4728c292cb1df519ceb"
+      },
+      {
+        "path": "library/borealis",
+        "commit": "5f08b286f3df737f3321d2247a6fe633fcead03c"
+      },
+      {
+        "path": "library/cpr",
+        "commit": "ef35a614f1feb6ba0d4de13b1950bcaf7faad060"
+      },
+      {
+        "path": "library/libpdr",
+        "commit": "9dd3ab920940adac013a3cf40e3a5805d7e193e1"
+      },
+      {
+        "path": "library/lunasvg",
+        "commit": "f924651b85cac47dbe15f51a4aa320461fc1d07b"
+      },
+      {
+        "path": "library/mongoose",
+        "commit": "4328842400370f62d00b6a6b23f1cbe0cded4073"
+      },
+      {
+        "path": "library/pystring",
+        "commit": "7d16bc814ccb4cad03c300dcb77440034caa84f7"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "path": "resources/font/LICENSE.txt",
+        "blob": "6b3fac79c174c26493a02221040e802540e4efe7"
+      },
+      {
+        "path": "resources/material/LICENSE.txt",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "NaGaa95/sphaira",
+    "ref": "1.1.1",
+    "tree_sha": "162a96d7109e2c4cd3abd138b8034272ce2e95c6",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a"
+      },
+      {
+        "path": "sphaira/source/ff16/LICENSE.txt",
+        "blob": "25379e46fc4f4aef8782caee5db96e74d75b279e"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "tomvita/EdiZon-SE",
+    "ref": "3.8.37a",
+    "tree_sha": "3e06cff1fb7c4de34126fd8f9eda2283e525e558",
+    "gitlinks": [
+      {
+        "path": "libs/libnx",
+        "commit": "26876cec38b87481265af68351c12348994731e9"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "89e08fb002e48e22363b7b3789a5470ffe71fea1"
+      },
+      {
+        "path": "libs/lua/LICENSE.md",
+        "blob": "381feb23abb47c4587e4c3a9829b2a12c20b058f"
+      },
+      {
+        "path": "libs/nlohmann/LICENSE.md",
+        "blob": "6ff79936d4e9b41bf50a421457ee11ae87ca148d"
+      },
+      {
+        "path": "libs/nxpy/LICENSE.md",
+        "blob": "38203c36d9ac87af6f9b5896d331a9a5d0ec9d2c"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "retronx-team/sys-clk",
+    "ref": "2.0.2",
+    "tree_sha": "1fd95096eb08e21e390b50d8cc05223d0ebb6795",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "72648e0e6d57e091add81626bac7558d2ec00f12"
+      },
+      {
+        "path": "manager/LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "path": "manager/lib/borealis/COPYING",
+        "blob": "69a91e84560455557dc7d91b95284a786e084256"
+      },
+      {
+        "path": "manager/lib/borealis/LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "path": "manager/lib/borealis/library/include/borealis/extern/nanovg/LICENSE.txt",
+        "blob": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd"
+      },
+      {
+        "path": "manager/lib/borealis/library/lib/extern/nanovg/LICENSE.txt",
+        "blob": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd"
+      },
+      {
+        "path": "manager/lib/borealis/resources/inter/LICENSE.txt",
+        "blob": "39830805d9fcb47c7b5420728f9cdc21992a57c2"
+      },
+      {
+        "path": "manager/lib/borealis/resources/material/LICENSE.txt",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      },
+      {
+        "path": "manager/resources/fira/LICENSE.txt",
+        "blob": "5e4608f24a4b050232daa61b2d0d13cfe10317b6"
+      },
+      {
+        "path": "overlay/lib/tesla/LICENSE",
+        "blob": "89e08fb002e48e22363b7b3789a5470ffe71fea1"
+      },
+      {
+        "path": "sysmodule/lib/minIni/LICENSE",
+        "blob": "cbf8eb4cffb587e2384a63fa425af999b6e02016"
+      },
+      {
+        "path": "sysmodule/lib/minIni/NOTICE",
+        "blob": "dbd0bba03b202563c0079168e3ab5bcf6b39306f"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "switchbrew/nx-hbloader",
+    "ref": "v2.4.5",
+    "tree_sha": "82b95122c5ae8dc059bf23893ba7623c72c86773",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE.md",
+        "blob": "a25f02b5b932d8c8b80c2429fe2273d7979a1684"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  },
+  {
+    "repository": "switchbrew/nx-hbmenu",
+    "ref": "v3.6.1",
+    "tree_sha": "fd26270a4e4b6994886a57b0738d98229ab4094e",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE.md",
+        "blob": "a5704f43635bba0a0c7aef00fd2fbc484293f70e"
+      }
+    ],
+    "status": "source-tree-identified-not-binary-correspondence"
+  }
+]

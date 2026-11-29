@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "status": "not-approved-for-redistribution",
-  "scope": "all pinned distribution assets plus embedded HBL/hbmenu",
+  "status": "public-candidate-not-approved",
+  "scope": "all assets; public candidate excludes six unresolved-rights assets; public redistribution not yet approved",
   "records": [
     {
       "id": "atmosphere",
@@ -19,7 +19,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Revisar fuente correspondiente exacta de los binarios 4e3f37038 y dependencias de la distribución."
+      "notes": "Revisar fuente correspondiente exacta de los binarios 4e3f37038 y dependencias de la distribución.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "fusee",
@@ -37,7 +38,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "El binario corregido se publicó después de la release; confirmar commit exacto y fuente correspondiente."
+      "notes": "El binario corregido se publicó después de la release; confirmar commit exacto y fuente correspondiente.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "hekate-nyx",
@@ -55,7 +57,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Revisar dependencias y res.pak; para la variante modificada se conserva fuente completa y licencia en el kit."
+      "notes": "Revisar dependencias y res.pak; para la variante modificada se conserva fuente completa y licencia en el kit.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "hekate-payload",
@@ -73,7 +76,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente oficial de la release y variante localizada por separado; falta confirmar obligaciones completas."
+      "notes": "Fuente oficial de la release y variante localizada por separado; falta confirmar obligaciones completas.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "jksv",
@@ -91,7 +95,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y submódulos pendientes."
+      "notes": "Fuente correspondiente y submódulos pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "checkpoint",
@@ -109,7 +114,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y dependencias pendientes."
+      "notes": "Fuente correspondiente y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "goldleaf",
@@ -127,7 +133,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y dependencias pendientes."
+      "notes": "Fuente correspondiente y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "ascent-toolbox",
@@ -145,7 +152,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y dependencias pendientes."
+      "notes": "Fuente correspondiente y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "switch-time",
@@ -169,7 +177,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Conservar ambos avisos; verificar otras dependencias."
+      "notes": "Conservar ambos avisos; verificar otras dependencias.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "nx-activity-log",
@@ -187,7 +196,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Conservar aviso de tallbl0nde y revisar dependencias."
+      "notes": "Conservar aviso de tallbl0nde y revisar dependencias.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "nx-ovlloader",
@@ -205,7 +215,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Conservar aviso ISC y revisar dependencias."
+      "notes": "Conservar aviso ISC y revisar dependencias.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "ultrahand",
@@ -229,7 +240,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Revisar alcance de SUB_LICENSE, atribuciones, recursos y fuente correspondiente."
+      "notes": "Revisar alcance de SUB_LICENSE, atribuciones, recursos y fuente correspondiente.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "ovl-sysmodules",
@@ -247,7 +259,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y dependencias pendientes."
+      "notes": "Fuente correspondiente y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "status-monitor",
@@ -265,7 +278,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y dependencias pendientes."
+      "notes": "Fuente correspondiente y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "edizon-overlay",
@@ -276,7 +290,8 @@
       "evidence": [],
       "redistribution": "blocked-rights-unresolved",
       "source_correspondence": "pending",
-      "notes": "No se encontró licencia en raíz de la etiqueta; revisar upstream y autorización del fork."
+      "notes": "No se encontró licencia en raíz de la etiqueta; revisar upstream y autorización del fork.",
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "awoo",
@@ -300,7 +315,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Conservar aviso MIT de Adubbz y fuente correspondiente."
+      "notes": "Conservar aviso MIT de Adubbz y fuente correspondiente.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "tinwoo",
@@ -311,7 +327,8 @@
       "evidence": [],
       "redistribution": "blocked-rights-unresolved",
       "source_correspondence": "pending",
-      "notes": "Repositorio de releases sin LICENSE en raíz; localizar código correspondiente y permisos."
+      "notes": "Repositorio de releases sin LICENSE en raíz; localizar código correspondiente y permisos.",
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "linkalho",
@@ -329,7 +346,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente y dependencias pendientes."
+      "notes": "Fuente correspondiente y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "wiliwili",
@@ -347,7 +365,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Revisar dependencias y recursos para la variante Switch."
+      "notes": "Revisar dependencias y recursos para la variante Switch.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "sphaira",
@@ -365,7 +384,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente a la variante Switch, recursos y dependencias pendientes."
+      "notes": "Fuente correspondiente a la variante Switch, recursos y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "edizon-se",
@@ -383,7 +403,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Fuente correspondiente, recursos y dependencias pendientes."
+      "notes": "Fuente correspondiente, recursos y dependencias pendientes.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "sys-clk",
@@ -401,7 +422,8 @@
       ],
       "redistribution": "pending-compliance",
       "source_correspondence": "pending",
-      "notes": "Conservar aviso Beerware; revisar licencias de gestor, overlay, módulo y dependencias."
+      "notes": "Conservar aviso Beerware; revisar licencias de gestor, overlay, módulo y dependencias.",
+      "distribution_scope": "public-candidate-pending-compliance"
     },
     {
       "id": "n-xplorer",
@@ -412,7 +434,8 @@
       "evidence": [],
       "redistribution": "blocked-rights-unresolved",
       "source_correspondence": "pending",
-      "notes": "No LICENSE en raíz de la etiqueta, código y logo derivados de terceros; permiso pendiente."
+      "notes": "No LICENSE en raíz de la etiqueta, código y logo derivados de terceros; permiso pendiente.",
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "tencent-switcher",
@@ -430,7 +453,8 @@
       ],
       "redistribution": "blocked-rights-unresolved",
       "source_correspondence": "pending",
-      "notes": "README añade prohibición de uso comercial que contradice los permisos GPL; aclarar con autor."
+      "notes": "README añade prohibición de uso comercial que contradice los permisos GPL; aclarar con autor.",
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "dbi",
@@ -441,7 +465,8 @@
       "evidence": [],
       "redistribution": "blocked-rights-unresolved",
       "source_correspondence": "pending",
-      "notes": "Licencia del ejecutable DBI no establecida. El README de DBIPatcher no otorga derechos sobre DBI."
+      "notes": "Licencia del ejecutable DBI no establecida. El README de DBIPatcher no otorga derechos sobre DBI.",
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "dbi-es419",
@@ -452,7 +477,8 @@
       "evidence": [],
       "redistribution": "blocked-rights-unresolved",
       "source_correspondence": "pending",
-      "notes": "README de DBIPatcher declara MIT; falta archivo de licencia y alcance sobre traducción binaria."
+      "notes": "README de DBIPatcher declara MIT; falta archivo de licencia y alcance sobre traducción binaria.",
+      "distribution_scope": "local-opt-in-only"
     }
   ],
   "embedded": [

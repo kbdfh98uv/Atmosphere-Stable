@@ -66,7 +66,7 @@
     {
       "name": "EdiZon Overlay",
       "version": "2026-10-26",
-      "review": "pinned-experimental",
+      "review": "optional-local-only-license-unresolved",
       "translation": "pending",
       "asset_id": "edizon-overlay"
     },
@@ -101,7 +101,7 @@
     {
       "name": "DBI",
       "version": "921",
-      "review": "optional-local-only-license-pending",
+      "review": "optional-local-only-license-unresolved",
       "translation": "es419-available",
       "asset_id": "dbi"
     },
@@ -143,7 +143,7 @@
     {
       "name": "N-Xplorer",
       "version": "2025.11.15",
-      "review": "pinned-local-development-prerelease",
+      "review": "optional-local-only-license-unresolved",
       "translation": "pending",
       "asset_id": "n-xplorer"
     },
@@ -171,14 +171,14 @@
     {
       "name": "Tencent Switcher GUI",
       "version": "0.1.2",
-      "review": "pinned-local-development-prerelease",
+      "review": "optional-local-only-license-unresolved",
       "translation": "pending",
       "asset_id": "tencent-switcher"
     },
     {
       "name": "TinWoo",
       "version": "1.0.28",
-      "review": "pinned-experimental",
+      "review": "optional-local-only-license-unresolved",
       "translation": "pending",
       "asset_id": "tinwoo"
     },
@@ -376,19 +376,6 @@
       "status": "experimental"
     },
     {
-      "id": "edizon-overlay",
-      "version": "1.0.8",
-      "source": "zdm65477730/EdiZon-Overlay",
-      "url": "https://github.com/zdm65477730/EdiZon-Overlay/releases/download/v1.0.8/EdiZon.zip",
-      "sha256": "2a0db93c174fcfdb1733fd2a3d727b5d9cfc661c02cb559b4af1cea2df270e22",
-      "format": "zip-member",
-      "member": "EdiZon.ovl",
-      "destination": "switch/.overlays/EdiZon.ovl",
-      "translation": "pending",
-      "redistribution": "pending",
-      "status": "experimental"
-    },
-    {
       "id": "awoo",
       "version": "1.3.6",
       "source": "Huntereb/Awoo-Installer",
@@ -410,19 +397,6 @@
           "es-419"
         ]
       }
-    },
-    {
-      "id": "tinwoo",
-      "version": "1.0.28",
-      "source": "mrdude2478/Tinwoo-Release",
-      "url": "https://github.com/mrdude2478/Tinwoo-Release/releases/download/1.0.28/Tinwoo-Installer.zip",
-      "sha256": "8678877a9018a5f8b3b2a3db68016b2f890325c974c49c1078a584abe747e576",
-      "format": "zip-member",
-      "member": "Tinwoo.nro",
-      "destination": "switch/tinwoo/Tinwoo.nro",
-      "translation": "pending",
-      "redistribution": "pending",
-      "status": "experimental"
     },
     {
       "id": "linkalho",
@@ -521,6 +495,64 @@
       "translation": "pending",
       "autostart": false,
       "license": "pending"
+    }
+  ],
+  "optional_dbi_assets": [
+    {
+      "id": "dbi",
+      "version": "921",
+      "source": "rashevskyv/DBIPatcher",
+      "url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/DBI.nro",
+      "sha256": "1f8ccd8d9d8a944b3be3ef6d3c0ef9f4b433fb94d40747ce0b129be5ad310082",
+      "format": "file",
+      "redistribution": "pending",
+      "destination": "switch/DBI/DBI.nro",
+      "translation": "es419-available",
+      "license": "unverified-binary",
+      "distribution_scope": "local-opt-in-only"
+    },
+    {
+      "id": "dbi-es419",
+      "version": "921",
+      "source": "rashevskyv/DBIPatcher",
+      "url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/translation_es419.bin",
+      "sha256": "567c6ba222b392a48d23ea801d81a02c1f3db02eb04626552fc9596ee84f9749",
+      "format": "file",
+      "redistribution": "pending",
+      "destination": "switch/DBI/translation.bin",
+      "translation": "es419",
+      "license": "translation-project-MIT-claimed",
+      "distribution_scope": "local-opt-in-only"
+    }
+  ],
+  "optional_local_assets": [
+    {
+      "id": "edizon-overlay",
+      "version": "1.0.8",
+      "source": "zdm65477730/EdiZon-Overlay",
+      "url": "https://github.com/zdm65477730/EdiZon-Overlay/releases/download/v1.0.8/EdiZon.zip",
+      "sha256": "2a0db93c174fcfdb1733fd2a3d727b5d9cfc661c02cb559b4af1cea2df270e22",
+      "format": "zip-member",
+      "member": "EdiZon.ovl",
+      "destination": "switch/.overlays/EdiZon.ovl",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental",
+      "distribution_scope": "local-opt-in-only"
+    },
+    {
+      "id": "tinwoo",
+      "version": "1.0.28",
+      "source": "mrdude2478/Tinwoo-Release",
+      "url": "https://github.com/mrdude2478/Tinwoo-Release/releases/download/1.0.28/Tinwoo-Installer.zip",
+      "sha256": "8678877a9018a5f8b3b2a3db68016b2f890325c974c49c1078a584abe747e576",
+      "format": "zip-member",
+      "member": "Tinwoo.nro",
+      "destination": "switch/tinwoo/Tinwoo.nro",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental",
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "n-xplorer",
@@ -533,7 +565,8 @@
       "translation": "pending",
       "redistribution": "blocked-license-not-found",
       "release_asset_id": 316929259,
-      "prerelease": true
+      "prerelease": true,
+      "distribution_scope": "local-opt-in-only"
     },
     {
       "id": "tencent-switcher",
@@ -555,33 +588,8 @@
       "release_asset_id": 75315057,
       "translation": "pending",
       "redistribution": "blocked-conflicting-license-terms",
-      "prerelease": true
-    }
-  ],
-  "optional_dbi_assets": [
-    {
-      "id": "dbi",
-      "version": "921",
-      "source": "rashevskyv/DBIPatcher",
-      "url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/DBI.nro",
-      "sha256": "1f8ccd8d9d8a944b3be3ef6d3c0ef9f4b433fb94d40747ce0b129be5ad310082",
-      "format": "file",
-      "redistribution": "pending",
-      "destination": "switch/DBI/DBI.nro",
-      "translation": "es419-available",
-      "license": "unverified-binary"
-    },
-    {
-      "id": "dbi-es419",
-      "version": "921",
-      "source": "rashevskyv/DBIPatcher",
-      "url": "https://github.com/rashevskyv/DBIPatcher/releases/download/921/translation_es419.bin",
-      "sha256": "567c6ba222b392a48d23ea801d81a02c1f3db02eb04626552fc9596ee84f9749",
-      "format": "file",
-      "redistribution": "pending",
-      "destination": "switch/DBI/translation.bin",
-      "translation": "es419",
-      "license": "translation-project-MIT-claimed"
+      "prerelease": true,
+      "distribution_scope": "local-opt-in-only"
     }
   ]
 }

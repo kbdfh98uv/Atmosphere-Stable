@@ -11,7 +11,7 @@ import urllib.request
 import zipfile
 from stable_inventory import write_inventory
 from stable_brand import build_assets, manifest as brand_manifest
-from release_guard import load as load_audit, validate as validate_audit, selected_copies, selected_notices
+from release_guard import load as load_audit, validate as validate_audit, selected_copies, selected_notices, select_assets, require_public
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -195,6 +195,9 @@ def main():
     parser.add_argument("--hekate-bin", type=Path, help="Hekate ES experimental de CI")
     parser.add_argument("--hekate-sha256", help="SHA-256 esperado de Hekate ES")
     parser.add_argument("--local-dbi", action="store_true", help="Descarga local opcional; no implica permiso de redistribucion")
+    parser.add_argument("--local-module", action="append", default=[], choices=("edizon-overlay","tinwoo","n-xplorer","tencent-switcher"),
+                        help="Módulo local opcional (no redistribuir); repetir para varios")
+    parser.add_argument("--public", action="store_true", help="Exigir aprobación de redistribución binaria antes de descargar")
     args = parser.parse_args()
     if bool(args.nyx_bin) != bool(args.nyx_sha256):
         parser.error("--nyx-bin y --nyx-sha256 deben utilizarse juntos")
@@ -210,20 +213,23 @@ def main():
     if output.exists():
         parser.error("El directorio de salida debe ser nuevo")
     manifest = json.loads((ROOT / "stable/components.json").read_text(encoding="utf-8"))
+    assets = select_assets(manifest, args.profile, args.local_module, args.local_dbi)
+    if args.public:
+        if args.local_module or args.local_dbi:
+            parser.error("Los módulos locales no pueden incluirse en un paquete público")
+        if args.nyx_bin or args.hekate_bin or args.brand or args.experimental_boot:
+            parser.error("Las variantes experimentales aún no están aprobadas para redistribución")
+        _, audit = load_audit()
+        validate_audit(manifest, audit)
+        try:
+            require_public(audit, {a["id"] for a in assets})
+        except ValueError as exc:
+            parser.error(str(exc))
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output.parent) as work:
         stage = Path(work) / "sd"
         stage.mkdir()
         seen = {}
-        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile in ("homebrew", "overlays", "extras", "tools") else [])
-        if args.profile in ("overlays", "extras", "tools"):
-            assets += manifest["overlay_assets"]
-        if args.profile in ("extras", "tools"):
-            assets += manifest["extra_assets"]
-        if args.profile == "tools":
-            assets += manifest["tools_assets"]
-        if args.local_dbi:
-            assets += manifest["optional_dbi_assets"]
         for asset in assets:
             print(f"Verificando {asset['id']}...", flush=True)
             with urllib.request.urlopen(asset["url"], timeout=90) as response:
@@ -252,7 +258,7 @@ def main():
         if output.exists():
             raise FileExistsError(output)
         install_notices(stage, assets, seen)
-        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin), bool(args.hekate_bin), args.brand)
+        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin), bool(args.hekate_bin), args.brand, "public" if args.public else "local")
         stage.rename(output)
     print(f"Perfil {args.profile} verificado: {output}")
 

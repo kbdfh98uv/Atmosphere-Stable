@@ -23,7 +23,7 @@ jobs:
         run: |
           python scripts/release_guard.py
           set +e
-          python scripts/release_guard.py --require-ready
+          python scripts/release_guard.py --profile tools --require-ready
           status=$?
           set -e
           test "$status" -eq 2
@@ -44,6 +44,24 @@ jobs:
           test -s "${RUNNER_TEMP}/stable-tools-dbi/switch/DBI/translation.bin"
           test ! -e "${RUNNER_TEMP}/stable-tools-dbi/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
           test ! -e "${RUNNER_TEMP}/stable-tools-dbi/atmosphere/contents/420000000007E51A/flags/boot2.flag"
+      - name: Verificar módulos locales opcionales explícitos
+        run: |
+          python scripts/stable_build.py --profile tools --local-dbi --local-module edizon-overlay --local-module tinwoo --local-module n-xplorer --local-module tencent-switcher --output "${RUNNER_TEMP}/stable-tools-local-all"
+          python scripts/stable_inventory.py "${RUNNER_TEMP}/stable-tools-local-all"
+      - name: Comprobar rechazo de distribución pública antes de descargar
+        run: |
+          set +e
+          python scripts/stable_build.py --profile tools --public --local-dbi --output "${RUNNER_TEMP}/public-must-not-exist"
+          status=$?
+          set -e
+          test "$status" -eq 2
+          test ! -e "${RUNNER_TEMP}/public-must-not-exist"
+          set +e
+          python scripts/stable_build.py --profile tools --public --output "${RUNNER_TEMP}/public-must-not-exist"
+          status=$?
+          set -e
+          test "$status" -eq 2
+          test ! -e "${RUNNER_TEMP}/public-must-not-exist"
       - name: Verificar servicios desactivados
         run: |
           test -f "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/exefs.nsp"
@@ -52,7 +70,7 @@ jobs:
       - name: Verificar y registrar inventarios de perfiles
         run: |
           mkdir -p profile-reports
-          for profile in base homebrew overlays extras tools tools-dbi; do
+          for profile in base homebrew overlays extras tools tools-dbi tools-local-all; do
             stage="${RUNNER_TEMP}/stable-$profile"
             python scripts/stable_inventory.py "$stage" > "profile-reports/$profile-verification.json"
             cat "profile-reports/$profile-verification.json"

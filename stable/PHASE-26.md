@@ -1,0 +1,8 @@
+# Fase 26 — exclusión de módulos locales y evidencia de fuentes
+
+
+## Separación de perfiles públicos y módulos locales
+
+Los perfiles predeterminados excluyen permanentemente los seis activos con derechos no resueltos: EdiZon Overlay, TinWoo, N-Xplorer, Tencent Switcher GUI, DBI y DBI ES-419. Se descargan exclusivamente mediante `--local-module` (repetible) o `--local-dbi`. Los inventarios registran el ámbito local de los activos. El flag `--public` valida el subconjunto seleccionado antes de descargar, rechaza cualquier módulo opcional y sigue bloqueado mientras existan evidencias de cumplimiento pendientes. El hecho de excluir seis activos no aprueba automáticamente los otros veinte activos ni los dos componentes embebidos. Las referencias de fuente y dependencias directas se inventarían en `stable/source-provenance/`; su presencia no demuestra correspondencia con los ejecutables.
+
+Los 20 repositorios/referencias de los activos candidatos, contando HBL y hbmenu y deduplicando Atmosphère y Hekate, se consultaron por su árbol y se registraron sus gitlinks y rutas de licencias. JKSV requirió resolver la etiqueta con barras al commit d39fd80a208b7c802d12edb12f362506a0addb47. Esto identifica versiones y submódulos directos; no constituye una reconstrucción de fuentes correspondientes ni una auditoría de dependencias transitivas. Las seis exclusiones se prueban en todos los perfiles predeterminados. El CI también prueba la selección explícita de todos los módulos locales, verifica su inventario y comprueba que --public falla antes de descargar mientras la auditoría no esté aprobada. No se publica paquete binario.

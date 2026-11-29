@@ -5,7 +5,9 @@ import json
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-GROUPS=("assets","homebrew_assets","overlay_assets","extra_assets","tools_assets","optional_dbi_assets")
+GROUPS=("assets","homebrew_assets","overlay_assets","extra_assets","tools_assets","optional_local_assets","optional_dbi_assets")
+LOCAL_ONLY=frozenset(("edizon-overlay","tinwoo","n-xplorer","tencent-switcher","dbi","dbi-es419"))
+PROFILES=("base","homebrew","overlays","extras","tools")
 
 def load():
     return (json.loads((ROOT/"stable/components.json").read_text(encoding="utf-8")),
@@ -25,6 +27,15 @@ def validate(manifest,audit,root=ROOT):
         a=index[r["id"]]
         if (r["version"],r["repository"],r["asset_sha256"])!=(a["version"],a["source"],a["sha256"]):
             raise ValueError("Stale audit: "+r["id"])
+    optional = {a["id"] for group in ("optional_local_assets","optional_dbi_assets") for a in manifest[group]}
+    if optional != LOCAL_ONLY:
+        raise ValueError("Local-only exclusion policy changed")
+    for r in records:
+        scope = "local-opt-in-only" if r["id"] in LOCAL_ONLY else "public-candidate-pending-compliance"
+        if r.get("distribution_scope") != scope:
+            raise ValueError("Unexpected distribution scope: "+r["id"])
+        if r["id"] in LOCAL_ONLY and r["redistribution"] == "approved":
+            raise ValueError("Local-only component must not be approved for public distribution")
     if {r["id"] for r in audit["embedded"]}!={"hbl","hbmenu"}:
         raise ValueError("Embedded licenses missing")
     for r in records+audit["embedded"]:
@@ -39,9 +50,37 @@ def validate(manifest,audit,root=ROOT):
                 raise ValueError("License copy changed: "+e["copy"])
     return records
 
-def blockers(audit):
+def select_assets(manifest,profile,local_modules=(),local_dbi=False):
+    if profile not in PROFILES:
+        raise ValueError("Unknown profile")
+    idx=PROFILES.index(profile)
+    assets=list(manifest["assets"])
+    for level,group in enumerate(("homebrew_assets","overlay_assets","extra_assets","tools_assets"),1):
+        if idx>=level:
+            assets.extend(manifest[group])
+    if {a["id"] for a in assets} & LOCAL_ONLY:
+        raise ValueError("Local-only asset leaked into default profile")
+    modules=list(local_modules)
+    optional={a["id"]:a for a in manifest["optional_local_assets"]}
+    if len(modules)!=len(set(modules)) or not set(modules)<=set(optional):
+        raise ValueError("Invalid optional modules")
+    assets.extend(optional[k] for k in modules)
+    if local_dbi:
+        assets.extend(manifest["optional_dbi_assets"])
+    return assets
+
+def blockers(audit,ids=None):
+    records=audit["records"]+audit["embedded"] if ids is None else selected_records(audit,ids)
     return [{"id":r["id"],"status":r["redistribution"],"notes":r["notes"]}
-            for r in audit["records"]+audit["embedded"] if r["redistribution"]!="approved"]
+            for r in records if r["redistribution"]!="approved"]
+
+def require_public(audit,ids):
+    if set(ids)&LOCAL_ONLY:
+        raise ValueError("Local-only modules cannot enter a public binary package")
+    pending=blockers(audit,ids)
+    if pending:
+        raise ValueError("Public redistribution not approved: "+", ".join(r["id"] for r in pending))
+
 
 def selected_records(audit,ids):
     records=[r for r in audit["records"] if r["id"] in ids]
@@ -66,11 +105,14 @@ def selected_notices(audit,ids):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--require-ready",action="store_true")
+    p.add_argument("--profile",choices=PROFILES)
     args=p.parse_args()
     manifest,audit=load()
     validate(manifest,audit)
-    pending=blockers(audit)
+    ids={a["id"] for a in select_assets(manifest,args.profile)} if args.profile else None
+    pending=blockers(audit,ids)
     print(json.dumps({"evidence_valid":True,"release_ready":not pending,
-                      "component_count":len(audit["records"])+len(audit["embedded"]),
+                      "component_count":len(audit["records"])+len(audit["embedded"]) if ids is None else len(selected_records(audit,ids)),
+                      "profile":args.profile,"local_only_exclusion_verified":True,
                       "blockers":pending},indent=2,ensure_ascii=False))
     raise SystemExit(2 if args.require_ready and pending else 0)

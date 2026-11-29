@@ -63,3 +63,7 @@ Identidad visual original de desarrollo: opción `--brand` con `--experimental-b
 La auditoría de licencias está en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). El comando `python scripts/release_guard.py --require-ready` bloquea la redistribución integral mientras queden revisiones pendientes.
 
 Consulta el [borrador de notas](RELEASE-NOTES-DRAFT.md), [changelog](CHANGELOG.md) y [lista de validación física](stable/CONSOLE-VALIDATION.md). No se autoriza publicación ni merge a master.
+
+## Separación de perfiles públicos y módulos locales
+
+Los perfiles predeterminados excluyen permanentemente los seis activos con derechos no resueltos: EdiZon Overlay, TinWoo, N-Xplorer, Tencent Switcher GUI, DBI y DBI ES-419. Se descargan exclusivamente mediante `--local-module` (repetible) o `--local-dbi`. Los inventarios registran el ámbito local de los activos. El flag `--public` valida el subconjunto seleccionado antes de descargar, rechaza cualquier módulo opcional y sigue bloqueado mientras existan evidencias de cumplimiento pendientes. El hecho de excluir seis activos no aprueba automáticamente los otros veinte activos ni los dos componentes embebidos. Las referencias de fuente y dependencias directas se inventarían en `stable/source-provenance/`; su presencia no demuestra correspondencia con los ejecutables.
