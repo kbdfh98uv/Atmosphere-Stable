@@ -47,6 +47,13 @@ def translate(source):
             raise ValueError("La etiqueta eMMC y su comparacion deben coincidir")
     if b'else\n\t\treturn LV_RES_OK;' not in by_name["gui_emmc_tools.c"]:
         raise ValueError("El selector eMMC debe rechazar acciones desconocidas")
+    # Launch and More Configs are selected by an upstream text comparison.
+    main = by_name["gui.c"]
+    if (main.count(b'+ 8,"Iniciar#"') != 1
+            or main.count(b'" Iniciar#"') != 1
+            or main.count(b'" Otras config.#"') != 1
+            or b'+ 8,"Launch#"' in main):
+        raise ValueError("Las etiquetas de arranque no coinciden con el selector")
     for path, data in changes:
         path.write_bytes(data)
     print(f"Nyx: {sum(len(i['replacements']) + sum(r['count'] for r in i.get('counted_replacements', [])) for i in manifest['files'])} sustituciones en {len(changes)} archivos")

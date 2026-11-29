@@ -207,6 +207,12 @@
           "new": "lv_mbox_set_text(mbox, \"#FF8000 Quieres realmente#\\n#FF8000 recargar Hekate y Nyx?#\\n\\n\"\n\t\t\"Esto tambien comprueba\\n#96FF00 bootloader/update.bin#\\npara buscar actualizaciones de Hekate\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Thanks to: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Greetings to: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Open source and free packages used:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
+          "new": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Agradecimientos: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Saludos a: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Paquetes libres y de codigo abierto:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -378,6 +384,30 @@
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to calibrate the touchscreen module.\\n\"\n\t\t\"#FF8000 This can fix any issues with touchscreen in Nyx and HOS.#\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite calibrar la pantalla tactil.\\n\"\n\t\t\"#FF8000 Puede solucionar problemas tactiles en Nyx y HOS.#\");",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Control the PC via the device\\'s touchscreen.\\n\"\n\t\t\"#C7EA46 Two fingers tap acts like a# #FF8000 Right click##C7EA46 .#\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Controla el PC con la pantalla tactil de la consola.\\n\"\n\t\t\"#C7EA46 Tocar con dos dedos equivale al# #FF8000 clic derecho##C7EA46 .#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lb_desc, \"#FFDD00 Failed to init SD!#\");",
+          "new": "lv_label_set_text(lb_desc, \"#FFDD00 Error al iniciar SD!#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"#C7EA46 USB mass storage#, #C7EA46 gamepad# and other USB tools.\\n\"\n\t\t\"Mass storage can mount SD, eMMC and emuMMC. The\\n\"\n\t\t\"gamepad transforms the Switch into an input device.#\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"#C7EA46 Almacenamiento USB#, #C7EA46 mando# y otras herramientas USB.\\n\"\n\t\t\"El almacenamiento permite montar SD, eMMC y emuMMC. El\\n\"\n\t\t\"mando convierte la Switch en un dispositivo de entrada.#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to fix the archive bit for all folders including the\\n\"\n\t\t\"root and emuMMC \\'Nintendo\\' folders.\\n\"\n\t\t\"#C7EA46 It sets the archive bit to folders named with ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Use that option when you have corruption messages.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite reparar el bit de archivo en todas las carpetas, incluidas\\n\"\n\t\t\"las carpetas \\'Nintendo\\' de la raiz y de emuMMC.\\n\"\n\t\t\"#C7EA46 Establece el bit de archivo en carpetas con nombre ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Usa esta opcion si aparecen mensajes de corrupcion.#\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -561,6 +591,18 @@
           "new": "lv_label_set_text(lb_desc3,\n\t\t\"#00DDFF Sistema FAT detectado:#\\n\"\n\t\t\"Sistema de archivos:\\n\"\n\t\t\"Cluster:\\n\"\n\t\t\"Libre/total:\"\n\t);",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Burnt Fuses (ODM 7/6):#\\n\"\n\t\t\"ODM Fields (4/6/7):\\n\"\n\t\t\"Secure Boot Key (SBK):\\n\"\n\t\t\"Device Key (DK):\\n\"\n\t\t\"Public Key (PK SHA256):\\n\\n\"\n\t\t\"HOS Keygen Revision:\\n\"\n\t\t\"USB Controller (BROM):\\n\"\n\t\t\"Final Test Revision:\\n\"\n\t\t\"Chip Probing Revision:\\n\"\n\t\t\"BootROM Revision:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"Product Code:\\n\"\n\t\t\"Vendor Code:\\n\"\n\t\t\"FAB/LOT Code:\\n\"\n\t\t\"Wafer ID:\\n\"\n\t\t\"X Coordinate:\\n\"\n\t\t\"Y Coordinate:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revision Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revision prueba final:\\n\"\n\t\t\"Revision prueba del chip:\\n\"\n\t\t\"Revision BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"Codigo producto:\\n\"\n\t\t\"Codigo fabricante:\\n\"\n\t\t\"Codigo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"Rev. HW:\\n\"\n\t\t\"Rev. FW:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Potencia max.:\\n\"\n\t\t\"Bus inicial:\"\n\t);",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -725,6 +767,18 @@
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"When Shutdown is used from HOS, the device wakes up after\\n\"\n\t\t\"15s. Enable this to automatically power off on the next\\npayload injection.\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Al apagar desde HOS, la consola se activa tras\\n\"\n\t\t\"15 s. Activa esto para apagarla al inyectar el siguiente\\npayload.\");",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"It checks fuses and applies the patch automatically\\n\"\n\t\t\"if higher firmware. It is now a global config and set\\n\"\n\t\t\"at auto by default. (ON: Auto)\\n\\n\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Comprueba los fusibles y aplica el parche automaticamente\\n\"\n\t\t\"si el firmware es superior. Es un ajuste global y esta\\n\"\n\t\t\"en automatico por defecto. (ON: Auto)\\n\\n\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"If #FF8000 FSS0# is used in the selected boot entry, the reboot 2 payload\\n\"\n\t\t\"binary will be checked and forced to be updated to hekate.\\n\\n\\n\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Si la entrada de arranque usa #FF8000 FSS0#, el archivo reboot 2 payload\\n\"\n\t\t\"se comprueba y se fuerza su actualizacion a Hekate.\\n\\n\\n\\n\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
