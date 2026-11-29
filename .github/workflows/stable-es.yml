@@ -163,3 +163,44 @@ jobs:
           name: hekate-6.5.5-es-experimental
           path: hekate-artifact/
           if-no-files-found: error
+  experimental-kit:
+    needs: [test, hekate-build, nyx-integration]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: CTCaer/hekate
+          ref: 8e1392df4569ac501a115867056b13c361429e9e
+          path: upstream-source
+      - uses: actions/download-artifact@v4
+        with:
+          name: hekate-6.5.5-es-experimental
+          path: validation-kit/hekate
+      - uses: actions/download-artifact@v4
+        with:
+          name: nyx-1.9.5-es-experimental
+          path: validation-kit/nyx
+      - name: Verificar binarios y reconstruir fuentes correspondientes
+        run: |
+          (cd validation-kit/hekate && sha256sum -c SHA256SUMS)
+          (cd validation-kit/nyx && sha256sum -c SHA256SUMS)
+          for component in hekate nyx; do
+            test "$(cat validation-kit/$component/source-commit.txt)" = "8e1392df4569ac501a115867056b13c361429e9e"
+            mkdir -p "${RUNNER_TEMP}/$component-source"
+            git -C upstream-source archive HEAD | tar -x -C "${RUNNER_TEMP}/$component-source"
+            python3 "scripts/localize_$component.py" "${RUNNER_TEMP}/$component-source"
+            (cd "${RUNNER_TEMP}/$component-source" && git apply --reverse --check "$GITHUB_WORKSPACE/validation-kit/$component/$component-es.patch")
+            tar -czf "validation-kit/$component/source.tar.gz" -C "${RUNNER_TEMP}/$component-source" .
+            cp "translations/$component/strings.json" "validation-kit/$component/strings.json"
+            cp "scripts/localize_$component.py" "validation-kit/$component/localize.py"
+          done
+          cp stable/EXPERIMENTAL-KIT.md validation-kit/README.md
+          cp .github/workflows/stable-es.yml validation-kit/build-workflow.yml
+          printf '%s\n' "$GITHUB_SHA" > validation-kit/distribution-commit.txt
+          (cd validation-kit && find . -type f ! -path './SHA256SUMS' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hekate-nyx-es-validation-kit
+          path: validation-kit/
+          if-no-files-found: error

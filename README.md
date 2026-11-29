@@ -43,3 +43,5 @@ El CI genera un artefacto de Nyx 1.9.5 ES experimental y verifica su integració
 El perfil `extras` experimental añade aplicaciones y overlays seleccionados de archivos ZIP verificados. Solo extrae un miembro NRO/OVL identificado por nombre; no importa configuraciones ni banderas de arranque de terceros. La funcionalidad, recursos adicionales, traducciones y licencias de redistribución siguen pendientes de revisión. No se publica como release.
 
 El perfil `tools` amplía extras con Sphaira, EdiZon-SE y sys-clk sin arranque automático ni perfiles de frecuencias. DBI 921 en español latinoamericano queda como descarga local opcional (`--local-dbi`), no se incluye en los artefactos publicados mientras no se aclare el permiso sobre su binario. Los componentes no están validados en consola.
+
+El trabajo `experimental-kit` prepara un artefacto combinado de Hekate/Nyx ES con fuentes, licencias, parches y comprobaciones. Es un kit experimental de validación, no un paquete SD completo ni una release instalable. Consulte [sus instrucciones](stable/EXPERIMENTAL-KIT.md).
