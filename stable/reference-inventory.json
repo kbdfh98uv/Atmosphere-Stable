@@ -1,0 +1,1447 @@
+[
+  {
+    "path": "readme.jpg",
+    "size": 430295,
+    "crc": "AF29E388"
+  },
+  {
+    "path": "readme.txt",
+    "size": 32620,
+    "crc": "61FE8E5D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config/override_config.ini",
+    "size": 190,
+    "crc": "B91A9F8A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config/stratosphere.ini",
+    "size": 28,
+    "crc": "67C9C50C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config/system_settings.ini",
+    "size": 1462,
+    "crc": "F5921C18"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config_templates/boot2.flag",
+    "size": 0,
+    "crc": ""
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config_templates/emummc-ER00/ER00/raw_based",
+    "size": 0,
+    "crc": ""
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config_templates/emummc-ER00/emummc.ini",
+    "size": 89,
+    "crc": "9A95DC5B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config_templates/emummc-SD00/SD00/file_based",
+    "size": 0,
+    "crc": ""
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/config_templates/emummc-SD00/emummc.ini",
+    "size": 101,
+    "crc": "9BF1B43B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
+    "size": 177934,
+    "crc": "9656A9E0"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/contents/00FF0000636C6BFF/toolbox.json",
+    "size": 85,
+    "crc": "4DD6F722"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/contents/420000000007E51A/exefs.nsp",
+    "size": 24021,
+    "crc": "A7470B91"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/contents/420000000007E51A/toolbox.json",
+    "size": 88,
+    "crc": "03B87A9D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/02DCD930D0A7462451E9973AB2022D697C77614B.ips",
+    "size": 35,
+    "crc": "B608C8B9"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/03E4EB5556B98B327D1353E8AA2C7ADF2C544470.ips",
+    "size": 35,
+    "crc": "D6E45500"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/1114E9102F1EBCD1B0EAF19C927362CFCB8B5D2C.ips",
+    "size": 17,
+    "crc": "9C6336CA"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/127904316C924326084288641825FE5DC259AF6B.ips",
+    "size": 17,
+    "crc": "53C57F62"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/34E95FF2929B5B767DCFD41D108AD927D2D7F5DC.ips",
+    "size": 35,
+    "crc": "E4A8DADA"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/39E7884F7DDEA9BE4FF9F7187898FACC466A080A.ips",
+    "size": 35,
+    "crc": "04C45447"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/3B8BF56DBEC7225D2EE666B009C42C0DC4552010.ips",
+    "size": 35,
+    "crc": "F972F46F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/4A258ADE9176A7F263532C2A4C30187A0B00C012.ips",
+    "size": 17,
+    "crc": "06731513"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/4FB9AFAED8A9093A3D88F6D61158B1C165F9444A.ips",
+    "size": 17,
+    "crc": "744EA9A3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/5AA09E1AF740A91D0F73ADFAE81A63E8AC0610D2.ips",
+    "size": 35,
+    "crc": "D400B0CB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/621351EB04199CF0B7A899896C451F2FD1B7A1CE.ips",
+    "size": 17,
+    "crc": "E8873AB3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/632246E2E62ECBD0D2CC8FD7D2AB15964CAFC462.ips",
+    "size": 17,
+    "crc": "B8FB433E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/702CD302FB341300BB1D69C96C7FC66FB80BE599.ips",
+    "size": 17,
+    "crc": "BB1EBBB9"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/7135C20E752183914606CCE81293F24B738C3AEF.ips",
+    "size": 35,
+    "crc": "10EB22F6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/76935CA6235CA150D790D4DDF09CA3488AEF50D8.ips",
+    "size": 35,
+    "crc": "6E0AF3EF"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/897C2CF2777B3A8845640C096933ACE61DD12272.ips",
+    "size": 35,
+    "crc": "60D1BCCC"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/8B2E677DE5991C87B35E84F7DDB8056F62D4582E.ips",
+    "size": 35,
+    "crc": "AD22AE35"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/98BB737D9780E9FE3117981A77A09FF6756DBC2E.ips",
+    "size": 17,
+    "crc": "E507AD4C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/9C1B205852731D054B070529D320AD9649E7796C.ips",
+    "size": 35,
+    "crc": "ABA5EB53"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/A6E7D98BD335371E1B9A96F6241EA3E83B0C36F4.ips",
+    "size": 35,
+    "crc": "2FEE255D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/A9D9379170BA2E5490DCCE747A1C7286B7E4EF3D.ips",
+    "size": 17,
+    "crc": "1544608F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/C0BFC6518707AC975295A0B656A051DA885A9045.ips",
+    "size": 35,
+    "crc": "2FEE255D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/C6EB162251D3E1F4D7D1B20A8B807860C987B08A.ips",
+    "size": 17,
+    "crc": "1544608F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/CBF2D40A2210C4EE1137F80098DB776EAC7DDCC1.ips",
+    "size": 35,
+    "crc": "8761E3CD"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/CF84DE5278AE823734DE630A098C6B1AEEF12894.ips",
+    "size": 17,
+    "crc": "FE039AE8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/CF8FB4F82D3E2D56720E1EDB14AB06543343E042.ips",
+    "size": 35,
+    "crc": "04C45447"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/D0ECC9483E636AE19FE3E314DB41CB18019977D7.ips",
+    "size": 17,
+    "crc": "76FF598A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/D2D2430244D162C9FAABE8C89A58C6E3962160F1.ips",
+    "size": 35,
+    "crc": "4A9A5016"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/E581B1898637E5BC40DBC4AB8F0C6324447E05D1.ips",
+    "size": 35,
+    "crc": "8761E3CD"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/F48ABC3EF41A0555800127D172C9B8D2C653243A.ips",
+    "size": 35,
+    "crc": "56F80979"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/F65FBA401BAC3CDDEA4917DE22E8B426B3A6C3AD.ips",
+    "size": 35,
+    "crc": "47CE1A50"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/F86D615F9FC6F0D16C3458BE58C64594DBDAB0DF.ips",
+    "size": 35,
+    "crc": "A7E45947"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/F92CFF283777465AFBCC6E160C10EFE7AADC4D3C.ips",
+    "size": 35,
+    "crc": "A7E45947"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/es_patches/FBBDEC24489CB423E13226A8447BE27B7E7193B7.ips",
+    "size": 17,
+    "crc": "2C16AEBC"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/0C4C2220D90155B139E254179D2D35244B32C9C1.ips",
+    "size": 21,
+    "crc": "0C728AAB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/184A3F5734F456D0718FA35D15D8410A9BDFC537.ips",
+    "size": 21,
+    "crc": "0C728AAB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/1A7811338EBD94E04D0475C078809CB182AF739A.ips",
+    "size": 21,
+    "crc": "6F16C502"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/1BD31ABF1E3E607CA79B29CF7D7B10758FF93FA0.ips",
+    "size": 33,
+    "crc": "30EA5EC2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/22A811D739A648F3967343DAFEB7353C2EA942AB.ips",
+    "size": 21,
+    "crc": "F44325BA"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/2C3E24F46D131685B361FEE1F0570B985095E034.ips",
+    "size": 21,
+    "crc": "CD6BCF08"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/2E29B2674BF76671333C96F3272B1CA6CECF8477.ips",
+    "size": 33,
+    "crc": "7BB23E27"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/38774C42DFCB8B9D7AA61550D6AF7D335472556C.ips",
+    "size": 21,
+    "crc": "EC6F5F21"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/3AED90979B380C6415F975F5B784BEA2B4730E8C.ips",
+    "size": 21,
+    "crc": "6F16C502"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/43F10952AE80CFADC39A0BF59EA4E552EF4A4528.ips",
+    "size": 21,
+    "crc": "2EAF32F3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/440F71259BCA1E97EA3663CBD6EC9315951F9E96.ips",
+    "size": 21,
+    "crc": "06536D7C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/523D2C6E08D9BE4B512AD20AA5628B7BB06D73C2.ips",
+    "size": 21,
+    "crc": "749014E0"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/5835E2DADB4DD570DD811ABF521FA91AC3C7B717.ips",
+    "size": 21,
+    "crc": "FA6DB0F1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/5DA461C7B6CAE6B88EDF4F914F7CBCF0943B10BB.ips",
+    "size": 21,
+    "crc": "E930017E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/69E25CDEEED5C6520AC2AC8E5EAE01CD8FC46E40.ips",
+    "size": 21,
+    "crc": "E7BC33C6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/6F02D68B1DCD2AFFBAED14B5933F81F3C327E537.ips",
+    "size": 21,
+    "crc": "031E018F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/7A43F840337C28D453718843608EEFF78AFD460B.ips",
+    "size": 21,
+    "crc": "DF46A09A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/7DF07326B6B50CA37F19C1C44F9458406C536B30.ips",
+    "size": 21,
+    "crc": "7B14F334"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/881206E6B5078EFC4E2C30D7B33E33AD266538C6.ips",
+    "size": 21,
+    "crc": "FA6DB0F1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/88E62489B53EB7AF4D1A2B5ED21D2EFEB581BE16.ips",
+    "size": 21,
+    "crc": "C06F3B2A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/8CB532EA199207191F04CE3DDECEC854C7CF07D6.ips",
+    "size": 21,
+    "crc": "031E018F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/929014BFCFE462FD76B2BB3454FB304F63C73AC2.ips",
+    "size": 21,
+    "crc": "934C58AC"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/9C72C47F0310F7C9F487047D8EB42DBB96882088.ips",
+    "size": 21,
+    "crc": "7B14F334"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/A188828ADF447425D97901462EBF732D2E29BC4E.ips",
+    "size": 21,
+    "crc": "0C0F705D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/A2C3AEE4E5A954908BEBAEDEA2010095E9E521B2.ips",
+    "size": 21,
+    "crc": "E67D75F2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/A85F50FBA10E06A3EBA3D3FACB9E075B218C7D6D.ips",
+    "size": 21,
+    "crc": "E7BC33C6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/AD32FB6D8F36668C586E538E32576A8D6A3931C0.ips",
+    "size": 21,
+    "crc": "7DEF8F22"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/B206E5323EA13A4F1A4BE29FDAA0FB4341866DEB.ips",
+    "size": 21,
+    "crc": "C06F3B2A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/B6966381A806655B718F1BF11DB5FF836E3085F7.ips",
+    "size": 21,
+    "crc": "FE1E42BE"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/BA91B5A61E423F51FB83B2C9E6C153CC5AE27DCB.ips",
+    "size": 21,
+    "crc": "38A32340"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/D47D1506009B340829CD545B2A3F3AA7881FBADA.ips",
+    "size": 21,
+    "crc": "03F1F30B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/D82361E0D66DC01AFA3B5116532E5E1ED569C578.ips",
+    "size": 21,
+    "crc": "97021E19"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/E6BFDADD5C69E17D43B7C67E2B2EE8B2E50C8E1F.ips",
+    "size": 21,
+    "crc": "8DA2E6E4"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nfim_ctest/FD53CB863709DFFEC19C0889F61D4C424AFFD4ED.ips",
+    "size": 21,
+    "crc": "41014B0A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/0CDDAED25D1DEF356243866F7657B4026993996A.ips",
+    "size": 21,
+    "crc": "4DC93E9A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/412CA954A47280118C72280EFAEAC33F490793B6.ips",
+    "size": 19,
+    "crc": "C6912504"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/4240898DA430050F363C4F740C40514AE244AFFD.ips",
+    "size": 57,
+    "crc": "033EDB6A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/5CFAC5752420D8B8933A9A4D83FD58AAC3CEE112.ips",
+    "size": 33,
+    "crc": "817F1D5A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/7A0ECCE9375DC38BA907EE7F9F4BD6046075AF96.ips",
+    "size": 33,
+    "crc": "3A16D738"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/9A576C1A8BE653CD24C88A8C239DADA3E1EF73F8.ips",
+    "size": 19,
+    "crc": "BD29C35F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/B469C48D7102CC0BA09AC447249E43F9BAAC245E.ips",
+    "size": 21,
+    "crc": "2B7B02F6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/C14BC0AD5027F6B6B49A5A6B2D52D5E8306EE1D2.ips",
+    "size": 19,
+    "crc": "E1CB0C0C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/C54A1B3EB06FF3F5DCCBAC1AEFD5CA5459A2A6E6.ips",
+    "size": 19,
+    "crc": "791ECB77"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/CC269DEA7E3AE16FAA39215F5A1CEF5C82FA1C00.ips",
+    "size": 19,
+    "crc": "C6912504"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/exefs_patches/nim-prodinfo-blank-fix/DAEEEF46027BA6E83688C05C396E6C6B17F29001.ips",
+    "size": 19,
+    "crc": "32825AA7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/hbl.nsp",
+    "size": 40946,
+    "crc": "0B7DC9B6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/hbl_html/accessible-urls/accessible-urls.txt",
+    "size": 7,
+    "crc": "3961FC01"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/hosts/default.txt",
+    "size": 99,
+    "crc": "B13B79EC"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/hosts/emummc.txt",
+    "size": 1234,
+    "crc": "71A85CAE"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/hosts/sysmmc.txt",
+    "size": 1234,
+    "crc": "71A85CAE"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/01ED6B874C1FEF414B23E2B52FD775E560721BB93FD716D4EA66479CC23A4831.ips",
+    "size": 29,
+    "crc": "7DC5D896"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/02D5ABAAFD20C8B0633AA0DBAEE0377EF526CE6AD2AC6F2CAD7180CE69E74311.ips",
+    "size": 44,
+    "crc": "BCD32A5F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/06E90719595A010C6246FF70946F10FB367A00BBD8B7D8D1F25CCE0B458D7E89.ips",
+    "size": 44,
+    "crc": "BCD32A5F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/073099D7C6AD7D8983BC7ADD932BE3D1243193792E0920955DBC17F5794FDE28.ips",
+    "size": 44,
+    "crc": "2E43B09B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/0BA15BB304B505633B6DA6B2C6E991B6A06EBAFB3378DF02BF6B494075976F06.ips",
+    "size": 17,
+    "crc": "E816EEA6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/0D7005627B07767C0B963F9AFFDDE56628A27116CFC4D8B2AF42BDEEBF97205B.ips",
+    "size": 44,
+    "crc": "14F01A2C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/10B2D81605488599DF2242CB6BAC2DF1E2BCAB3BC19DC5CD63DB6FAEC0947097.ips",
+    "size": 98,
+    "crc": "379ECCA6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/160D3E104EAD6176991B8AE7AFA2B78BC5879FC07BE88A4FC9E16812971BC161.ips",
+    "size": 17,
+    "crc": "AF5CDFEB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/1E2C64B1CCE27824999B9DC2276701696C9569CBC607501D65CC1386CE485B65.ips",
+    "size": 26,
+    "crc": "1D473A35"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/204CBA86DE08446A4ED2B6925C1981675D1FE81C1CA71D5B8B6DD76396C8B5F7.ips",
+    "size": 26,
+    "crc": "1D473A35"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/27073BF0A1B8CE6108EEC562D654669ECC5AE576F42D2A9FF6424C623B98E8D8.ips",
+    "size": 26,
+    "crc": "F0A94627"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/2ADBE97E9B5F41779EC95FFE2699C93305D6A69D465CF597D67465CD69BACCE8.ips",
+    "size": 35,
+    "crc": "62F6E01B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/2CCE659CEC536A8E4D91F3BE4B74BED302613F1E442581FD863708E39112DB50.ips",
+    "size": 35,
+    "crc": "B385FFD9"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/330553F6B5FB55C4C2D7B736240276B3EAD664DA79826FA936F99803B6C28F3B.ips",
+    "size": 98,
+    "crc": "3B8FE151"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/34383EE7999263403BA7577817404E72A2BDE0B14A7B309DD26E685A94D6E145.ips",
+    "size": 29,
+    "crc": "D3331C5D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/34C0D9ED6AD1873DCD02F1C12AFA20546D033EFB1D8EB9B7A8E5ABAB71F39F43.ips",
+    "size": 26,
+    "crc": "BE627B91"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/39EE1F1E0EA7325DD105C1BABE90F306A5AA5DEC70024D4F9461F94C8E0206AE.ips",
+    "size": 26,
+    "crc": "6DAD15B6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/3A574D436186191D1788EB2C0F076B11737132EBB1484CF906B6A8EB3B1BF459.ips",
+    "size": 98,
+    "crc": "93ED378D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/3EEBD9B7BCD1B5E0BCC2007D6514F7A4845A1F42AAD795573FD2865DADE1C5E0.ips",
+    "size": 17,
+    "crc": "B6DDA6B8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/468740761E193EB758794688F1D9F762CBA1185ADDAD4EC3C479EC8FBFEC31DD.ips",
+    "size": 35,
+    "crc": "47ACB3E3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/47410710654FA43FE8B6D13B769C1EAF08309DCA55F3B2416970DC0B6D397231.ips",
+    "size": 26,
+    "crc": "AF7385F7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/51EBFA9CCF66C09EC796C069C6C6D03C01D504CC0B17F4FAA919446E7E9DB107.ips",
+    "size": 26,
+    "crc": "64517D6B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/536D938469FE73BE3C76DA0333B289C0ED29F10C2A8AFDFF8E466142C4277359.ips",
+    "size": 26,
+    "crc": "B1EA6BF2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/549B0F8D6F72C4E9F3FD1F19EACE4A5A1DA2D5C393F74224F8BC09DE4AAA4217.ips",
+    "size": 44,
+    "crc": "BCD32A5F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/562517A192C3C8F0BFF7B2D73F7949988D480361A90CBFC1FDE113329E7B2D30.ips",
+    "size": 26,
+    "crc": "687B8469"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/56E856566C38D8BEA79A70FF6F9756804CFF57907E2EAC7BD8E9C1FC1C7B96CE.ips",
+    "size": 26,
+    "crc": "8AF344DC"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/57397C063F10B6313F4D837653CCC371BE2158BF6DD889326648D5C83D50CECF.ips",
+    "size": 44,
+    "crc": "2E43B09B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/62C65EFD9ABF7C434275AA99BE0A0D9A222E89805044A6C04ADAB26D2AA1AA5E.ips",
+    "size": 26,
+    "crc": "978988C8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/6354969E60A7977B5A3C0E25EF39DEC1D84AC43E4F2BE16B3521A4FB4D6D0548.ips",
+    "size": 26,
+    "crc": "AF7385F7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/6B09B67B29C020246DC34F5A04F5D3090215C46F37BD079442977A85B8243BA5.ips",
+    "size": 35,
+    "crc": "CBE11617"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/6E2BD9BAA3B910F1D236A3304534603795DAA62AA9F2807328A29CAEF908DF4B.ips",
+    "size": 26,
+    "crc": "687B8469"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/763827EE9C207E5BA99AE5BDC872DFCFB69D8F1261D80A60F3AC25AC9C90C230.ips",
+    "size": 26,
+    "crc": "64517D6B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/76F87402C9387C0F0A2FAB1B45CEBB93E3E9695C7CFD390F00509B1204101C24.ips",
+    "size": 98,
+    "crc": "379ECCA6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/795F5A5EB0C6779EF2D5763E0052B3FB605C796869FE268F0C58714861EFCAEC.ips",
+    "size": 26,
+    "crc": "1D473A35"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/7B902837F20027497415E2AD51534E6EF83C8FC1E242271C429CDC8F3E66CB47.ips",
+    "size": 29,
+    "crc": "C8039889"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/7C951376E5C12DF85FA6A9F46F6957A4B1271C1F8201B99735D8DF152E7913F1.ips",
+    "size": 35,
+    "crc": "47ACB3E3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/7D200547178A836A24993B002AFD83D0B662AA7177E935C04C36EAC21BAC24AA.ips",
+    "size": 26,
+    "crc": "64517D6B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/8096AF7C6A35AA8271F3916995413B0B64CE03BD9BBFEB26F2B3E01C5427C69E.ips",
+    "size": 44,
+    "crc": "BCD32A5F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/817EA2B0B702C1F37EC5E0A7A61F745440422037DAA3537CEF4E856C40273F78.ips",
+    "size": 17,
+    "crc": "B6DDA6B8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/887AC150806C75CCC40DA0AA98CC09B3E468E6C78F315F927FBEDD91B16DE27A.ips",
+    "size": 26,
+    "crc": "59654A24"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/91BA65A21C1D50AEF6E6B535B491A36CD1B2DFB2DA2F0AB4A93F03097BB894E0.ips",
+    "size": 26,
+    "crc": "64517D6B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/981C57E7F02F70F7BCDE753181D901A62A2452B04F5C5FB86500A2172CC44641.ips",
+    "size": 44,
+    "crc": "C9606A8F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/A339F01C95BFA768DE461DA745130E932531C2DF986E3BC649A0B89CED0A1CC7.ips",
+    "size": 26,
+    "crc": "1D473A35"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/A51AA4926C41875905D1DA2FE9788FC849F8699F9FB5CE42EBD7B89FD5D08B8B.ips",
+    "size": 26,
+    "crc": "AF7385F7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/A6F27AD9AC7C73AD419B63B23E785A0CD7AA9DC1A63C57D10049423DE7B77E2C.ips",
+    "size": 44,
+    "crc": "AF45A164"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/A86DA5E87EF1097B23DAB5B4DBBAEFE780310AE643D319D6A7A149B9688651A5.ips",
+    "size": 44,
+    "crc": "C9606A8F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/A952B657ADF9C2BA1434BA9B8B86F3317D20659A8AC8510D8ECF4CE1BD7593E2.ips",
+    "size": 17,
+    "crc": "AF5CDFEB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/AF1DBDC782983CBDCF446D3BB7DB1F5408552974C63BC2DA42DD0A28EAF3E5DD.ips",
+    "size": 26,
+    "crc": "687B8469"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/B2F5176B3548364D079A29B141A23B06AFFF5A98055576D5F337A621C0233CE3.ips",
+    "size": 35,
+    "crc": "92B0AF38"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/B4CAE1F24965D92ED24EBE9E97F609C363834471BF18CA375CB6A1DEB77755EA.ips",
+    "size": 35,
+    "crc": "BEA91747"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/B5E7A64C6F5C4FE319C36FD7D642F75B0159771671F73082448ACE30BD6BAE89.ips",
+    "size": 35,
+    "crc": "5EA07B71"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/B7A29739B7EDDEFCF37665FD06EF1F37B9F7ED3A34C88C85858E27738121C5C4.ips",
+    "size": 26,
+    "crc": "B1EA6BF2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/C86762BE19A51FA0C737AE921A816846605A64739523B4894F847BBED59E31EA.ips",
+    "size": 26,
+    "crc": "28D587E1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/CD7BBE18D6130B28F62F19FA7945535B6829EFE64EF4AAF0DF8DA19885FE4A9A.ips",
+    "size": 44,
+    "crc": "4FEB42C1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/CE3ECBA2F2F062F575F8F360842B32B432340DD2C7590CDEFC03E51B844AE805.ips",
+    "size": 44,
+    "crc": "AF45A164"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/CFAB450C2C539DA947D0A12A9DE10911FA539A348B7C3D64CE9BA74D9E0355DE.ips",
+    "size": 26,
+    "crc": "70D7D9A2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/D0D4491814B562AF61ABD52E4BF0989405AF741A5C7C033AB3EB0EC8680AD98F.ips",
+    "size": 26,
+    "crc": "20428DFB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/D44528295B4192BAAA42DF13488322AC0DD4714C57FA11154707762CF23E7687.ips",
+    "size": 26,
+    "crc": "B1EA6BF2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/D488D1F29217355C22ABDA773FDEA582B13D475B74BCB02B998C66AB1B3E4309.ips",
+    "size": 26,
+    "crc": "838841B1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/D5A5BF36640C49EA1D6BC5826772EEDFC11FD8626146B388E5E59322719B6AF7.ips",
+    "size": 17,
+    "crc": "BF4E9289"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/D94C6815F8F50A2067C841311CA88982824A2A79B86DFC58F91509760F317BB6.ips",
+    "size": 35,
+    "crc": "AEC61CE1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/DBD85FCACC193DA83051C664E6452D32FD4F7922E5E29A281695B578347F8161.ips",
+    "size": 44,
+    "crc": "14F01A2C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/DBD941C0C53C52CCF7202C84D8E0F78013A3684D8AB5D128096674A8F7755B3D.ips",
+    "size": 35,
+    "crc": "BEA91747"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/DC2A084996BB3C010035FCF196F940597E0B8EBFF2AC701F34F9997CCB531CDE.ips",
+    "size": 17,
+    "crc": "BF4E9289"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/DE9FDDA4085DD5FE68DCB20B41095BB4010856AF280201552F38273B44CECD6F.ips",
+    "size": 44,
+    "crc": "1005E70F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/E1E8D3D6A2FE0B102CC79F8310EEEF66E5D14BCA2ED73454455FD87C615EEDC0.ips",
+    "size": 26,
+    "crc": "28D587E1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/E399156E844EB0AA3CC5152979961C879F5E90696C1224A1BBE0FF1BCDBFD7DC.ips",
+    "size": 17,
+    "crc": "E816EEA6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/E76692DFAA0420E9FDD68E436316181814CBD72E915E153174332C6BEAA41FC3.ips",
+    "size": 44,
+    "crc": "4FEB42C1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/ED34B450584A5B43150CFF94D6A7C49F6B7F4C649B7CC6A0D8A0BB316EB52B76.ips",
+    "size": 26,
+    "crc": "AF7385F7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/EDA87868A4490750DD5ABA6BA758FC1545945A874A42AC124D92944C6560FE9F.ips",
+    "size": 35,
+    "crc": "AEC61CE1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/EE0F4BAC6D1FFC4BB5ADCBD12455B24E4EF924A3DB5F9158792F57FA11DA83A1.ips",
+    "size": 26,
+    "crc": "F0A94627"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/EE4B3012A68402255043E718CDC247C4D88F17A7BDC566FDA54D7EB702B0751C.ips",
+    "size": 26,
+    "crc": "687B8469"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/F196D144D04445B6E7497CB6405B7FC305B54F961024BF432575296E4D52BC99.ips",
+    "size": 35,
+    "crc": "5EA07B71"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/FB0B68DB2403D119A2D058741781AED1330F493F1065CC62B7CB42252AF4AC9B.ips",
+    "size": 26,
+    "crc": "B1EA6BF2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/fs_patches/FDAF163288E1080549189EC8CAF29D1E14335021739AC0A7353460108A5B2411.ips",
+    "size": 29,
+    "crc": "3621CA7A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/kip_patches/loader_patches/82F95A5AC7FA67CDEABFB885183E27C9C46554708CEBAA23A3F48D35D85A1513.ips",
+    "size": 14,
+    "crc": "E0B23691"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/package3",
+    "size": 8388608,
+    "crc": "00472057"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/reboot_payload.bin",
+    "size": 110208,
+    "crc": "FCC1F327"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/atmosphere/stratosphere.romfs",
+    "size": 1484156,
+    "crc": "10D4230B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/boot.dat",
+    "size": 11520,
+    "crc": "993E6CD1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/bootlogo.bmp",
+    "size": 3686454,
+    "crc": "A9CACA01"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/hekate_ipl.ini",
+    "size": 540,
+    "crc": "FA1A171C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/ini/more.ini",
+    "size": 404,
+    "crc": "A87F1ECB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/patches.ini",
+    "size": 17157,
+    "crc": "DEB3C7E7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/CommonProblemResolver.bin",
+    "size": 82053,
+    "crc": "28331EA8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/DowngradeFixer.bin",
+    "size": 133297,
+    "crc": "BB01CA7A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/Lockpick_RCM.bin",
+    "size": 114776,
+    "crc": "3C6F3E11"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/TegraExplorer.bin",
+    "size": 123304,
+    "crc": "BC6D4B86"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/Warmboot_Extractor.bin",
+    "size": 64798,
+    "crc": "82C65C12"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/fusee.bin",
+    "size": 112160,
+    "crc": "DFBC1C3D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/hwfly_toolbox.bin",
+    "size": 78348,
+    "crc": "B6A38BC0"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/payloads/picofly_toolbox.bin",
+    "size": 70608,
+    "crc": "E7749338"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/res/auto.bmp",
+    "size": 147510,
+    "crc": "D82225A8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/res/emucfw.bmp",
+    "size": 147510,
+    "crc": "9C2A98B9"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/res/lakka.bmp",
+    "size": 147510,
+    "crc": "1A4727A2"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/res/syscfw.bmp",
+    "size": 147510,
+    "crc": "328361A8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/res/sysofw.bmp",
+    "size": 147510,
+    "crc": "8320DD1D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/res/ubuntu.bmp",
+    "size": 147510,
+    "crc": "5A9CC232"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/emummc.kipm",
+    "size": 352384,
+    "crc": "7FA9249C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/l4t/bpmpfw.bin",
+    "size": 101780,
+    "crc": "4DC861DD"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/l4t/bpmpfw_b01.bin",
+    "size": 198692,
+    "crc": "04B2981C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/l4t/mtc_tbl_b01.bin",
+    "size": 141904,
+    "crc": "43DDD743"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/l4t/sc7entry.bin",
+    "size": 1764,
+    "crc": "84E91E41"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/l4t/sc7exit.bin",
+    "size": 2420,
+    "crc": "6E39BE99"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/l4t/sc7exit_b01.bin",
+    "size": 3624,
+    "crc": "612CA387"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/libsys_lp0.bso",
+    "size": 42956,
+    "crc": "7D5EB360"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/libsys_minerva.bso",
+    "size": 146680,
+    "crc": "286DCED0"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/nyx.bin",
+    "size": 1404313,
+    "crc": "E1066AC6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/nyx.bin.en",
+    "size": 477565,
+    "crc": "DDB75599"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/res.pak",
+    "size": 405504,
+    "crc": "543C7637"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/sys/thk.bin",
+    "size": 7936,
+    "crc": "D427A819"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/bootloader/update.bin",
+    "size": 110208,
+    "crc": "FCC1F327"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ovl-sysmodules/config.ini",
+    "size": 172,
+    "crc": "25043934"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/sphaira/config.ini",
+    "size": 168,
+    "crc": "D84050C6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/status-monitor/config.ini",
+    "size": 1531,
+    "crc": "AA097898"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/sys-clk/config.ini",
+    "size": 31,
+    "crc": "2A920781"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/tesla/config.ini",
+    "size": 26,
+    "crc": "65C74DE3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/config.ini",
+    "size": 401,
+    "crc": "018C110A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/de.json",
+    "size": 7339,
+    "crc": "FAC5B160"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/en.json",
+    "size": 7000,
+    "crc": "CA23BB5F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/es.json",
+    "size": 7396,
+    "crc": "1D1CA410"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/fr.json",
+    "size": 7307,
+    "crc": "BA30E07A"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/it.json",
+    "size": 7267,
+    "crc": "51ADAC75"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/ja.json",
+    "size": 7663,
+    "crc": "F24D2E25"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/ko.json",
+    "size": 7308,
+    "crc": "77512F2E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/nl.json",
+    "size": 7113,
+    "crc": "111E9DBB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/pl.json",
+    "size": 7277,
+    "crc": "435DE8F3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/pt.json",
+    "size": 7467,
+    "crc": "FAC0E1A5"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/ru.json",
+    "size": 9552,
+    "crc": "FB4E3E30"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/uk.json",
+    "size": 9279,
+    "crc": "7DBEA876"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/zh-cn.json",
+    "size": 6843,
+    "crc": "3CCB8534"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/lang/zh-tw.json",
+    "size": 6876,
+    "crc": "CC8E88CF"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/config/ultrahand/overlays.ini",
+    "size": 459,
+    "crc": "8A752753"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/exosphere.ini",
+    "size": 234,
+    "crc": "40A9DD6D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/hbmenu.nro",
+    "size": 2455539,
+    "crc": "32C66263"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/hbmenu.nsp",
+    "size": 363736,
+    "crc": "D0D2F6EB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/payload.bin",
+    "size": 110208,
+    "crc": "FCC1F327"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/sdloader.enc",
+    "size": 29936,
+    "crc": "1D05B051"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/EdiZon.ovl",
+    "size": 952517,
+    "crc": "C9ABE096"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/StatusMonitor.ovl",
+    "size": 1015864,
+    "crc": "6474FD90"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/EdiZon/zh-Hans.json",
+    "size": 448,
+    "crc": "064A0C82"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/EdiZon/zh-Hant.json",
+    "size": 458,
+    "crc": "C5E62752"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/StatusMonitor/zh-Hans.json",
+    "size": 5841,
+    "crc": "BD25B6AE"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/StatusMonitor/zh-Hant.json",
+    "size": 5841,
+    "crc": "6580DF01"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/ovl-sysmodules/zh-Hans.json",
+    "size": 3664,
+    "crc": "5E7CB5A8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/ovl-sysmodules/zh-Hant.json",
+    "size": 3664,
+    "crc": "14A84EA5"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/sys-clk/zh-Hans.json",
+    "size": 3393,
+    "crc": "6AE0140C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/lang/sys-clk/zh-Hant.json",
+    "size": 3394,
+    "crc": "AEAD78DB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/ovl-sysmodules.ovl",
+    "size": 970808,
+    "crc": "B86F42AD"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/ovlmenu.ovl",
+    "size": 1278012,
+    "crc": "B4E3F56D"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.overlays/sys-clk.ovl",
+    "size": 979000,
+    "crc": "B282EE9C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/.packages/package.ini",
+    "size": 232,
+    "crc": "A2F5A1E1"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/Awoo-Installer/Awoo-Installer.nro",
+    "size": 12907649,
+    "crc": "07248E62"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/Checkpoint/Checkpoint.nro",
+    "size": 5047633,
+    "crc": "2ECCC3D6"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/DBI/DBI.nro",
+    "size": 16640438,
+    "crc": "4DFE56E5"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/DBI/dbi.config",
+    "size": 2431,
+    "crc": "7F33F8CD"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/DBI/translation.bin",
+    "size": 811612,
+    "crc": "DBF8A727"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/DBI/translation.bin.cn",
+    "size": 794176,
+    "crc": "AE1609BD"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/DeepSea-Toolbox/DeepSeaToolbox.nro",
+    "size": 2719731,
+    "crc": "F827CAB8"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/EdiZon/EdiZon.nro",
+    "size": 14826066,
+    "crc": "9B8D5DBF"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/N-Xplorer.nro",
+    "size": 10018246,
+    "crc": "9DC8906E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/NX-Activity-Log/NX-Activity-Log.nro",
+    "size": 10923193,
+    "crc": "5596D8E7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/daybreak.nro",
+    "size": 454275,
+    "crc": "26459136"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/goldleaf/Goldleaf.nro",
+    "size": 11875762,
+    "crc": "A4B563B3"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/haze.nro",
+    "size": 344799,
+    "crc": "5A549C2F"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/jksv/JKSV.nro",
+    "size": 10130471,
+    "crc": "572D5668"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/linkalho/linkalho.nro",
+    "size": 7737014,
+    "crc": "DE12B59C"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/reboot_to_payload.nro",
+    "size": 260412,
+    "crc": "3C81C346"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/sphaira/sphaira.nro",
+    "size": 5531909,
+    "crc": "10CA605E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/switch-time.nro",
+    "size": 295149,
+    "crc": "BE8A5AEB"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/sys-clk-manager.nro",
+    "size": 8275961,
+    "crc": "1BADA7D4"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/tencent-switcher-gui.nro",
+    "size": 7574713,
+    "crc": "962362B7"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/tinwoo/tinwoo.nro",
+    "size": 13748265,
+    "crc": "DD04077E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/switch/wiliwili/wiliwili.nro",
+    "size": 39634391,
+    "crc": "24561679"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_13.bin",
+    "size": 3616,
+    "crc": "99BA264B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_14.bin",
+    "size": 3616,
+    "crc": "EBA8DD7B"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_15.bin",
+    "size": 3616,
+    "crc": "EC3EAD6E"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_16.bin",
+    "size": 3616,
+    "crc": "D24C89CE"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_17.bin",
+    "size": 3616,
+    "crc": "490BD4D0"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_18.bin",
+    "size": 3616,
+    "crc": "23486457"
+  },
+  {
+    "path": "大气层1.12.2整合包系统稳定版--v261112/warmboot_mariko/wb_19.bin",
+    "size": 3616,
+    "crc": "D5553E0C"
+  },
+  {
+    "path": "附常用教程和实用工具/AK佬的教程和工具包链接.txt",
+    "size": 289,
+    "crc": "EB0A7E0F"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」20.0.0+系统wifi联网待机耗电异常有效解决办法.txt",
+    "size": 1542,
+    "crc": "BEFDC506"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」21.0.0+系统账号关联后启动游戏反复弹窗的有效解决办法.txt",
+    "size": 1353,
+    "crc": "35592D48"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」新人必看的Switch破解游戏安装教程.txt",
+    "size": 5124,
+    "crc": "A02AF28F"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」新人必看的大气层更新和升级Switch系统教程.txt",
+    "size": 4150,
+    "crc": "B0E10183"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」聊聊Saltynx插件和新手使用它的注意点.txt",
+    "size": 3500,
+    "crc": "6863D7E0"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」解决大气层启动进系统问题的教程.txt",
+    "size": 4575,
+    "crc": "3D6183DE"
+  },
+  {
+    "path": "附常用教程和实用工具/「分享」非续航的早期Switch未修复RCM漏洞可以不拆机软破.txt",
+    "size": 897,
+    "crc": "0D8E923E"
+  },
+  {
+    "path": "附常用教程和实用工具/一键清理contents的旧插件和删主题20260708更新.rar",
+    "size": 3320,
+    "crc": "BCCF1F8A"
+  },
+  {
+    "path": "附常用教程和实用工具/大气层整合包制作教程.7z",
+    "size": 3453965,
+    "crc": "8B88F4FA"
+  }
+]
