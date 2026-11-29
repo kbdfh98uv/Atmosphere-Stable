@@ -1,0 +1,51 @@
+[
+  {
+    "path": "bootloader/bootlogo.bmp",
+    "width": 720,
+    "height": 1280,
+    "size": 3686454,
+    "sha256": "93c528c5662224e13dc0d7d69b3031a92420534f0eddc3f66c13f3f99324102d"
+  },
+  {
+    "path": "bootloader/res/background.bmp",
+    "width": 1280,
+    "height": 720,
+    "size": 3686454,
+    "sha256": "b9624d939f53843c8908ea564b717ce89d99878251a27eb5f193a75a4cb6ba81"
+  },
+  {
+    "path": "bootloader/res/icon_payload_custom.bmp",
+    "width": 192,
+    "height": 192,
+    "size": 147510,
+    "sha256": "16830ed981e0634edc4b16e283bee702fdef5a345f134606ae8a067e38243171"
+  },
+  {
+    "path": "bootloader/res/icon_switch_custom.bmp",
+    "width": 192,
+    "height": 192,
+    "size": 147510,
+    "sha256": "780969ca487d984a4ccaf188f3cbc9cfd5343dcbadaeaa6e08ce3af5461df3ab"
+  },
+  {
+    "path": "bootloader/res/stable_emu.bmp",
+    "width": 192,
+    "height": 192,
+    "size": 147510,
+    "sha256": "f24c468dc10e9e224c5ffd22062974cf388601dd97545038028e223a92241ec5"
+  },
+  {
+    "path": "bootloader/res/stable_ofw.bmp",
+    "width": 192,
+    "height": 192,
+    "size": 147510,
+    "sha256": "29e792b5a21e33c72bce33cc15ad06c6aecde58215fd8edf255308b9961605a3"
+  },
+  {
+    "path": "bootloader/res/stable_sys.bmp",
+    "width": 192,
+    "height": 192,
+    "size": 147510,
+    "sha256": "024d084dd9a6d7b2cf32ee11b805fae6784136efe7aff4ea5d122b406e2e1486"
+  }
+]

@@ -338,7 +338,7 @@ jobs:
           h=$(sha256sum accented-kit/hekate-es-accented.bin | cut -d ' ' -f 1)
           n=$(sha256sum accented-kit/nyx-es-accented.bin | cut -d ' ' -f 1)
           stage="${RUNNER_TEMP}/stable-accented"
-          python3 scripts/stable_build.py --profile tools --experimental-boot --hekate-bin accented-kit/hekate-es-accented.bin --hekate-sha256 "$h" --nyx-bin accented-kit/nyx-es-accented.bin --nyx-sha256 "$n" --output "$stage"
+          python3 scripts/stable_build.py --profile tools --experimental-boot --brand --hekate-bin accented-kit/hekate-es-accented.bin --hekate-sha256 "$h" --nyx-bin accented-kit/nyx-es-accented.bin --nyx-sha256 "$n" --output "$stage"
           cmp "$stage/payload.bin" "$stage/bootloader/update.bin"
           cmp "$stage/payload.bin" accented-kit/hekate-es-accented.bin
           cmp "$stage/bootloader/sys/nyx.bin" accented-kit/nyx-es-accented.bin
@@ -346,6 +346,7 @@ jobs:
           test ! -e "$stage/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
           test ! -e "$stage/atmosphere/contents/420000000007E51A/flags/boot2.flag"
           python3 scripts/stable_inventory.py "$stage"
+          python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["branded"]' "$stage/STABLE-INVENTORY.json"
           cp "$stage/STABLE-INVENTORY.json" accented-kit/
           (cd accented-kit && sha256sum *.bin source.tar.gz localization.patch STABLE-INVENTORY.json > SHA256SUMS && sha256sum -c SHA256SUMS)
       - uses: actions/upload-artifact@v4
@@ -363,4 +364,20 @@ jobs:
         with:
           name: tencent-prerelease-audit
           path: tencent-audit.json
+          if-no-files-found: error
+  brand-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar y verificar identidad visual
+        run: |
+          mkdir brand-artifact
+          python3 scripts/stable_brand.py --output brand-artifact > brand-artifact/manifest.json
+          cmp stable/brand/manifest.json brand-artifact/manifest.json
+          cp stable/PHASE-22.md brand-artifact/README.md
+          cp scripts/stable_brand.py brand-artifact/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stable-es-brand-assets
+          path: brand-artifact/
           if-no-files-found: error

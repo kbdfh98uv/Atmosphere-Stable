@@ -57,3 +57,5 @@ Fase 19: [variante conjunta acentuada experimental](stable/PHASE-19.md), separad
 Se localizó la prerelease de N-Xplorer y se incorporó a tools como descarga local de desarrollo, pendiente de licencia. Tencent 0.1.2 queda en auditoría antes de integrarlo.
 
 Tencent Switcher 0.1.2 se fija con digest calculado en CI y NRO exacto. Los 15 NRO de referencia se registran con DBI opcional local; N-Xplorer y Tencent siguen bloqueados para redistribución hasta aclarar sus licencias. No se publica la distribución SD.
+
+Identidad visual original de desarrollo: opción `--brand` con `--experimental-boot`. Véase [Fase 22](stable/PHASE-22.md). Los perfiles oficiales mantienen sus recursos originales.

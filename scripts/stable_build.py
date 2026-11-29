@@ -10,6 +10,7 @@ import tempfile
 import urllib.request
 import zipfile
 from stable_inventory import write_inventory
+from stable_brand import build_assets, manifest as brand_manifest
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -124,9 +125,23 @@ def configure_overlays(stage, seen):
         raise ValueError("El servicio no debe iniciarse automáticamente")
 
 
-def configure_boot(stage, seen):
-    config = (ROOT / "stable/config/hekate_ipl.ini").read_bytes()
-    write_file(stage, "bootloader/hekate_ipl.ini", config, seen)
+def install_brand(stage, seen):
+    assets = build_assets()
+    expected = json.loads((ROOT / "stable/brand/manifest.json").read_text(encoding="utf-8"))
+    if brand_manifest(assets) != expected:
+        raise ValueError("Recursos visuales no coinciden con el manifiesto")
+    for path, data in assets.items():
+        write_file(stage, path, data, seen)
+
+def configure_boot(stage, seen, branded=False):
+    config = (ROOT / "stable/config/hekate_ipl.ini").read_text(encoding="utf-8")
+    if branded:
+        for section, name in (("CFW - emuMMC", "stable_emu"), ("CFW - sysMMC", "stable_sys"), ("OFW - Sistema original", "stable_ofw")):
+            key = f"[{section}]\n"
+            if config.count(key) != 1:
+                raise ValueError("Seccion de arranque no encontrada")
+            config = config.replace(key, key + f"icon=bootloader/res/{name}.bmp\n")
+    write_file(stage, "bootloader/hekate_ipl.ini", config.encode("utf-8"), seen)
 
 
 def install_localized_nyx(stage, binary, expected):
@@ -162,6 +177,7 @@ def main():
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--profile", choices=("base", "homebrew", "overlays", "extras", "tools"), default="base")
     parser.add_argument("--experimental-boot", action="store_true")
+    parser.add_argument("--brand", action="store_true", help="Identidad visual experimental")
     parser.add_argument("--nyx-bin", type=Path, help="Binario experimental de Nyx generado por CI")
     parser.add_argument("--nyx-sha256", help="SHA-256 esperado, obtenido del CI de confianza")
     parser.add_argument("--hekate-bin", type=Path, help="Hekate ES experimental de CI")
@@ -176,6 +192,8 @@ def main():
         parser.error("--hekate-bin y --hekate-sha256 deben utilizarse juntos")
     if args.hekate_bin and not (args.experimental_boot and args.nyx_bin):
         parser.error("Hekate localizado requiere Nyx localizado y --experimental-boot")
+    if args.brand and not args.experimental_boot:
+        parser.error("--brand requiere --experimental-boot")
     output = args.output.resolve()
     if output.exists():
         parser.error("El directorio de salida debe ser nuevo")
@@ -207,8 +225,10 @@ def main():
             module = stage / "atmosphere/contents/00FF0000636C6BFF"
             if list(module.rglob("boot2.flag")):
                 raise ValueError("sys-clk no debe iniciarse automaticamente")
+        if args.brand:
+            install_brand(stage, seen)
         if args.experimental_boot:
-            configure_boot(stage, seen)
+            configure_boot(stage, seen, args.brand)
         if args.nyx_bin:
             install_localized_nyx(stage, args.nyx_bin, args.nyx_sha256)
         if args.hekate_bin:
@@ -219,7 +239,7 @@ def main():
                 raise ValueError(f"Falta un archivo base: {name}")
         if output.exists():
             raise FileExistsError(output)
-        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin), bool(args.hekate_bin))
+        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin), bool(args.hekate_bin), args.brand)
         stage.rename(output)
     print(f"Perfil {args.profile} verificado: {output}")
 
