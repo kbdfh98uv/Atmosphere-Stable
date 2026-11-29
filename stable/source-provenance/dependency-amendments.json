@@ -1,0 +1,49 @@
+[
+  {
+    "parent": "XorTroll/Goldleaf",
+    "path": "libusbhsfs",
+    "status": "root-license-evidence-found",
+    "evidence": [
+      {
+        "path": "LICENSE_GPLv2+.md",
+        "blob_sha1": "623b6258a134210f0b0ada106fdaab7f0370d9c5",
+        "copy": "stable/licenses/623b6258a134210f0b0ada106fdaab7f0370d9c5.txt"
+      },
+      {
+        "path": "LICENSE_ISC.md",
+        "blob_sha1": "e4f3535ef63cbaca1b6625d03620621226afd9ed",
+        "copy": "stable/licenses/e4f3535ef63cbaca1b6625d03620621226afd9ed.txt"
+      }
+    ],
+    "notes": "Two root license files use underscore rather than the initial filename pattern. Audit scope by file remains pending."
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/QR-Code-generator",
+    "status": "source-header-license-evidence-found",
+    "evidence": [
+      {
+        "path": "cpp/qrcodegen.cpp",
+        "blob_sha1": "0957b79bfe4aac6b9fd8dfb8613f80fe9a112b73",
+        "source_copy": "stable/source-provenance/evidence/0957b79bfe4aac6b9fd8dfb8613f80fe9a112b73.cpp",
+        "copy": "stable/licenses/qr-code-0957b79bfe4aac6b9fd8dfb8613f80fe9a112b73.txt",
+        "kind": "source-header"
+      }
+    ],
+    "notes": "MIT notice in C++ source header; source file and exact header preserved. Confirm linked variant and dependencies."
+  },
+  {
+    "parent": "zdm65477730/NX-Activity-Log",
+    "path": "Application/romfs/lang",
+    "status": "rights-unresolved",
+    "evidence": [],
+    "notes": "README describes contributions but gives no redistribution terms."
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/libpdr",
+    "status": "rights-unresolved",
+    "evidence": [],
+    "notes": "No root license; README and public header examined without explicit grant."
+  }
+]

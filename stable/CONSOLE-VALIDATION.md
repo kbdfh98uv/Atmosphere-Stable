@@ -14,7 +14,7 @@ python scripts/stable_build.py --profile tools --experimental-boot --brand --hek
 python scripts/stable_inventory.py build/validation-es
 ```
 
-El segundo comando debe devolver verified:true, missing:[], extra:[], changed:[]. Conservar el inventario por separado. La prueba no necesita DBI ni activar servicios. Confirmar que payload.bin y bootloader/update.bin tienen el mismo SHA-256. La opción --brand es experimental.
+El segundo comando debe devolver verified:true, missing:[], extra:[], changed:[]. Conservar el inventario por separado. La prueba no necesita DBI, módulos locales opcionales ni activar servicios. Confirmar que payload.bin y bootloader/update.bin tienen el mismo SHA-256. La opción --brand es experimental.
 
 ## 2. Preparación del equipo
 

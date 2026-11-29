@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from source_provenance import summarize
 from release_guard import load,validate,blockers,ROOT,select_assets,LOCAL_ONLY
 
 PROFILES=("base","homebrew","overlays","extras","tools","tools-dbi","tools-local-all")
@@ -72,6 +73,7 @@ def collect(evidence,commit):
             "public_candidate_license_blockers":len(public_pending),
             "public_local_only_exclusion_verified":True,
             "public_redistribution_approved":not public_pending,
+            "source_provenance":summarize(a),
             "physical_console_validated":state["physical_console_validated"],
             "localization_complete":state["localization_complete"],
             "hardware_validated":state["hardware_validated"],

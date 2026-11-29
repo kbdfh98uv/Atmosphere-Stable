@@ -10,7 +10,7 @@
   "notes": [
     "All 16 Spanish glyphs implemented experimentally; translation of indirect presentation buffers expanded with byte-length guards; exhaustive translation and visual review remain open.",
     "Six unresolved-rights assets removed from all default profiles and available only as explicit local opt-ins.",
-    "Public binary distribution remains blocked until exact corresponding sources, dependency notices and approval are verified for each selected asset.",
+    "20 public-candidate source references and 29 direct gitlinks identified; 27 dependency license records have evidence, two unresolved. Binary source correspondence and transitive dependency review remain pending.",
     "Physical validation and final maintainer approval remain pending."
   ],
   "physical_console_validated": false,

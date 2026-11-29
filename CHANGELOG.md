@@ -12,3 +12,10 @@
 - Informe de validación final del CI y guía de comprobación física.
 
 Pendiente: traducción total, revisión visual, validación real en consola y cumplimiento de licencias. No publicar como release definitiva ni fusionar automáticamente.
+
+## Revisiones posteriores a la fase 24 (sin publicar)
+
+- 16 caracteres españoles experimentales; pruebas de framebuffer Hekate y composición de recursos Nyx.
+- Traducciones indirectas y controles de longitud decodificada.
+- Seis activos restringidos a descarga local explícita; bloqueo de redistribución pública por falta de cumplimiento documentado.
+- Procedencia de 20 referencias y 29 dependencias directas, con 27 evidencias de licencia y dos pendientes.

@@ -39,6 +39,19 @@ class LicenseAuditTests(unittest.TestCase):
         manifest["tools_assets"].append(manifest["optional_local_assets"][0])
         with self.assertRaises(ValueError):
             select_assets(manifest,"tools")
+    def test_dependency_notices(self):
+        manifest,audit=load()
+        from source_provenance import summarize
+        result=summarize(audit)
+        self.assertEqual(result["source_references_identified"],20)
+        self.assertEqual(result["direct_gitlinks"],29)
+        self.assertEqual(result["direct_license_evidence_found"],27)
+        self.assertEqual(len(result["direct_license_unresolved"]),2)
+        self.assertFalse(result["binary_source_correspondence_verified"])
+        ids={"goldleaf"}
+        notices=selected_notices(audit,ids)
+        self.assertIn("DarkMatterCore/libusbhsfs",notices)
+        self.assertIn("licenses/623b6258a134210f0b0ada106fdaab7f0370d9c5.txt",notices)
     def test_missing_or_stale_record(self):
         manifest,audit=load()
         changed=copy.deepcopy(audit)

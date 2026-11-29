@@ -1,0 +1,252 @@
+[
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/lunasvg",
+    "repository": "sammycage/lunasvg",
+    "commit": "f924651b85cac47dbe15f51a4aa320461fc1d07b",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "ce476ed0ddd5ae4d173d27749649c91260dd97f3",
+        "copy": "stable/licenses/ce476ed0ddd5ae4d173d27749649c91260dd97f3.txt",
+        "excerpt": "MIT License\n\nCopyright (c) 2020 Nwutobo Samuel Ugochukwu <sammycageagle@gmail.com>\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this s"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "f924651b85cac47dbe15f51a4aa320461fc1d07b",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "ce476ed0ddd5ae4d173d27749649c91260dd97f3"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/mongoose",
+    "repository": "xfangfang/mongoose",
+    "commit": "4328842400370f62d00b6a6b23f1cbe0cded4073",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "1e2c6584159aadb82861e7db1f6624bb1a5a51e7",
+        "copy": "stable/licenses/1e2c6584159aadb82861e7db1f6624bb1a5a51e7.txt",
+        "excerpt": "Copyright (c) 2004-2013 Sergey Lyubka\nCopyright (c) 2013-2024 Cesanta Software Limited\nAll rights reserved\n\nThis software is dual-licensed: you can redistribute it and/or"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "4328842400370f62d00b6a6b23f1cbe0cded4073",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "1e2c6584159aadb82861e7db1f6624bb1a5a51e7"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-baremetal-builtin/Drivers/CMSIS/Device/ST/STM32F4xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-baremetal-builtin/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-baremetal-builtin/Drivers/STM32F4xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-builtin/Drivers/CMSIS/Device/ST/STM32F4xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-builtin/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-builtin/Drivers/STM32F4xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-builtin/Middlewares/Third_Party/FreeRTOS/Source/LICENSE",
+        "blob": "d479d8b687ca800d3017d90b66690bf5bfc59bd1"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-lwip/Drivers/CMSIS/Device/ST/STM32F4xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-lwip/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-lwip/Drivers/STM32F4xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-f429zi-cube-freertos-lwip/Middlewares/Third_Party/FreeRTOS/Source/LICENSE",
+        "blob": "d479d8b687ca800d3017d90b66690bf5bfc59bd1"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-baremetal-builtin/Drivers/CMSIS/Device/ST/STM32F7xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-baremetal-builtin/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-baremetal-builtin/Drivers/STM32F7xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-freertos-builtin/Drivers/CMSIS/Device/ST/STM32F7xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-freertos-builtin/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-freertos-builtin/Drivers/STM32F7xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-freertos-lwip/Drivers/CMSIS/Device/ST/STM32F7xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-freertos-lwip/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-f746zg-cube-freertos-lwip/Drivers/STM32F7xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-baremetal-builtin/Drivers/CMSIS/Device/ST/STM32H7xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-baremetal-builtin/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-baremetal-builtin/Drivers/STM32H7xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-freertos-builtin/Drivers/CMSIS/Device/ST/STM32H7xx/LICENSE.txt",
+        "blob": "5306686d83a363fc818d586e5f02ede169d5b88c"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-freertos-builtin/Drivers/CMSIS/LICENSE.txt",
+        "blob": "c0ee81299bd368b4c38a7947d1651a1e32348313"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-freertos-builtin/Drivers/STM32H7xx_HAL_Driver/LICENSE.txt",
+        "blob": "b40364c28f3652a3ef7e5e6450ad4648d711f28a"
+      },
+      {
+        "path": "examples/stm32/nucleo-h743zi-cube-freertos-builtin/Middlewares/Third_Party/FreeRTOS/Source/LICENSE",
+        "blob": "d479d8b687ca800d3017d90b66690bf5bfc59bd1"
+      },
+      {
+        "path": "src/license.h",
+        "blob": "81b0b50b2775751529b0d25ef40835d9f4b5dd91"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/pystring",
+    "repository": "imageworks/pystring",
+    "commit": "7d16bc814ccb4cad03c300dcb77440034caa84f7",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "8269a9a22d6743dafd9cda5fc06fb995ee729fc3",
+        "copy": "stable/licenses/8269a9a22d6743dafd9cda5fc06fb995ee729fc3.txt",
+        "excerpt": "Copyright (c) 2008-present Contributors to the Pystring project.\nAll Rights Reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, ar"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "7d16bc814ccb4cad03c300dcb77440034caa84f7",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "8269a9a22d6743dafd9cda5fc06fb995ee729fc3"
+      }
+    ]
+  },
+  {
+    "parent": "tomvita/EdiZon-SE",
+    "path": "libs/libnx",
+    "repository": "switchbrew/libnx",
+    "commit": "26876cec38b87481265af68351c12348994731e9",
+    "evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha1": "b8327e3f77c35baf0840797b542c67e5918367fe",
+        "copy": "stable/licenses/b8327e3f77c35baf0840797b542c67e5918367fe.txt",
+        "excerpt": "Copyright 2017-2018 libnx Authors\n\nPermission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that t"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "26876cec38b87481265af68351c12348994731e9",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE.md",
+        "blob": "b8327e3f77c35baf0840797b542c67e5918367fe"
+      }
+    ]
+  },
+  {
+    "parent": "J-D-K/JKSV",
+    "path": "Libraries/FsLib",
+    "repository": "J-D-K/FsLib",
+    "commit": "382c7d490a68e4897fdc7d1ba37ac6e49cd6ac0e",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+        "excerpt": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Ever"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "382c7d490a68e4897fdc7d1ba37ac6e49cd6ac0e",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      }
+    ]
+  },
+  {
+    "parent": "J-D-K/JKSV",
+    "path": "Libraries/SDLLib",
+    "repository": "J-D-K/SDLLib",
+    "commit": "9fa1be94b7c0393f479f47dc9a74908a38112fe8",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+        "excerpt": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Ever"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "9fa1be94b7c0393f479f47dc9a74908a38112fe8",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      }
+    ]
+  }
+]

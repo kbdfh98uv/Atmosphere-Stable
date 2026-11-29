@@ -1,0 +1,244 @@
+[
+  {
+    "parent": "impeeza/linkalho",
+    "path": "lib/borealis",
+    "repository": "HamletDuFromage/borealis",
+    "commit": "25651d2ac7ecda88319d322383726a64ea22d3c8",
+    "evidence": [
+      {
+        "path": "COPYING",
+        "blob_sha1": "69a91e84560455557dc7d91b95284a786e084256",
+        "copy": "stable/licenses/69a91e84560455557dc7d91b95284a786e084256.txt",
+        "excerpt": "Copyright (c) 2019 fincs\n\nThis software is provided 'as-is', without any express or implied\nwarranty. In no event will the authors be held liable for any damages\narising "
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "25651d2ac7ecda88319d322383726a64ea22d3c8",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "COPYING",
+        "blob": "69a91e84560455557dc7d91b95284a786e084256"
+      },
+      {
+        "path": "LICENSE",
+        "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+      },
+      {
+        "path": "library/include/borealis/extern/nanovg/LICENSE.txt",
+        "blob": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd"
+      },
+      {
+        "path": "library/lib/extern/fmt/LICENSE.rst",
+        "blob": "f0ec3db4d2a03368a9f1357b38e79486bdf41076"
+      },
+      {
+        "path": "library/lib/extern/nanovg/LICENSE.txt",
+        "blob": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd"
+      },
+      {
+        "path": "resources/inter/LICENSE.txt",
+        "blob": "39830805d9fcb47c7b5420728f9cdc21992a57c2"
+      },
+      {
+        "path": "resources/material/LICENSE.txt",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/MemoryModule",
+    "repository": "xfangfang/MemoryModule",
+    "commit": "7739ba4b2d87395446bbdcad6ae8bf9131b4250b",
+    "evidence": [
+      {
+        "path": "LICENSE.txt",
+        "blob_sha1": "14e2f777f6c395e7e04ab4aa306bbcc4b0c1120e",
+        "copy": "stable/licenses/14e2f777f6c395e7e04ab4aa306bbcc4b0c1120e.txt",
+        "excerpt": "Mozilla Public License Version 2.0\n==================================\n\n1. Definitions\n--------------\n\n1.1. \"Contributor\"\n    means each individual or legal entity that cr"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "7739ba4b2d87395446bbdcad6ae8bf9131b4250b",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE.txt",
+        "blob": "14e2f777f6c395e7e04ab4aa306bbcc4b0c1120e"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/OpenCC",
+    "repository": "xfangfang/OpenCC",
+    "commit": "ccae908834c2fe41ba02141fa5d0eef178a45080",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "9f7a310eb2b143dfc4b73551ea60ca17eb2b981f",
+        "copy": "stable/licenses/9f7a310eb2b143dfc4b73551ea60ca17eb2b981f.txt",
+        "excerpt": "Apache License\nVersion 2.0, January 2004\nhttp://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n\"License\" shall m"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "ccae908834c2fe41ba02141fa5d0eef178a45080",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "9f7a310eb2b143dfc4b73551ea60ca17eb2b981f"
+      },
+      {
+        "path": "deps/google-benchmark/LICENSE",
+        "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      {
+        "path": "deps/gtest-1.12.1/LICENSE",
+        "blob": "1941a11f8ce94389160b458927a29ba217542818"
+      },
+      {
+        "path": "deps/marisa-0.2.6/COPYING.md",
+        "blob": "8b63336f3c9c20f33231c657bf3a215c568a72b2"
+      },
+      {
+        "path": "deps/pybind11-2.10.0/LICENSE",
+        "blob": "e466b0dfda14f3a7c8ece512937eb99c8b7b6d68"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/QR-Code-generator",
+    "repository": "nayuki/QR-Code-generator",
+    "commit": "720f62bddb7226106071d4728c292cb1df519ceb",
+    "evidence": [],
+    "status": "root-license-not-found",
+    "tree_sha": "720f62bddb7226106071d4728c292cb1df519ceb",
+    "gitlinks": [],
+    "license_paths": []
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/borealis",
+    "repository": "xfangfang/borealis",
+    "commit": "5f08b286f3df737f3321d2247a6fe633fcead03c",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "copy": "stable/licenses/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64.txt",
+        "excerpt": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "5f08b286f3df737f3321d2247a6fe633fcead03c",
+    "gitlinks": [
+      {
+        "path": "library/lib/extern/SDL",
+        "commit": "15ead9a40d09a1eb9972215cceac2bf29c9b77f6"
+      },
+      {
+        "path": "library/lib/extern/glfw",
+        "commit": "892256c3f630739fb02552544b8d83240883ec8a"
+      }
+    ],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      },
+      {
+        "path": "NOTICE",
+        "blob": "ac10d824c05e72c3afb36908acbd28bac8de9da8"
+      },
+      {
+        "path": "library/include/borealis/extern/nanovg/LICENSE.txt",
+        "blob": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd"
+      },
+      {
+        "path": "library/lib/extern/fmt/LICENSE",
+        "blob": "1cd1ef92696b65b2ecb0e560e622f0a0e869dcf3"
+      },
+      {
+        "path": "library/lib/extern/libromfs/LICENSE",
+        "blob": "87b3a1bcffa8e012fe76cecd6cc4048ba4d9981c"
+      },
+      {
+        "path": "library/lib/extern/nanovg/LICENSE",
+        "blob": "53562c099dad82d732fa4296667a7300d044b60c"
+      },
+      {
+        "path": "library/lib/extern/nanovg/deko3d/framework/LICENSE",
+        "blob": "183debc3e459b5ca1b045149440d3a72007973cf"
+      },
+      {
+        "path": "library/lib/extern/switch-libpulsar/LICENSE.md",
+        "blob": "9dcc0e82f8f75f017d5de9a8e4faa90f8a126ceb"
+      },
+      {
+        "path": "library/lib/extern/tweeny/LICENSE",
+        "blob": "669b0639337e8b97d2e70d29a9e159c2af495645"
+      },
+      {
+        "path": "library/lib/extern/yoga/LICENSE",
+        "blob": "b96dcb0480a0b0be0727976e5202a1e7b23edc3f"
+      },
+      {
+        "path": "library/lib/extern/yoga/LICENSE-examples",
+        "blob": "87f537d43429e31ce8883339e33c38e264fbdbb9"
+      },
+      {
+        "path": "library/lib/platforms/glfw/COPYING",
+        "blob": "69a91e84560455557dc7d91b95284a786e084256"
+      },
+      {
+        "path": "resources/material/LICENSE.txt",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/cpr",
+    "repository": "xfangfang/cpr",
+    "commit": "ef35a614f1feb6ba0d4de13b1950bcaf7faad060",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "c63edeb39817d114d10d4b63d36e808bd4490630",
+        "copy": "stable/licenses/c63edeb39817d114d10d4b63d36e808bd4490630.txt",
+        "excerpt": "This license applies to everything except the contents of the \"test\"\ndirectory and its subdirectories.\n\nMIT License\n\nCopyright (c) 2017-2021 Huu Nguyen\nCopyright (c) 2022"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "ef35a614f1feb6ba0d4de13b1950bcaf7faad060",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "c63edeb39817d114d10d4b63d36e808bd4490630"
+      },
+      {
+        "path": "package-build/debian-libcpr/copyright",
+        "blob": "33b7ffc230a1e22450dc581f99677a8125a81eec"
+      },
+      {
+        "path": "test/LICENSE",
+        "blob": "4d188aa7fde3a48a216e5c281693bafbca808b4e"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/wiliwili",
+    "path": "library/libpdr",
+    "repository": "xfangfang/libpdr",
+    "commit": "9dd3ab920940adac013a3cf40e3a5805d7e193e1",
+    "evidence": [],
+    "status": "root-license-not-found",
+    "tree_sha": "9dd3ab920940adac013a3cf40e3a5805d7e193e1",
+    "gitlinks": [],
+    "license_paths": []
+  }
+]

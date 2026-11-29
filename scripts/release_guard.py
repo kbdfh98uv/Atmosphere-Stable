@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from source_provenance import validate_provenance, selected_dependencies
 
 ROOT=Path(__file__).resolve().parents[1]
 GROUPS=("assets","homebrew_assets","overlay_assets","extra_assets","tools_assets","optional_local_assets","optional_dbi_assets")
@@ -41,13 +42,14 @@ def validate(manifest,audit,root=ROOT):
     for r in records+audit["embedded"]:
         if r["redistribution"] not in ("pending-compliance","blocked-rights-unresolved","approved"):
             raise ValueError("Invalid redistribution status")
-        if r["redistribution"]=="approved" and (not r["evidence"] or r["source_correspondence"]!="verified" or not r.get("approval")):
+        if r["redistribution"]=="approved" and (not r["evidence"] or r["source_correspondence"]!="verified" or r.get("dependency_review")!="verified" or not r.get("approval")):
             raise ValueError("Unsubstantiated approval: "+r["id"])
         for e in r["evidence"]:
             data=(root/e["copy"]).read_bytes()
             actual=hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()
             if actual!=e["blob_sha1"]:
                 raise ValueError("License copy changed: "+e["copy"])
+    validate_provenance(audit,root)
     return records
 
 def select_assets(manifest,profile,local_modules=(),local_dbi=False):
@@ -78,6 +80,9 @@ def require_public(audit,ids):
     if set(ids)&LOCAL_ONLY:
         raise ValueError("Local-only modules cannot enter a public binary package")
     pending=blockers(audit,ids)
+    unresolved=[r for r in selected_dependencies(audit,ids) if not r["evidence"]]
+    if unresolved:
+        raise ValueError("Dependency rights unresolved: "+", ".join(r["repository"] for r in unresolved))
     if pending:
         raise ValueError("Public redistribution not approved: "+", ".join(r["id"] for r in pending))
 
@@ -88,7 +93,7 @@ def selected_records(audit,ids):
     return records
 
 def selected_copies(audit,ids):
-    return sorted({e["copy"] for r in selected_records(audit,ids) for e in r["evidence"]})
+    return sorted({e["copy"] for r in selected_records(audit,ids)+selected_dependencies(audit,ids) for e in r["evidence"]})
 
 def selected_notices(audit,ids):
     lines=["# Avisos de terceros — perfil local","",
@@ -100,6 +105,11 @@ def selected_notices(audit,ids):
         for e in r["evidence"]:
             lines.append(f"- [{e['license']}](licenses/{Path(e['copy']).name})")
         lines.append("")
+    lines.extend(["## Dependencias directas identificadas","La evidencia no implica aprobación de redistribución ni correspondencia con el binario.",""])
+    for r in selected_dependencies(audit,ids):
+        lines.append(f"- {r['repository']} — {r['commit']} ({r['status']})")
+        for e in r["evidence"]:
+            lines.append(f"  - [Aviso de licencia](licenses/{Path(e['copy']).name})")
     return "\n".join(lines)+"\n"
 
 if __name__=="__main__":

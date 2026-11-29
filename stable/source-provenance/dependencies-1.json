@@ -1,0 +1,178 @@
+[
+  {
+    "parent": "BernardoGiordano/Checkpoint",
+    "path": "3rd-party/picoc",
+    "repository": "FlagBrew/picoc",
+    "commit": "e9ab1c9186bcaeab9c68e449192df03e033e3ef4",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "40e3a16c06a843a37072b8ba09f0c1d785032aa9",
+        "copy": "stable/licenses/40e3a16c06a843a37072b8ba09f0c1d785032aa9.txt",
+        "excerpt": "Copyright (c) 2009-2011, Zik Saleeba\nCopyright (c) 2015, Joseph Poirier\nCopyright (c) 2020, FlagBrew\nAll rights reserved.\n\nRedistribution and use in source and binary for"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "e9ab1c9186bcaeab9c68e449192df03e033e3ef4",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "40e3a16c06a843a37072b8ba09f0c1d785032aa9"
+      },
+      {
+        "path": "include/LICENSE.h",
+        "blob": "60fdd93d25be235334eccd06fc7db1b25f3e98dd"
+      }
+    ]
+  },
+  {
+    "parent": "XorTroll/Goldleaf",
+    "path": "Plutonium",
+    "repository": "XorTroll/Plutonium",
+    "commit": "c98c7e1837c76824b27284709c48429d1407e390",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "22df7d7393de3f8708a5dc59afe50013ad4d9c1b",
+        "copy": "stable/licenses/22df7d7393de3f8708a5dc59afe50013ad4d9c1b.txt",
+        "excerpt": "Copyright (c) 2018-2019 XorTroll\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "c98c7e1837c76824b27284709c48429d1407e390",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "22df7d7393de3f8708a5dc59afe50013ad4d9c1b"
+      }
+    ]
+  },
+  {
+    "parent": "XorTroll/Goldleaf",
+    "path": "arc",
+    "repository": "XorTroll/arc",
+    "commit": "ca625b36db7ebc69aad861d0f6d440a3af5d4423",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "bb4909fa696b9aed218ed9ccd26fad7f7f87de95",
+        "copy": "stable/licenses/bb4909fa696b9aed218ed9ccd26fad7f7f87de95.txt",
+        "excerpt": "MIT License\n\nCopyright (c) 2022 XorTroll\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "ca625b36db7ebc69aad861d0f6d440a3af5d4423",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "bb4909fa696b9aed218ed9ccd26fad7f7f87de95"
+      }
+    ]
+  },
+  {
+    "parent": "XorTroll/Goldleaf",
+    "path": "glaze",
+    "repository": "stephenberry/glaze",
+    "commit": "bebfd1bec5ef2df57b9d202b08ab811240a7a73b",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "cd04342a27c9a2aad2e3b738fa2e0f96c01c6336",
+        "copy": "stable/licenses/cd04342a27c9a2aad2e3b738fa2e0f96c01c6336.txt",
+        "excerpt": "MIT License\n\nCopyright (c) 2019 - present, Stephen Berry\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated doc"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "bebfd1bec5ef2df57b9d202b08ab811240a7a73b",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "cd04342a27c9a2aad2e3b738fa2e0f96c01c6336"
+      }
+    ]
+  },
+  {
+    "parent": "XorTroll/Goldleaf",
+    "path": "libnx-ext",
+    "repository": "XorTroll/libnx-ext",
+    "commit": "0b19ea83a0770bcb908e137a262d0db4547b78b7",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "f485576204c0d5f7bcef120739605098c3bffe3e",
+        "copy": "stable/licenses/f485576204c0d5f7bcef120739605098c3bffe3e.txt",
+        "excerpt": "MIT License\n\nCopyright (c) 2025 XorTroll\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "0b19ea83a0770bcb908e137a262d0db4547b78b7",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "f485576204c0d5f7bcef120739605098c3bffe3e"
+      }
+    ]
+  },
+  {
+    "parent": "XorTroll/Goldleaf",
+    "path": "libusbhsfs",
+    "repository": "DarkMatterCore/libusbhsfs",
+    "commit": "b1ff8811a762adf1b585b762b21308d458d43bfa",
+    "evidence": [],
+    "status": "root-license-not-found",
+    "tree_sha": "b1ff8811a762adf1b585b762b21308d458d43bfa",
+    "gitlinks": [],
+    "license_paths": []
+  },
+  {
+    "parent": "exploitz86/Ascent-Toolbox",
+    "path": "SimpleIniParser",
+    "repository": "NicholeMattera/Simple-INI-Parser",
+    "commit": "5c341008bcafeda1e9e91a88e9c44260ebe6ffd9",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "bd153b9dc6c4df5bc575b66da72c33a19dacce44",
+        "copy": "stable/licenses/bd153b9dc6c4df5bc575b66da72c33a19dacce44.txt",
+        "excerpt": "Copyright (c) 2020 Nichole Mattera\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that "
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "5c341008bcafeda1e9e91a88e9c44260ebe6ffd9",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "bd153b9dc6c4df5bc575b66da72c33a19dacce44"
+      }
+    ]
+  },
+  {
+    "parent": "zdm65477730/NX-Activity-Log",
+    "path": "Application/libs/Aether",
+    "repository": "zdm65477730/Aether",
+    "commit": "acb02c8f15ae7f9bfcb4b52044d9563e3af11d7c",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "4c52139382a84bdf477086280d1c3dbff7612b25",
+        "copy": "stable/licenses/4c52139382a84bdf477086280d1c3dbff7612b25.txt",
+        "excerpt": "MIT License\n\nCopyright (c) 2020 tallbl0nde\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation fil"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "acb02c8f15ae7f9bfcb4b52044d9563e3af11d7c",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "4c52139382a84bdf477086280d1c3dbff7612b25"
+      }
+    ]
+  }
+]

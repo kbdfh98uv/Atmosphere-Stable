@@ -22,6 +22,7 @@ jobs:
       - name: Verificar cobertura de licencias y bloqueo de release
         run: |
           python scripts/release_guard.py
+          python scripts/source_provenance.py
           set +e
           python scripts/release_guard.py --profile tools --require-ready
           status=$?
@@ -445,6 +446,8 @@ jobs:
           cp stable/CONSOLE-VALIDATION.md final-report/
           cp RELEASE-NOTES-DRAFT.md final-report/
           cp stable/release-readiness.json final-report/
+          python3 scripts/source_provenance.py > final-report/source-provenance-summary.json
+          cp -r stable/source-provenance final-report/source-provenance
           cp -r evidence/profiles final-report/
           mkdir -p final-report/combined final-report/accented
           cp evidence/combined/{STABLE-INVENTORY.json,verification.json,distribution-commit.txt} final-report/combined/

@@ -1,0 +1,186 @@
+[
+  {
+    "parent": "zdm65477730/NX-Activity-Log",
+    "path": "Application/libs/SimpleIniParser",
+    "repository": "zdm65477730/SimpleIniParser",
+    "commit": "625d49fb533a7648d4996a7d292ffcd51fb2a61d",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "bd153b9dc6c4df5bc575b66da72c33a19dacce44",
+        "copy": "stable/licenses/bd153b9dc6c4df5bc575b66da72c33a19dacce44.txt",
+        "excerpt": "Copyright (c) 2020 Nichole Mattera\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that "
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "625d49fb533a7648d4996a7d292ffcd51fb2a61d",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "bd153b9dc6c4df5bc575b66da72c33a19dacce44"
+      }
+    ]
+  },
+  {
+    "parent": "zdm65477730/NX-Activity-Log",
+    "path": "Application/libs/json",
+    "repository": "nlohmann/json",
+    "commit": "63258397761b3dd96dd171e5a5ad5aa915834c35",
+    "evidence": [
+      {
+        "path": "LICENSE.MIT",
+        "blob_sha1": "1c1f7a690d815db3a79ea3d4c9138a497e2e7702",
+        "copy": "stable/licenses/1c1f7a690d815db3a79ea3d4c9138a497e2e7702.txt",
+        "excerpt": "MIT License \n\nCopyright (c) 2013-2022 Niels Lohmann\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated document"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "63258397761b3dd96dd171e5a5ad5aa915834c35",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE.MIT",
+        "blob": "1c1f7a690d815db3a79ea3d4c9138a497e2e7702"
+      },
+      {
+        "path": "docs/mkdocs/docs/home/license.md",
+        "blob": "baef2f51b9a207df5f6189eb286cd17a4e45c863"
+      }
+    ]
+  },
+  {
+    "parent": "zdm65477730/NX-Activity-Log",
+    "path": "Application/romfs/lang",
+    "repository": "zdm65477730/NX-Activity-Log-Translations",
+    "commit": "7b791abae991fd2642768bf93ef6b43996a18ff4",
+    "evidence": [],
+    "status": "root-license-not-found",
+    "tree_sha": "7b791abae991fd2642768bf93ef6b43996a18ff4",
+    "gitlinks": [],
+    "license_paths": []
+  },
+  {
+    "parent": "ppkantorski/nx-ovlloader",
+    "path": "external/nx-ovlreloader",
+    "repository": "ppkantorski/nx-ovlreloader",
+    "commit": "e18a4e3b686af71c380d340798bba1a8485b0485",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+        "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+        "excerpt": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street,"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "e18a4e3b686af71c380d340798bba1a8485b0485",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      }
+    ]
+  },
+  {
+    "parent": "ppkantorski/Ultrahand-Overlay",
+    "path": "lib/libultrahand",
+    "repository": "ppkantorski/libultrahand",
+    "commit": "7b17ef896919682d5ca5a0555f7854d8d91f2e49",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+        "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+        "excerpt": "                    GNU GENERAL PUBLIC LICENSE\n                       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\n 51 Franklin Street,"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "7b17ef896919682d5ca5a0555f7854d8d91f2e49",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      },
+      {
+        "path": "libtesla/LICENSE",
+        "blob": "89e08fb002e48e22363b7b3789a5470ffe71fea1"
+      },
+      {
+        "path": "libultra/LICENSE",
+        "blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+      }
+    ]
+  },
+  {
+    "parent": "zdm65477730/ovl-sysmodules",
+    "path": "libs/SimpleIniParser",
+    "repository": "zdm65477730/SimpleIniParser",
+    "commit": "625d49fb533a7648d4996a7d292ffcd51fb2a61d",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "bd153b9dc6c4df5bc575b66da72c33a19dacce44",
+        "copy": "stable/licenses/bd153b9dc6c4df5bc575b66da72c33a19dacce44.txt",
+        "excerpt": "Copyright (c) 2020 Nichole Mattera\n\nPermission to use, copy, modify, and/or distribute this software for any\npurpose with or without fee is hereby granted, provided that "
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "625d49fb533a7648d4996a7d292ffcd51fb2a61d",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "bd153b9dc6c4df5bc575b66da72c33a19dacce44"
+      }
+    ]
+  },
+  {
+    "parent": "zdm65477730/ovl-sysmodules",
+    "path": "libs/libtesla",
+    "repository": "zdm65477730/libtesla",
+    "commit": "bab07ee32ad2a4c528a5af7fa214095d48db4fd9",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "89e08fb002e48e22363b7b3789a5470ffe71fea1",
+        "copy": "stable/licenses/89e08fb002e48e22363b7b3789a5470ffe71fea1.txt",
+        "excerpt": "                    GNU GENERAL PUBLIC LICENSE\r\n                       Version 2, June 1991\r\n\r\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.,\r\n 51 Franklin Str"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "bab07ee32ad2a4c528a5af7fa214095d48db4fd9",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "89e08fb002e48e22363b7b3789a5470ffe71fea1"
+      }
+    ]
+  },
+  {
+    "parent": "Huntereb/Awoo-Installer",
+    "path": "include/Plutonium",
+    "repository": "HookedBehemoth/Plutonium",
+    "commit": "0ea923172f86364033db9b07fdd1db49a8a61a34",
+    "evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha1": "22df7d7393de3f8708a5dc59afe50013ad4d9c1b",
+        "copy": "stable/licenses/22df7d7393de3f8708a5dc59afe50013ad4d9c1b.txt",
+        "excerpt": "Copyright (c) 2018-2019 XorTroll\r\n\r\nPermission is hereby granted, free of charge, to any person obtaining a copy\r\nof this software and associated documentation files (the"
+      }
+    ],
+    "status": "root-license-evidence-found",
+    "tree_sha": "0ea923172f86364033db9b07fdd1db49a8a61a34",
+    "gitlinks": [],
+    "license_paths": [
+      {
+        "path": "LICENSE",
+        "blob": "22df7d7393de3f8708a5dc59afe50013ad4d9c1b"
+      }
+    ]
+  }
+]
