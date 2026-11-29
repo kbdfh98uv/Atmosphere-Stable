@@ -582,6 +582,102 @@
           "new": "lv_label_set_static_text(label_btn, SYMBOL_MODULES\"  Volcar Package1/2\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "strcat(txt_buf, \"Force Short to GND\");",
+          "new": "strcat(txt_buf, \"Force corto a GND\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Sense Short to GND\");",
+          "new": "strcat(txt_buf, \"Sense corto a GND\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Force Short to VDD\");",
+          "new": "strcat(txt_buf, \"Force corto a VDD\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Sense Short to VDD\");",
+          "new": "strcat(txt_buf, \"Sense corto a VDD\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Force Short to Force\");",
+          "new": "strcat(txt_buf, \"Force corto a Force\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Sense Short to Sense\");",
+          "new": "strcat(txt_buf, \"Sense corto a Sense\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Force Short to Sense\");",
+          "new": "strcat(txt_buf, \"Force corto a Sense\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\nEncrypted pkg1 extracted to pkg1_enc.bin\");",
+          "new": "strcat(txt_buf, \"\\npkg1 cifrado volcado a pkg1_enc.bin\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Package1 extracted to pkg1_decr.bin\\n\");",
+          "new": "strcat(txt_buf, \"Package1 volcado a pkg1_decr.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"NX Bootloader extracted to nxloader.bin\\n\");",
+          "new": "strcat(txt_buf, \"Cargador NX volcado a nxloader.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Secure Monitor extracted to secmon.bin\\n\");",
+          "new": "strcat(txt_buf, \"Monitor seguro volcado a secmon.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Warmboot extracted to warmboot.bin\\n\\n\");",
+          "new": "strcat(txt_buf, \"Warmboot volcado a warmboot.bin\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\npkg2 encrypted extracted to pkg2_encr.bin\\n\");",
+          "new": "strcat(txt_buf, \"\\npkg2 cifrado volcado a pkg2_encr.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Package2 extracted to pkg2_decr.bin\\n\");",
+          "new": "strcat(txt_buf, \"Package2 volcado a pkg2_decr.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Kernel extracted to kernel.bin\\n\");",
+          "new": "strcat(txt_buf, \"Kernel volcado a kernel.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"INI1 extracted to ini1.bin\\n\");",
+          "new": "strcat(txt_buf, \"INI1 volcado a ini1.bin\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1325,6 +1421,12 @@
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Guarda las MAC de Switch y Joy-Con\\n\"\n\t\t\"y sus LTK asociadas. Para #C7EA46 Android# y #C7EA46 Linux#.\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Both pairing data are HOS based!#\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Ambos enlaces son de HOS!#\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1725,6 +1827,18 @@
           "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\"\\n#FFDD00 Fallo leer %d bloques @ LBA %08X,#\\n\"\n\t\t\t\t\t\"#FFDD00 en emuMMC @ %08X (int. %d). #\",\n\t\t\t\t\tnum, lba_curr + sd_sector_off, lba_curr, ++retryCount);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(txt_buf, \"Done!\\n\");",
+          "new": "strcpy(txt_buf, \"Listo\\n\");",
+          "count": 6,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Error writing %d blocks @ LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 from eMMC (try %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Fallo escribir %d blqs. @ LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 en eMMC (int. %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1874,6 +1988,36 @@
         {
           "old": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Error reading %d blocks @LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 from eMMC (try %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
           "new": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Fallo leer %d bloques @LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 en eMMC (int. %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Done!\\n\");",
+          "new": "s_printf(txt_buf, \"Listo\\n\");",
+          "count": 4,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFDD00 emuMMC creation was cancelled!#\\n\");",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFDD00 Creacion emuMMC cancelada!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Error writing %d blocks @LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 to SD (try %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Fallo escribir %d blqs. @LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 a SD (int. %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_ins_text(gui->label_log, LV_LABEL_POS_LAST, \"Done!\\n\");",
+          "new": "lv_label_ins_text(gui->label_log, LV_LABEL_POS_LAST, \"Listo\\n\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"Writing new GPT... \");",
+          "new": "s_printf(gui->txt_buf, \"Escribiendo GPT... \");",
           "count": 1,
           "kind": "display-buffer"
         }
