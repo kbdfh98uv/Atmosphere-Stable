@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "distribution": "Atmosphere Stable ES",
+  "status": "development",
+  "upstream_source": "3e8915011e1de89f595462d929c1cc3294470896",
+  "reference_release": "AMS1.12.2-Stable-v261112",
+  "firmware_support": "23.5.0 (soporte básico según Atmosphère)",
+  "assets": [
+    {
+      "id": "atmosphere",
+      "version": "1.12.2",
+      "source": "Atmosphere-NX/Atmosphere",
+      "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
+      "sha256": "57d0019ff430af4b712899ff58fd341da8d9ed38159c51ade8e29fd42ecb2dda",
+      "format": "zip"
+    },
+    {
+      "id": "fusee",
+      "version": "1.12.2 (2026-11-13)",
+      "source": "Atmosphere-NX/Atmosphere",
+      "url": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/fusee.bin",
+      "sha256": "e8b8d926d5b9d68719a60c2ed40de7c0d9564417b366bdabe9975c2af9956d65",
+      "format": "file",
+      "destination": "bootloader/payloads/fusee.bin"
+    },
+    {
+      "id": "hekate-nyx",
+      "version": "6.5.5 / 1.9.5",
+      "source": "CTCaer/hekate",
+      "url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
+      "sha256": "e3c6613fc9e099d00683063855812a6059247da6e9d75f2caa203f9e78e5df56",
+      "format": "zip"
+    },
+    {
+      "id": "hekate-payload",
+      "version": "6.5.5",
+      "source": "CTCaer/hekate",
+      "url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5.bin",
+      "sha256": "09752abd207803708add6e22151e94b71ffbaaff769d1bad759584b76ef6f05e",
+      "format": "file",
+      "destination": "payload.bin"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Ultrahand",
+      "version": "2026-10-26",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "nx-ovlloader",
+      "version": "2026-10-26",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "ovl-sysmodules",
+      "version": "2026-10-26",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "EdiZon Overlay",
+      "version": "2026-10-26",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "sys-clk",
+      "version": "2026-10-26",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Status Monitor",
+      "version": "2026-11-10",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Awoo Installer",
+      "version": "1.3.6",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Checkpoint",
+      "version": "5.3.0",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "DBI",
+      "version": "921",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Ascent Toolbox (DeepSea)",
+      "version": "1.1.0",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "EdiZon",
+      "version": "2026-07-07",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Goldleaf",
+      "version": "1.2.1",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "JKSV",
+      "version": "12.02.2025",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Linkalho",
+      "version": "2.0.2",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "N-Xplorer",
+      "version": "2025.11.15",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "NX Activity Log",
+      "version": "1.6.0",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Sphaira",
+      "version": "1.0.9",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "SwitchTime",
+      "version": "0.1.6",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Tencent Switcher GUI",
+      "version": "0.1.2",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "TinWoo",
+      "version": "1.0.28",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Wiliwili",
+      "version": "1.6.0",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "CommonProblemResolver",
+      "version": "0.3.4",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Lockpick RCM",
+      "version": "2.0.1",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "TegraExplorer Ext",
+      "version": "4.2.2",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "HWFly Toolbox",
+      "version": "1.1.1",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Picofly Toolbox",
+      "version": "0.2",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "DowngradeFixer",
+      "version": "1.0.1",
+      "review": "pending",
+      "translation": "pending"
+    },
+    {
+      "name": "Warmboot Extractor",
+      "version": "1.1.0",
+      "review": "pending",
+      "translation": "pending"
+    }
+  ]
+}
