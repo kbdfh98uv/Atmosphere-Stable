@@ -219,6 +219,13 @@ jobs:
         run: |
           cc -std=c99 -Wall -Wextra -Werror -fsanitize=address,undefined -Itranslations/nyx/font-experiment stable/test_es_glyphs.c -o "${RUNNER_TEMP}/test-es-glyphs"
           "${RUNNER_TEMP}/test-es-glyphs"
+      - name: Auditar glifos con los recursos oficiales
+        run: python3 scripts/audit_nyx_glyphs.py font-source glyph-audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nyx-es-glyph-audit
+          path: glyph-audit/
+          if-no-files-found: error
       - name: Aplicar prototipo aislado
         run: |
           python3 scripts/localize_nyx.py font-source
