@@ -100,6 +100,73 @@
           "lv_mbox_set_text(mbox, \"#FF8000 Do you really want#\\n#FF8000 to power off?#\");",
           "lv_mbox_set_text(mbox, \"#FF8000 Quieres apagar#\\n#FF8000 la consola?#\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Close\", nyx_win_close_action);",
+          "new": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Cerrar\", nyx_win_close_action);",
+          "count": 1
+        },
+        {
+          "old": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Close\", close_action);",
+          "new": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Cerrar\", close_action);",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\221Reboot (RCM)\", \"\\221Power Off\", \"\\221Do not reload\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\221Reiniciar (RCM)\", \"\\221Apagar\", \"\\221No recargar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map_rcm_patched[] = { \"\\221Reboot\", \"\\221Power Off\", \"\\221Do not reload\", \"\" };",
+          "new": "static const char * mbox_btn_map_rcm_patched[] = { \"\\221Reiniciar\", \"\\221Apagar\", \"\\221No recargar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\221OK\", \"\\221Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\221OK\", \"\\221Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\221Reload\", \"\\221Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\221Recargar\", \"\\221Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\221OFW\", \"\\221RCM\", \"\\221Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\221OFW\", \"\\221RCM\", \"\\221Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map_autorcm[] = { \"\\261OFW\", \"\\221RCM\", \"\\221Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map_autorcm[] = { \"\\261OFW\", \"\\221RCM\", \"\\221Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map_patched[] = { \"\\221OFW\", \"\\221Normal\", \"\\221Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map_patched[] = { \"\\221OFW\", \"\\221Normal\", \"\\221Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\221Power Off\", \"\\221Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\221Apagar\", \"\\221Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Cancel\", \"\\251\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Cancelar\", \"\\251\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Close\", _win_launch_close_action);",
+          "new": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Cerrar\", _win_launch_close_action);",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\222Save\", \"\\222Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\222Guardar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        }
       ]
     },
     {
@@ -194,6 +261,28 @@
           "lv_label_set_text(lb_desc, \"#FFDD00 Failed to init eMMC!#\");",
           "lv_label_set_text(lb_desc, \"#FFDD00 Error al iniciar eMMC!#\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "static const char *mbox_btn_map_dis[] = { \"\\251\", \"\\262Close\", \"\\251\", \"\" };",
+          "new": "static const char *mbox_btn_map_dis[] = { \"\\251\", \"\\262Cerrar\", \"\\251\", \"\" };",
+          "count": 2
+        },
+        {
+          "old": "static const char *mbox_btn_map[] = { \"\\251\", \"\\222Close\", \"\\251\", \"\" };",
+          "new": "static const char *mbox_btn_map[] = { \"\\251\", \"\\222Cerrar\", \"\\251\", \"\" };",
+          "count": 2
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_USB\" USB Tools\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_USB\" Herramientas USB\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_COPY\" Fix Archive Bit (All folders)\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_COPY\" Reparar bit archivo (todas las carpetas)\", NULL);",
+          "count": 1
+        }
       ]
     },
     {
@@ -248,6 +337,68 @@
           "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  KFuses\");",
           "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  KFusibles\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Dump\", \"\\222Close\", \"\\251\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Extraer\", \"\\222Cerrar\", \"\\251\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_CHIP\" HW & Fuses Info\", _action_win_hw_info_status_close);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_CHIP\" Info. HW y fusibles\", _action_win_hw_info_status_close);",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_CHIP\" Bootrom Info\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_CHIP\" Info. Bootrom\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Continue\", \"\\222Close\", \"\\251\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Continuar\", \"\\222Cerrar\", \"\\251\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Close\", \"\\251\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Cerrar\", \"\\251\", \"\" };",
+          "count": 2
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_CHIP\" Internal eMMC Info\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_CHIP\" Info. eMMC interna\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_CHIP\" Benchmark\", _create_mbox_emmc_bench);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_CHIP\" Prueba de velocidad\", _create_mbox_emmc_bench);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_FILE_ALT\" Device Report\", _create_mbox_emmc_sandisk_report);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_FILE_ALT\" Informe del dispositivo\", _create_mbox_emmc_sandisk_report);",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_SD\" microSD Card Info\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_SD\" Info. tarjeta microSD\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_SD\" Benchmark\", _create_mbox_sd_bench);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_SD\" Prueba de velocidad\", _create_mbox_sd_bench);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_FILE_ALT\" Vendor Registers\", _create_mbox_sd_vendor_info);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_FILE_ALT\" Registros del fabricante\", _create_mbox_sd_vendor_info);",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_BATTERY_FULL\" Battery Info\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_BATTERY_FULL\" Info. bateria\", NULL);",
+          "count": 1
+        }
       ]
     },
     {
@@ -330,6 +481,43 @@
           "lv_label_set_static_text(label_txt2, \"Set backlight brightness.\\n\\n\");",
           "lv_label_set_static_text(label_txt2, \"Ajusta el brillo de la pantalla.\\n\\n\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Close\", _win_autoboot_close_action);",
+          "new": "close_btn = lv_win_add_btn(win, NULL, SYMBOL_CLOSE\" Cerrar\", _win_autoboot_close_action);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_POWER\" Disable\", _autoboot_disable_action);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_POWER\" Desactivar\", _autoboot_disable_action);",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_COPY\" Nyx Color Theme\", _action_win_nyx_colors_close);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_COPY\" Tema de color de Nyx\", _action_win_nyx_colors_close);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_SAVE\" Save & Reload\", _action_win_nyx_colors_save);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_SAVE\" Guardar y recargar\", _action_win_nyx_colors_save);",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map[] = { \"\\251\", \"\\222Done\", \"\\222Cancel\", \"\\251\", \"\" };",
+          "new": "static const char *mbox_btn_map[] = { \"\\251\", \"\\222Listo\", \"\\222Cancelar\", \"\\251\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\222Save\", \"\\222Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\222Guardar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_HOME\" Nyx Settings\", _action_win_nyx_options_close);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_HOME\" Ajustes de Nyx\", _action_win_nyx_options_close);",
+          "count": 1
+        }
       ]
     },
     {
@@ -344,7 +532,8 @@
           "lv_label_set_text(gui->label_info, \"#FFDD00 Restore operation was aborted!#\");",
           "lv_label_set_text(gui->label_info, \"#FFDD00 Restauracion cancelada!#\");"
         ]
-      ]
+      ],
+      "counted_replacements": []
     },
     {
       "path": "nyx/nyx_gui/frontend/fe_emummc_tools.c",
@@ -362,6 +551,13 @@
           "lv_label_set_text(lb_desc, \"#FFDD00 BIS keys validation failed!#\\n\");",
           "lv_label_set_text(lb_desc, \"#FFDD00 Error al validar claves BIS!#\\n\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Close\", \"\\251\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Cerrar\", \"\\251\", \"\" };",
+          "count": 1
+        }
       ]
     },
     {
@@ -408,6 +604,23 @@
           "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_sys, NULL), SYMBOL_MODULES\"  eMMC ALL\");",
           "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_sys, NULL), SYMBOL_MODULES\"  eMMC completa\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "win = nyx_create_standard_window(SYMBOL_SD\" Backup\", NULL);",
+          "new": "win = nyx_create_standard_window(SYMBOL_SD\" Copia\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "win = nyx_create_standard_window(SYMBOL_SD\" Restore\", NULL);",
+          "new": "win = nyx_create_standard_window(SYMBOL_SD\" Restaurar\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "if (strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), SYMBOL_UPLOAD\"  Backup eMMC\"))",
+          "new": "if (strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), SYMBOL_UPLOAD\"  Copia eMMC\"))",
+          "count": 1
+        }
       ]
     },
     {
@@ -450,6 +663,48 @@
           "lv_label_set_static_text(label_btn, emu_info.enabled ? \"#96FF00 \"SYMBOL_OK\"  Enabled!#\" : \"#FF8000 \"SYMBOL_CLOSE\"  Disabled!#\");",
           "lv_label_set_static_text(label_btn, emu_info.enabled ? \"#96FF00 \"SYMBOL_OK\"  Activada!#\" : \"#FF8000 \"SYMBOL_CLOSE\"  Desactivada!#\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "win = nyx_create_standard_window(SYMBOL_DRIVE\"  Create SD File emuMMC\", _action_emummc_window_close);",
+          "new": "win = nyx_create_standard_window(SYMBOL_DRIVE\"  Crear emuMMC en archivos SD\", _action_emummc_window_close);",
+          "count": 1
+        },
+        {
+          "old": "win = nyx_create_standard_window(SYMBOL_DRIVE\"  Create SD Partition emuMMC\", _action_emummc_window_close);",
+          "new": "win = nyx_create_standard_window(SYMBOL_DRIVE\"  Crear emuMMC en particion SD\", _action_emummc_window_close);",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_format[] = { \"\\222Continue\", \"\\222Cancel\", \"\" };",
+          "new": "static const char *mbox_btn_format[] = { \"\\222Continuar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char * mbox_btn_map[] = { \"\\222SD File\", \"\\222SD Partition\", \"\\222Cancel\", \"\" };",
+          "new": "static const char * mbox_btn_map[] = { \"\\222Archivo SD\", \"\\222Particion SD\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map[] = { \"\\222Continue\", \"\\222Cancel\", \"\" };",
+          "new": "static const char *mbox_btn_map[] = { \"\\222Continuar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_SETTINGS\"  Change emuMMC\", _action_win_change_emummc_close);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_SETTINGS\"  Cambiar emuMMC\", _action_win_change_emummc_close);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_POWER\"  Disable\", _save_disable_emummc_cfg_action);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_POWER\"  Desactivar\", _save_disable_emummc_cfg_action);",
+          "count": 1
+        },
+        {
+          "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_EDIT\"  emuMMC Manage\", NULL);",
+          "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_EDIT\"  Gestion de emuMMC\", NULL);",
+          "count": 1
+        }
       ]
     },
     {
@@ -608,6 +863,93 @@
           "lv_label_set_static_text(label_btn, SYMBOL_SD\"  Next Step\");",
           "lv_label_set_static_text(label_btn, SYMBOL_SD\"  Siguiente\");"
         ]
+      ],
+      "counted_replacements": [
+        {
+          "old": "static const char *mbox_btn_map2[] = { \"\\223Delete Installation Files\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map2[] = { \"\\223Borrar archivos de instalacion\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map2[] = { \"\\222Continue\", \"\\222Cancel\", \"\" };",
+          "new": "static const char *mbox_btn_map2[] = { \"\\222Continuar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map2[] = { \"\\222Continue\", \"\\222No\", \"\" };",
+          "new": "static const char *mbox_btn_map2[] = { \"\\222Continuar\", \"\\222No\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map[] = { \"\\222Continue\", \"\\222Cancel\", \"\" };",
+          "new": "static const char *mbox_btn_map[] = { \"\\222Continuar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map1[] = { \"\\222SD UMS\", \"\\222Flash Linux\", \"\\222Flash Android\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map1[] = { \"\\222SD UMS\", \"\\222Instalar Linux\", \"\\222Instalar Android\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map2[] = { \"\\222SD UMS\", \"\\222Flash Linux\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map2[] = { \"\\222SD UMS\", \"\\222Instalar Linux\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map3[] = { \"\\222SD UMS\", \"\\222Flash Android\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map3[] = { \"\\222SD UMS\", \"\\222Instalar Android\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map1[] = { \"\\222Flash Linux\", \"\\222Flash Android\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map1[] = { \"\\222Instalar Linux\", \"\\222Instalar Android\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map2[] = { \"\\222Flash Linux\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map2[] = { \"\\222Instalar Linux\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map3[] = { \"\\222Flash Android\", \"\\221OK\", \"\" };",
+          "new": "static const char *mbox_btn_map3[] = { \"\\222Instalar Android\", \"\\221OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map[] = { \"\\222SD UMS\", \"\\222Start\", \"\\222Cancel\", \"\" };",
+          "new": "static const char *mbox_btn_map[] = { \"\\222SD UMS\", \"\\222Iniciar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map1[] = { \"\\222Start\", \"\\222Cancel\", \"\" };",
+          "new": "static const char *mbox_btn_map1[] = { \"\\222Iniciar\", \"\\222Cancelar\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map[] = { \"\\222Legacy\", \"\\222Dynamic\", \"\" };",
+          "new": "static const char *mbox_btn_map[] = { \"\\222Clasico\", \"\\222Dinamico\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "static const char *mbox_btn_map2[] = { \"\\222Don't Backup\", \"\\222OK\", \"\" };",
+          "new": "static const char *mbox_btn_map2[] = { \"\\222No respaldar\", \"\\222OK\", \"\" };",
+          "count": 1
+        },
+        {
+          "old": "win = nyx_create_standard_window(SYMBOL_SD\" SD Partition Manager\", NULL);",
+          "new": "win = nyx_create_standard_window(SYMBOL_SD\" Gestor de particiones SD\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_MODULES_ALT\" Fix Hybrid MBR/GPT\", _action_fix_mbr_gpt);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_MODULES_ALT\" Reparar MBR/GPT hibrido\", _action_fix_mbr_gpt);",
+          "count": 1
+        },
+        {
+          "old": "win = nyx_create_standard_window(SYMBOL_CHIP\" eMMC Partition Manager\", NULL);",
+          "new": "win = nyx_create_standard_window(SYMBOL_CHIP\" Gestor de particiones eMMC\", NULL);",
+          "count": 1
+        }
       ]
     }
   ],
