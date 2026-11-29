@@ -15,8 +15,8 @@ import zlib
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT_DIR = "bdk/libs/lvgl/lv_fonts"
-ORIGINALS = "aeiouun!?"
-CHARACTERS = "áéíóúüñ¡¿"
+ORIGINALS = "aeiouun!?AEIOUUN"
+CHARACTERS = "áéíóúüñ¡¿ÁÉÍÓÚÜÑ"
 
 def load_resources():
     manifest = json.loads((ROOT / "stable/components.json").read_text(encoding="utf-8"))
@@ -70,7 +70,7 @@ def preview(path, fonts):
     # White glyphs on dark background, four-times enlarged. Each font has two
     # rows (original, composed); glyph order is recorded in the JSON report.
     scale, cell_w, cell_h = 4, 40, 40
-    width, height = 9*cell_w*scale, 2*len(fonts)*cell_h*scale
+    width, height = len(CHARACTERS)*cell_w*scale, 2*len(fonts)*cell_h*scale
     pixels = bytearray([24]) * (width * height)
     for f, glyphs in enumerate(fonts):
         for i, (w, h, original, composed) in enumerate(glyphs):
@@ -125,9 +125,16 @@ def audit(source, output):
                     # the dot on i. Report, do not pretend visual correctness.
                     if kind != 2 or after[1] != before[1]:
                         raise ValueError(f"Accent baseline/extent changed: {name} {CHARACTERS[kind]}")
+                if kind >= 9:
+                    band = h >= 26 and 5 or 4
+                    body_start = max(before[0], band)
+                    if after[1] != before[1] or any(generated[(body_start-1)*w:body_start*w]):
+                        raise ValueError("Uppercase baseline or accent gap")
+                    if not any(generated[:(body_start-1)*w]) or not any(generated[body_start*w:]):
+                        raise ValueError("Missing accent or uppercase body")
                 if generated == original:
                     raise ValueError("Glyph unchanged")
-                if kind >= 7 and generated != original[::-1]:
+                if kind in (7,8) and generated != original[::-1]:
                     raise ValueError("Inverted punctuation differs from expected rotation")
                 record["glyphs"].append({"char":CHARACTERS[kind],"base":ORIGINALS[kind],"width":w,
                                         "height":h,"base_rows":before,"composed_rows":after})
@@ -136,7 +143,7 @@ def audit(source, output):
             report["fonts"].append(record)
     preview(output/"glyph-preview.png",all_glyphs)
     (output/"glyph-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("27 actual-resource glyph compositions verified; visual and device review still required.")
+    print("48 actual-resource glyph compositions verified; visual and device review still required.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)

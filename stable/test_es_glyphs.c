@@ -18,13 +18,13 @@ int main(void)
                 assert(ink);
                 for (unsigned i = w * h; i < sizeof(dst); ++i)
                     assert(dst[i] == 0xA5);
-                if (kind >= 7)
+                if (kind == 7 || kind == 8)
                     for (unsigned i = 0; i < w * h; ++i)
                         assert(dst[i] == src[w * h - i - 1]);
             }
         }
     assert(!es_compose_glyph(dst, src, 33, 30, 0));
     assert(!es_compose_glyph(dst, src, 1, 31, 0));
-    assert(!es_compose_glyph(dst, src, 1, 20, 9));
+    assert(!es_compose_glyph(dst, src, 1, 20, ES_GLYPH_COUNT));
     return 0;
 }

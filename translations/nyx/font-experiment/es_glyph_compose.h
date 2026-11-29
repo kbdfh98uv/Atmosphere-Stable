@@ -4,9 +4,13 @@
 #include <stdint.h>
 #include <string.h>
 
-#define ES_GLYPH_COUNT 9
+#define ES_LOWER_COUNT 9
+#define ES_UPPER_COUNT 7
+#define ES_GLYPH_COUNT (ES_LOWER_COUNT + ES_UPPER_COUNT)
+#define ES_UPPER_FIRST 0xA0u
+#define ES_UPPER_LAST (ES_UPPER_FIRST + ES_UPPER_COUNT - 1u)
 #define ES_GLYPH_FIRST 0xF2u
-#define ES_GLYPH_LAST (ES_GLYPH_FIRST + ES_GLYPH_COUNT - 1u)
+#define ES_GLYPH_LAST (ES_GLYPH_FIRST + ES_LOWER_COUNT - 1u)
 #define ES_GLYPH_STRIDE (32u * 30u)
 
 /* 8bpp row-major glyphs. Return 0 on unsupported dimensions. */
@@ -16,7 +20,7 @@ static int es_compose_glyph(uint8_t *dst, const uint8_t *src,
     if (!dst || !src || !w || w > 32 || h < 12 || h > 30 || kind >= ES_GLYPH_COUNT)
         return 0;
     memset(dst, 0, w * h);
-    if (kind >= 7) {
+    if (kind == 7 || kind == 8) {
         /* Invert ! or ? by rotating the existing glyph 180 degrees. */
         for (unsigned i = 0; i < w * h; ++i)
             dst[i] = src[w * h - 1 - i];
@@ -56,15 +60,15 @@ static int es_compose_glyph(uint8_t *dst, const uint8_t *src,
     unsigned old_rows = bottom - top + 1, new_rows = bottom - start + 1;
     for (unsigned y = 0; y < new_rows; ++y)
         memcpy(dst + (start + y) * w,
-               src + (top + y * old_rows / new_rows) * w, w);
+               src + (top + (new_rows > 1 ? y * (old_rows - 1) / (new_rows - 1) : old_rows - 1)) * w, w);
     const unsigned ay = start - band;
     const unsigned cx = w / 2;
-    if (kind == 5) {
+    if (kind == 5 || kind == 14) {
         /* Diaeresis, two dots. */
         unsigned left = w / 4, right = w - 1 - left;
         dst[ay * w + left] = dst[ay * w + right] = 255;
         dst[(ay + 1) * w + left] = dst[(ay + 1) * w + right] = 224;
-    } else if (kind == 6) {
+    } else if (kind == 6 || kind == 15) {
         /* Tilde, with the two ends at different heights. */
         for (unsigned x = w / 5; x < w - w / 5; ++x) {
             unsigned y = ay + ((x < cx) ? 1u : 0u);

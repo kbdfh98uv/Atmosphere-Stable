@@ -39,7 +39,7 @@ def patch(source):
             old, new, count = rule["old"], rule["new"], rule["count"]
             if re.sub(literal, '""', old) != re.sub(literal, '""', new):
                 raise ValueError("Nonliteral code changed")
-            new_tokens = [t for t in re.findall(tokens, new) if not re.fullmatch(r'\\(?:36[2-7]|37[0-2])', t)]
+            new_tokens = [t for t in re.findall(tokens, new) if not re.fullmatch(r'\\(?:36[2-7]|37[0-2]|24[0-6])', t)]
             if new_tokens != re.findall(tokens, old):
                 raise ValueError("Format or escape changed")
             if text.count(old) != count or not new.isascii():
@@ -50,7 +50,7 @@ def patch(source):
     (gfx.parent/"es_font_8x8.h").write_bytes((HERE/"es_font_8x8.h").read_bytes())
     for path,text in changes:
         path.write_text(text,encoding="utf-8")
-    print("Hekate Spanish glyphs: 9 characters in both console sizes.")
+    print("Hekate Spanish glyphs: 16 characters in both console sizes.")
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)

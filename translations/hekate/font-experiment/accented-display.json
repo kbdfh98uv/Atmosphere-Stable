@@ -9,7 +9,14 @@
     "ü": 247,
     "ñ": 248,
     "¡": 249,
-    "¿": 250
+    "¿": 250,
+    "Á": 160,
+    "É": 161,
+    "Í": 162,
+    "Ó": 163,
+    "Ú": 164,
+    "Ü": 165,
+    "Ñ": 166
   },
   "files": [
     {
@@ -52,7 +59,7 @@
       "rules": [
         {
           "old": "WPRINTF(\"El RCM de esta consola esta parcheado y la\\nfuncion se desactiva para evitar DANOS!\\n\");",
-          "new": "WPRINTF(\"El RCM de esta consola est\\362 parcheado y la\\nfuncion se desactiva para evitar inutilizar la consola!\\n\");",
+          "new": "WPRINTF(\"El RCM de esta consola esta parcheado y la\\nfuncion se desactiva para evitar DA\\246OS!\\n\");",
           "count": 1
         }
       ]

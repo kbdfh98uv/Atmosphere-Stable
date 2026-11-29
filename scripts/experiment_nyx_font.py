@@ -27,7 +27,7 @@ def patch(source):
         old = f"lv_font_add(&{base}, NULL);"
         if txt.count(old) != 1:
             raise ValueError(f"Unexpected initialization: {base}")
-        txt = txt.replace(old, old + f"\n    es_font_extend(&{base}, &{ext});")
+        txt = txt.replace(old, old + f"\n    es_font_extend(&{base}, &{ext}, &{ext}_upper);")
     # Apply only exact reviewed display calls after the ASCII localization.
     manifest = json.loads((HERE / "accented-display.json").read_text(encoding="utf-8"))
     changes = []
@@ -45,17 +45,19 @@ def patch(source):
                       and re.match(r'^(?:s_printf|strcpy|strcat)\(\s*(?:gui->txt_buf|txt_buf)(?:\s*\+\s*orig_msg_len)?\s*,', old))
             if not (direct or buffer):
                 raise ValueError("Not a reviewed display call or buffer")
+            if re.search(r'\\24[0-6]', new) and not direct:
+                raise ValueError("Uppercase private bytes allowed only in direct display calls")
             if buffer:
                 old_literals = re.findall(literal, old)
                 new_literals = re.findall(literal, new)
-                decoded = [re.sub(r'\\(?:36[2-7]|37[0-2])', 'x', s) for s in new_literals]
+                decoded = [re.sub(r'\\(?:36[2-7]|37[0-2]|24[0-6])', 'x', s) for s in new_literals]
                 if len(decoded) != len(old_literals) or any(len(b) > len(a) for a, b in zip(old_literals, decoded)):
                     raise ValueError("Display buffer grew")
             if re.sub(literal, '""', old) != re.sub(literal, '""', new):
                 raise ValueError("Nonliteral syntax changed")
             old_escapes = re.findall(escapes, old)
             new_escapes = [e for e in re.findall(escapes, new)
-                           if not re.fullmatch(r'\\(?:36[2-7]|37[0-2])', e)]
+                           if not re.fullmatch(r'\\(?:36[2-7]|37[0-2]|24[0-6])', e)]
             if old_escapes != new_escapes:
                 raise ValueError("Original escape changed")
             if labels.count(old) != expected:
@@ -68,7 +70,7 @@ def patch(source):
         path.write_text(labels, encoding="utf-8")
     for name in ("es_glyph_compose.h", "es_font_extension.h"):
         (builtin.parent / name).write_bytes((HERE / name).read_bytes())
-    print(f"Font experiment: 9 glyphs, 3 font pages; {total} display calls accented.")
+    print(f"Font experiment: 16 glyphs, 6 font pages; {total} display calls accented.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)

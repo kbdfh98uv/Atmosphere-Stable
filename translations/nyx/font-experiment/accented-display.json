@@ -10,7 +10,14 @@
     "ü": 247,
     "ñ": 248,
     "¡": 249,
-    "¿": 250
+    "¿": 250,
+    "Á": 160,
+    "É": 161,
+    "Í": 162,
+    "Ó": 163,
+    "Ú": 164,
+    "Ü": 165,
+    "Ñ": 166
   },
   "files": [
     {
@@ -39,6 +46,11 @@
         {
           "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuracion principal#\\n\\n\"\n\t\t\t\"Has cambiado la configuracion!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
           "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuraci\\365n principal#\\n\\n\"\n\t\t\t\"Has cambiado la configuraci\\365n!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Agradecimientos: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Saludos a: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Paquetes libres y de codigo abierto:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
+          "new": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Agradecimientos: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Saludos a: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Paquetes libres y de c\\365digo abierto:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
           "count": 1
         }
       ]
@@ -81,6 +93,16 @@
           "new": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM ahora #C7EA46 ACTIVADO!#\\n\\n\"\n\t\t\t\"Ahora puedes entrar en RCM pulsando solo #FF8000 POWER#.\\n\"\n\t\t\t\"Pulsa de nuevo el bot\\365n AutoRCM para desactivarlo.\");",
           "count": 1,
           "kind": "display-call"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Controla el PC con la pantalla tactil de la consola.\\n\"\n\t\t\"#C7EA46 Tocar con dos dedos equivale al# #FF8000 clic derecho##C7EA46 .#\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Controla el PC con la pantalla t\\362ctil de la consola.\\n\"\n\t\t\"#C7EA46 Tocar con dos dedos equivale al# #FF8000 clic derecho##C7EA46 .#\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite reparar el bit de archivo en todas las carpetas, incluidas\\n\"\n\t\t\"las carpetas \\'Nintendo\\' de la raiz y de emuMMC.\\n\"\n\t\t\"#C7EA46 Establece el bit de archivo en carpetas con nombre ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Usa esta opcion si aparecen mensajes de corrupcion.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite reparar el bit de archivo en todas las carpetas, incluidas\\n\"\n\t\t\"las carpetas \\'Nintendo\\' de la raiz y de emuMMC.\\n\"\n\t\t\"#C7EA46 Establece el bit de archivo en carpetas con nombre ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Usa esta opci\\365n si aparecen mensajes de corrupcion.#\");",
+          "count": 1
         }
       ]
     },
@@ -89,7 +111,7 @@
       "rules": [
         {
           "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"Rev. producto:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Vel. bus max.:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Area mejorada:\\n\"\n\t\t\"Cache escritura:\\n\\n\"\n\t\t\"Mantenimiento:\\n\"\n\t\t\"Vida estimada:\\n\"\n\t\t\"Reserva usada:\"\n\t);",
-          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"Rev. producto:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/a\\370o:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Vel. bus m\\362x.:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Area mejorada:\\n\"\n\t\t\"Cach\\363 escritura:\\n\\n\"\n\t\t\"Mantenimiento:\\n\"\n\t\t\"Vida estimada:\\n\"\n\t\t\"Reserva usada:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"Rev. producto:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/a\\370o:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Vel. bus m\\362x.:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"\\240rea mejorada:\\n\"\n\t\t\"Cach\\363 escritura:\\n\\n\"\n\t\t\"Mantenimiento:\\n\"\n\t\t\"Vida estimada:\\n\"\n\t\t\"Reserva usada:\"\n\t);",
           "count": 1
         },
         {
@@ -127,6 +149,16 @@
           "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Consulta y extrae #C7EA46 Fuses# y #C7EA46 KFuses# en cach\\363.\\n\"\n\t\t\"Fuses contienen datos del SoC/SKU y KFuses claves HDCP.\\n\"\n\t\t\"Consulta tambi\\363n #C7EA46 DRAM#, #C7EA46 Pantalla# y #C7EA46 Panel t\\362ctil#.\");",
           "count": 1,
           "kind": "display-call"
+        },
+        {
+          "old": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/a\\370o:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revision Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revision prueba final:\\n\"\n\t\t\"Revision prueba del chip:\\n\"\n\t\t\"Revision BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"Codigo producto:\\n\"\n\t\t\"Codigo fabricante:\\n\"\n\t\t\"Codigo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revisi\\365n Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revisi\\365n prueba final:\\n\"\n\t\t\"Revisi\\365n prueba del chip:\\n\"\n\t\t\"Revisi\\365n BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"C\\365digo producto:\\n\"\n\t\t\"C\\365digo fabricante:\\n\"\n\t\t\"C\\365digo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
+          "count": 1
         }
       ]
     },
@@ -166,6 +198,16 @@
         {
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Duracion del logo cuando el inicio automatico esta activo.\\n\"\n\t\t\"#C7EA46 Pulsa# #FF8000 VOL-# #C7EA46 durante ese tiempo para entrar en Hekate.#\\n\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Duraci\\365n del logo cuando el inicio autom\\362tico esta activo.\\n\"\n\t\t\"#C7EA46 Pulsa# #FF8000 VOL-# #C7EA46 durante ese tiempo para entrar en Hekate.#\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt, SYMBOL_MODULES_ALT\" Verificacion de datos\");",
+          "new": "lv_label_set_static_text(label_txt, SYMBOL_MODULES_ALT\" Verificaci\\365n de datos\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Comprueba los fusibles y aplica el parche automaticamente\\n\"\n\t\t\"si el firmware es superior. Es un ajuste global y esta\\n\"\n\t\t\"en automatico por defecto. (ON: Auto)\\n\\n\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Comprueba los fusibles y aplica el parche autom\\362ticamente\\n\"\n\t\t\"si el firmware es superior. Es un ajuste global y esta\\n\"\n\t\t\"en automatico por defecto. (ON: Auto)\\n\\n\\n\");",
           "count": 1
         }
       ]
@@ -317,7 +359,7 @@
         },
         {
           "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Configuracion de emuMMC#\\n\\n\"\n\t\t\"#96FF00 La configuracion de emuMMC#\\n#96FF00 se guardo en la SD!#\");",
-          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Configuraci\\365n de emuMMC#\\n\\n\"\n\t\t\"#96FF00 La configuraci\\365n de emuMMC#\\n#96FF00 se guardo en la SD!#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Configuraci\\365n de emuMMC#\\n\\n\"\n\t\t\"#96FF00 La configuraci\\365n de emuMMC#\\n#96FF00 se guard\\365 en la SD!#\");",
           "count": 2
         },
         {
@@ -342,7 +384,7 @@
         },
         {
           "old": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro la particion!\");",
-          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro la partici\\365n!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontr\\365 la partici\\365n!\");",
           "count": 1
         },
         {
@@ -413,6 +455,16 @@
         {
           "old": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Las particiones que sigan a las seleccionadas se eliminan de la tabla.\\n\"\n\t\t\t\"Nota 2: Se formatea la particion USER de HOS. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
           "new": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Las particiones que sigan a las seleccionadas se eliminan de la tabla.\\n\"\n\t\t\t\"Nota 2: Se formatea la partici\\365n USER de HOS. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro GPT de Android!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontr\\365 GPT de Android!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Aviso:# No se encontro una GPT valida!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Aviso:# No se encontr\\365 una GPT valida!\");",
           "count": 1
         }
       ]
