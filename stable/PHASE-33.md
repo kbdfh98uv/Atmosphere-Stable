@@ -32,3 +32,7 @@ Se añaden 20 sustituciones de interfaz en Nyx (8 con acentos experimentales). S
 No se autoriza redistribución por disponer únicamente de licencia o referencia a un árbol. El ensamblador sigue bloqueando los perfiles públicos antes de descargar sus activos. Falta resolver o retirar los activos pendientes de una distribución pública funcional; no se certifica 100 %.
 
 La aprobación física previa queda como evidencia histórica; `physical_console_validated` se restablece a false para esta revisión. No se modifica master.
+
+## Segunda revisión de Fase 33
+
+35 sustituciones adicionales de diagnósticos, avisos y etiquetas de Nyx. Se mantienen las llamadas y argumentos C, formatos y escapes; los búferes no amplían literales. Las dos fuentes de diagnóstico nuevas se fijan a SHA-256 del árbol del kit de Fase 32, sin modificaciones previas. Los candidatos que no cumplen los límites no se marcan como traducidos. El CI debe validar el binario resultante.

@@ -510,6 +510,54 @@
           "new": "lv_label_set_static_text(label_btn, SYMBOL_KEYBOARD\"  Panel\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Pkg1 decryption failed!#\\n\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Fallo descifrado pkg1!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Is BEK missing?#\\n\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Falta BEK?#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\t\"#C7EA46 NX Bootloader size:  #0x%05X\\n\"\n\t\t\t\t\"#C7EA46 Secure monitor size: #0x%05X\\n\"\n\t\t\t\t\"#C7EA46 Warmboot size:       #0x%05X\\n\\n\",\n\t\t\t\thdr_pk11->ldr_size, hdr_pk11->sm_size, hdr_pk11->wb_size);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\t\"#C7EA46 Tam. cargador NX:  #0x%05X\\n\"\n\t\t\t\t\"#C7EA46 Tam. monitor seguro: #0x%05X\\n\"\n\t\t\t\t\"#C7EA46 Tam. Warmboot:       #0x%05X\\n\\n\",\n\t\t\t\thdr_pk11->ldr_size, hdr_pk11->sm_size, hdr_pk11->wb_size);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Pkg2 decryption failed!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Fallo descifrado pkg2!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"#C7EA46 Kernel size:   #0x%06X\\n\"\n\t\t\t\"#C7EA46 INI1 size:     #0x%06X\\n\\n\",\n\t\t\tpkg2_hdr->sec_size[PKG2_SEC_KERNEL], pkg2_hdr->sec_size[PKG2_SEC_INI1]);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"#C7EA46 Tam. kernel:   #0x%06X\\n\"\n\t\t\t\"#C7EA46 Tam. INI1:     #0x%06X\\n\\n\",\n\t\t\tpkg2_hdr->sec_size[PKG2_SEC_KERNEL], pkg2_hdr->sec_size[PKG2_SEC_INI1]);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"Allows you to enter RCM without using #C7EA46 VOL+# & #C7EA46 HOME# (jig).\\n\"\n\t\t\"#FF8000 It can restore all versions of AutoRCM whenever requested.#\\n\"\n\t\t\"#FF3C28 This corrupts the BCT and you can't boot without a custom#\\n\"\n\t\t\"#FF3C28 bootloader.#\");",
+          "new": "s_printf(txt_buf,\n\t\t\"Permite entrar en RCM sin #C7EA46 VOL+# & #C7EA46 HOME# (jig).\\n\"\n\t\t\"#FF8000 Permite restaurar todas las versiones de AutoRCM.#\\n\"\n\t\t\"#FF3C28 Esto altera el BCT e impide arrancar sin un#\\n\"\n\t\t\"#FF3C28 cargador.#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \" #FF8000 This is disabled because this unit is patched!#\");",
+          "new": "strcat(txt_buf, \" #FF8000 Desactivado: esta unidad esta parcheada!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to dump and decrypt pkg1 and pkg2 and further\\n\"\n\t\t\"split it up into their individual parts. It also dumps the kip1.\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite volcar y descifrar pkg1 y pkg2 y\\n\"\n\t\t\"separarlos en sus partes. Tambien vuelca kip1.\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -879,6 +927,48 @@
           "new": "s_printf(txt_buf + strlen(txt_buf), \"0: #96FF00 GPP#    Tam.: %6d MiB  Sect.: 0x%08X\\n\", emmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Dumping to SD card finished!\\nFiles: #C7EA46 backup/%s/dumps/#\\n%s\", sn, dump_filenames);",
+          "new": "s_printf(txt_buf, \"Volcado a SD terminado!\\nArch.: #C7EA46 backup/%s/dumps/#\\n%s\", sn, dump_filenames);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n\\n#96FF00 This unit is exploitable#\\n#96FF00 to the RCM bug!#\");",
+          "new": "strcat(txt_buf, \"\\n\\n#96FF00 Esta unidad es vulnerable#\\n#96FF00 al fallo RCM!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n\\n#FF8000 This unit is patched#\\n#FF8000 to the RCM bug!#\");",
+          "new": "strcat(txt_buf, \"\\n\\n#FF8000 Unidad parcheada#\\n#FF8000 al fallo RCM!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Lockpick RCM#\\n\\nThis will launch Lockpick RCM.\\nDo you want to continue?\\n\\n\"\n\t\t\"To return back from lockpick use\\n#96FF00 Reboot to hekate#.\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Lockpick RCM#\\n\\nSe iniciara Lockpick RCM.\\nQuieres continuar?\\n\\n\"\n\t\t\"Para volver de Lockpick usa\\n#96FF00 Volver a hekate#.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#C7EA46 %d/3# - Sector Offset #C7EA46 %08X#:\\n\", iter_curr + 1, sector_off);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#C7EA46 %d/3# - Despl. sector #C7EA46 %08X#:\\n\", iter_curr + 1, sector_off);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"View Ipatches and dump the unpatched and patched versions\\nof BootROM.\\n\"\n\t\t\t\"Or dump every single key via #C7EA46 Lockpick RCM#.\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Ver Ipatches y volcar las versiones con y sin parche\\nde BootROM.\\n\"\n\t\t\t\"O volcar todas las claves con #C7EA46 Lockpick RCM#.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"View Ipatches and dump the unpatched and patched versions\\nof BootROM. Or dump every single key via #C7EA46 Lockpick RCM#.\\n\"\n\t\t\t\"#FFDD00 bootloader/payloads/Lockpick_RCM.bin is missing or old!#\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Ver Ipatches y volcar las versiones con y sin parche\\nde BootROM. O volcar todas las claves con #C7EA46 Lockpick RCM#.\\n\"\n\t\t\t\"#FFDD00 bootloader/payloads/Lockpick_RCM.bin falta o es viejo!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -1121,6 +1211,18 @@
           "new": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/switch.cal#\\n\\n\");",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf,\n\t\t\t\t\t\"\\n\\n#FFDD00 Make sure that both Joy-Con are connected,#\\n\"\n\t\t\t\t\t\"#FFDD00 and that you paired them in HOS!#\");",
+          "new": "strcat(txt_buf,\n\t\t\t\t\t\"\\n\\n#FFDD00 Comprueba que ambos Joy-Con esten unidos,#\\n\"\n\t\t\t\t\t\"#FFDD00 y emparejados en HOS!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to save the Switch and Joy-Con MAC addresses\\n\"\n\t\t\"and the LTKs associated with them. For #C7EA46 Android# and #C7EA46 Linux#.\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Guarda las MAC de Switch y Joy-Con\\n\"\n\t\t\"y sus LTK asociadas. Para #C7EA46 Android# and #C7EA46 Linux#.\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -1594,6 +1696,24 @@
           "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFDD00 The emuMMC was cancelled!#\\n\");",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFDD00 emuMMC cancelada!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFDD00 USER partition not found!#\\n\");",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFDD00 Part. USER no hallada!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#FF0000 Failed (%d)!#\\nReintenta...\\n\", mkfs_error);",
+          "new": "s_printf(gui->txt_buf, \"#FF0000 Fallo (%d)!#\\nReintenta...\\n\", mkfs_error);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1838,6 +1958,36 @@
         {
           "old": "s_printf(txt_buf, \"No emuMMC found!\\n\");",
           "new": "s_printf(txt_buf, \"Sin emuMMC!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\"#C7EA46 Found applicable partition(s)!#\\n\"\n\t\t\t\"#FF8000 Choose a partition to continue:#\\n\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\"#C7EA46 Particion(es) encontrada(s)!#\\n\"\n\t\t\t\"#FF8000 Elige particion para seguir:#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\t\"#C7EA46 Found suitable eMMC backup!#\\n\\n\"\n\t\t\t\t\"#FF8000 Do you want to migrate it?#\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\t\"#C7EA46 Copia eMMC compatible!#\\n\\n\"\n\t\t\t\t\"#FF8000 Quieres migrarla?#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\t\"#C7EA46 Found suitable emuMMC backup!#\\n\\n\"\n\t\t\t\t\"#FF8000 Do you want to migrate it?#\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\t\"#C7EA46 Copia emuMMC compatible!#\\n\\n\"\n\t\t\t\t\"#FF8000 Quieres migrarla?#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\"#C7EA46 Found SD Partition based emuMMC!#\\n\\n\"\n\t\t\t\"#FF8000 Do you want to repair the config and partition type for it?#\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\"#C7EA46 emuMMC en particion SD hallada!#\\n\\n\"\n\t\t\t\"#FF8000 Quieres reparar su config. y tipo de particion?#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF Type:# SD Raw Partition\\n#00DDFF Sector:# 0x%08X\\n#00DDFF Nintendo folder:# %s\\n\",\n\t\t\t\temu_info.sector, emu_info.nintendo_path ? emu_info.nintendo_path : \"\");",
+          "new": "s_printf(txt_buf, \"#00DDFF Tipo:# Particion SD\\n#00DDFF Sector:# 0x%08X\\n#00DDFF Carpeta Nintendo:# %s\\n\",\n\t\t\t\temu_info.sector, emu_info.nintendo_path ? emu_info.nintendo_path : \"\");",
           "count": 1,
           "kind": "display-buffer"
         }
@@ -2367,6 +2517,80 @@
           "new": "s_printf(txt_buf,\n\t\t\"#C7EA46 Estado:# Archivos y particion encontrados.\\n\"\n\t\t\"#00DDFF Inicio:# %08x, #00DDFF Tam.:# %X, #00DDFF Tam. img:# %d MiB\\n\"\n\t\t\"\\nQuieres continuar?\", l4t_flash_ctxt.offset_sct, size_sct, l4t_flash_ctxt.image_size_sct >> 11);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF0000 HOS USER partition doesn't exist!#\\nRestore HOS backup first...\");",
+          "new": "s_printf(txt_buf, \"#FF0000 No existe particion USER de HOS!#\\nRestaura la copia HOS...\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\"#96FF00 The SD Card files will be backed up automatically!#\\n\"\n\t\t\t\"#FFDD00 Any other partition will be wiped!#\\n\"\n\t\t\t\"#00DDFF Total files:# %d, #00DDFF Total size:# %d MiB\", total_files, total_size >> 20);",
+          "new": "s_printf(txt_buf,\n\t\t\t\"#96FF00 Se copiara la SD automaticamente!#\\n\"\n\t\t\t\"#FFDD00 Se borraran las otras particiones!#\\n\"\n\t\t\t\"#00DDFF Archivos:# %d, #00DDFF Tam. total:# %d MiB\", total_files, total_size >> 20);",
+          "count": 1,
+          "kind": "display-buffer"
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/nyx.c",
+      "sha256": "7942ae3bca045bef66fe6d6f8d8e0d417ae45521f26d164dbfb418e08d9232a7",
+      "replacements": [],
+      "counted_replacements": [
+        {
+          "old": "EPRINTFARGS(\"Payload file is missing!\\n(%s)\", path);",
+          "new": "EPRINTFARGS(\"Falta archivo payload!\\n(%s)\", path);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"Payload is too big!\");",
+          "new": "EPRINTF(\"Payload muy grande!\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTF(\"Failed to init or mount SD!\\n\");",
+          "new": "WPRINTF(\"Fallo al iniciar o montar SD!\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTF(\"Failed to load GUI resources!\\nres.pak not found or corrupted.\\n\");",
+          "new": "WPRINTF(\"Fallo al cargar recursos GUI!\\nres.pak ausente o corrupto.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTFARGS(\"Nyx exception occurred (LR %08X):\\n\", *excp_lr);",
+          "new": "WPRINTFARGS(\"Excepcion Nyx (LR %08X):\\n\", *excp_lr);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTF(\"Press any key to reload Nyx...\");",
+          "new": "WPRINTF(\"Pulsa una tecla para recargar Nyx...\");",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/hos/hos.c",
+      "sha256": "176cc094f9326da5d096c865d3f363de9bc785c5112fe26446e8a1efd73fd998",
+      "replacements": [],
+      "counted_replacements": [
+        {
+          "old": "EPRINTF(\"\\nFailed to load thk.bin\");",
+          "new": "EPRINTF(\"\\nFallo al cargar thk.bin\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"\\nFailed to get TSEC keys. Please try again.\");",
+          "new": "EPRINTF(\"\\nFallo al obtener claves TSEC. Reintenta.\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     }
