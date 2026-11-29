@@ -7,7 +7,7 @@ import zipfile
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from stable_build import install, safe_path, verify, write_file
+from stable_build import install, safe_path, verify, write_file, configure_boot, install_localized_nyx
 
 class StableBuildTests(unittest.TestCase):
     def test_paths(self):
@@ -40,6 +40,31 @@ class StableBuildTests(unittest.TestCase):
             root = Path(tmp)
             install(root, {"format":"zip","sha256":hashlib.sha256(data).hexdigest()}, data, {})
             self.assertEqual((root / "bootloader/test.bin").read_bytes(), b"test")
+
+    def test_localized_nyx(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            target = root / "bootloader/sys/nyx.bin"
+            target.parent.mkdir(parents=True)
+            target.write_bytes(b"official")
+            binary = root / "candidate.bin"
+            binary.write_bytes(b"localized")
+            with self.assertRaises(ValueError):
+                install_localized_nyx(root, binary, "0" * 64)
+            self.assertEqual(target.read_bytes(), b"official")
+            install_localized_nyx(root, binary, hashlib.sha256(b"localized").hexdigest())
+            self.assertEqual(target.read_bytes(), b"localized")
+
+    def test_boot_config(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            configure_boot(root, {})
+            text = (root / "bootloader/hekate_ipl.ini").read_text()
+            self.assertIn("autoboot=0", text)
+            self.assertIn("emummcforce=1", text)
+            self.assertIn("stock=1", text)
+            self.assertEqual(text.count("emummc_force_disable=1"), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -27,3 +27,7 @@ Total de sustituciones: 138 en nueve archivos; 2 nuevas para confirmación de ap
 En la fuente oficial, bdk/libs/lv_conf.h define LV_TXT_UTF8=0. Las tablas InterUI 20/30 y Ubuntu Mono solo incluyen el rango ASCII; las tablas de símbolos se encadenan en lv_font_builtin.c. Las imágenes de glifos de InterUI se leen de res.pak en direcciones y desplazamientos fijos. El fork ESP tampoco amplía estas tablas. No habilitar UTF-8 a ciegas: primero auditar los códigos de símbolos, diseñar una extensión de glifos sin colisiones, probar dibujo, anchura, recorte y navegación. Mientras tanto mantener texto ASCII.
 
 Las pruebas automáticas no sustituyen las pruebas en una consola. El paquete experimental debe usar recursos oficiales coincidentes, no incluye el res.pak ni firmware y no modifica la instalación existente.
+
+## Fase 6: integración de prueba
+
+La ejecución 46295095951 generó nyx.bin con SHA-256 5ea613aed8cb1354bfb15040b2678f2200bc13f5ad70011eeed7e81325e6849d. Artefacto: https://github.com/kbdfh98uv/Atmosphere-Stable/actions/runs/46295095951/artifacts/15323287731. Se observaron advertencias del código LVGL y del segmento RWX; no se ha demostrado que sean nuevas. El compilador queda fijado al digest de imagen devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5. La nueva tarea nyx-integration comprueba el artefacto de la misma ejecución y lo integra en una base temporal. No publica la imagen SD resultante. El perfil normal conserva Nyx oficial. El resultado requiere validación en consola.

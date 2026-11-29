@@ -79,11 +79,36 @@ def configure_overlays(stage, seen):
         raise ValueError("El servicio no debe iniciarse automáticamente")
 
 
+def configure_boot(stage, seen):
+    config = (ROOT / "stable/config/hekate_ipl.ini").read_bytes()
+    write_file(stage, "bootloader/hekate_ipl.ini", config, seen)
+
+
+def install_localized_nyx(stage, binary, expected):
+    if len(expected) != 64 or any(c not in "0123456789abcdef" for c in expected):
+        raise ValueError("SHA-256 de Nyx invalido")
+    data = binary.read_bytes()
+    if not data or len(data) > 8 * 1024 * 1024:
+        raise ValueError("Tamano de Nyx invalido")
+    verify(data, expected)
+    dest = stage / "bootloader/sys/nyx.bin"
+    if not dest.is_file():
+        raise ValueError("Falta Nyx oficial")
+    dest.write_bytes(data)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--profile", choices=("base", "homebrew", "overlays"), default="base")
+    parser.add_argument("--experimental-boot", action="store_true")
+    parser.add_argument("--nyx-bin", type=Path, help="Binario experimental de Nyx generado por CI")
+    parser.add_argument("--nyx-sha256", help="SHA-256 esperado, obtenido del CI de confianza")
     args = parser.parse_args()
+    if bool(args.nyx_bin) != bool(args.nyx_sha256):
+        parser.error("--nyx-bin y --nyx-sha256 deben utilizarse juntos")
+    if args.nyx_bin and not args.experimental_boot:
+        parser.error("Nyx localizado requiere --experimental-boot")
     output = args.output.resolve()
     if output.exists():
         parser.error("El directorio de salida debe ser nuevo")
@@ -105,6 +130,10 @@ def main():
             install(stage, asset, data, seen)
         if args.profile == "overlays":
             configure_overlays(stage, seen)
+        if args.experimental_boot:
+            configure_boot(stage, seen)
+        if args.nyx_bin:
+            install_localized_nyx(stage, args.nyx_bin, args.nyx_sha256)
         for name in ("atmosphere/package3", "hbmenu.nro", "bootloader/sys/nyx.bin",
                      "bootloader/payloads/fusee.bin", "payload.bin"):
             if not (stage / name).is_file():

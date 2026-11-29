@@ -74,9 +74,9 @@ jobs:
           cp hekate-build/LICENSE nyx-artifact/LICENSE
       - name: Compilar Nyx con devkitARM
         run: |
-          docker pull devkitpro/devkitarm:latest
-          docker image inspect devkitpro/devkitarm:latest --format '{{index .RepoDigests 0}}' > nyx-artifact/toolchain-image.txt
-          docker run --rm -v "$PWD/hekate-build:/src" -w /src devkitpro/devkitarm:latest bash -lc 'export DEVKITPRO=/opt/devkitpro DEVKITARM=/opt/devkitpro/devkitARM; export PATH="$DEVKITARM/bin:$PATH"; arm-none-eabi-gcc --version; make -C nyx -j2; arm-none-eabi-readelf -h build/nyx/nyx.elf'
+          docker pull devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5
+          docker image inspect devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5 --format '{{index .RepoDigests 0}}' > nyx-artifact/toolchain-image.txt
+          docker run --rm -v "$PWD/hekate-build:/src" -w /src devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5 bash -lc 'export DEVKITPRO=/opt/devkitpro DEVKITARM=/opt/devkitpro/devkitARM; export PATH="$DEVKITARM/bin:$PATH"; arm-none-eabi-gcc --version; make -C nyx -j2; arm-none-eabi-readelf -h build/nyx/nyx.elf'
       - name: Verificar y preparar artefacto experimental
         run: |
           test -s hekate-build/output/nyx.bin
@@ -91,3 +91,23 @@ jobs:
           name: nyx-1.9.5-es-experimental
           path: nyx-artifact/
           if-no-files-found: error
+  nyx-integration:
+    needs: [nyx-build, test]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: nyx-1.9.5-es-experimental
+          path: nyx-artifact
+      - name: Integrar Nyx experimental en la base oficial
+        run: |
+          cd nyx-artifact
+          sha256sum -c SHA256SUMS
+          cd ..
+          test "$(cat nyx-artifact/source-commit.txt)" = "8e1392df4569ac501a115867056b13c361429e9e"
+          digest=$(sha256sum nyx-artifact/nyx.bin | cut -d ' ' -f 1)
+          python3 scripts/stable_build.py --profile base --experimental-boot --nyx-bin nyx-artifact/nyx.bin --nyx-sha256 "$digest" --output "${RUNNER_TEMP}/stable-nyx-es"
+          cmp nyx-artifact/nyx.bin "${RUNNER_TEMP}/stable-nyx-es/bootloader/sys/nyx.bin"
+          test -s "${RUNNER_TEMP}/stable-nyx-es/bootloader/hekate_ipl.ini"
+          sha256sum "${RUNNER_TEMP}/stable-nyx-es/bootloader/sys/nyx.bin"
