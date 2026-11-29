@@ -558,6 +558,12 @@
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite volcar y descifrar pkg1 y pkg2 y\\n\"\n\t\t\"separarlos en sus partes. Tambien vuelca kip1.\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF Found %s pkg1 ('%s')#\\n\\n\", !idx ? \"Main\" : \"Safe\", build_date);",
+          "new": "s_printf(txt_buf, \"#00DDFF Visto %s pkg1 ('%s')#\\n\\n\", !idx ? \"Ppal\" : \"Seg.\", build_date);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -969,6 +975,12 @@
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Ver Ipatches y volcar las versiones con y sin parche\\nde BootROM. O volcar todas las claves con #C7EA46 Lockpick RCM#.\\n\"\n\t\t\t\"#FFDD00 bootloader/payloads/Lockpick_RCM.bin falta o es viejo!#\\n\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\"#FF8000 eMMC Issues Warning#\\n\\n\"\n\t\t\t\"#FFDD00 Your eMMC is initialized in a slower mode,#\\n\"\n\t\t\t\"#FFDD00 or init/read/write errors occurred!#\\n\"\n\t\t\t\"#FFDD00 This might mean hardware issues!#\\n\\n\"\n\t\t\t\"#00DDFF Bus Speed:# %d MB/s\\n\\n\"\n\t\t\t\"#00DDFF SDMMC4 Errors:#\\n\"\n\t\t\t\"Init fails: %d\\n\"\n\t\t\t\"Read/Write fails: %d\\n\"\n\t\t\t\"Read/Write errors: %d\",\n\t\t\temmc_storage.csd.busspeed,\n\t\t\temmc_errors[EMMC_ERROR_INIT_FAIL],\n\t\t\temmc_errors[EMMC_ERROR_RW_FAIL],\n\t\t\temmc_errors[EMMC_ERROR_RW_RETRY]);",
+          "new": "s_printf(txt_buf,\n\t\t\t\"#FF8000 Aviso fallos eMMC#\\n\\n\"\n\t\t\t\"#FFDD00 La eMMC inicio en modo lento,#\\n\"\n\t\t\t\"#FFDD00 o hubo fallos de inicio o E/S!#\\n\"\n\t\t\t\"#FFDD00 Posible fallo de hardware!#\\n\\n\"\n\t\t\t\"#00DDFF Vel. bus:# %d MB/s\\n\\n\"\n\t\t\t\"#00DDFF Fallos SDMMC4:#\\n\"\n\t\t\t\"Fallos ini: %d\\n\"\n\t\t\t\"Fallos E/S: %d\\n\"\n\t\t\t\"Errores E/S: %d\",\n\t\t\temmc_storage.csd.busspeed,\n\t\t\temmc_errors[EMMC_ERROR_INIT_FAIL],\n\t\t\temmc_errors[EMMC_ERROR_RW_FAIL],\n\t\t\temmc_errors[EMMC_ERROR_RW_RETRY]);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1575,6 +1587,30 @@
           "new": "s_printf(txt_buf + orig_msg_len, \"\\n\\nPulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\");",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\"#FFDD00 An existing backup has been detected!#\\n\\n\"\n\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "new": "create_mbox_text(\n\t\t\t\"#FFDD00 Ya existe una copia de seguridad!#\\n\\n\"\n\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\"#96FF00 Partial Backup done!#\\n\\n\"\n\t\t\t\"You can now join the files if needed\\nand get the complete eMMC RAW GPP backup.\", true);",
+          "new": "create_mbox_text(\n\t\t\t\"#96FF00 Copia parcial terminada!#\\n\\n\"\n\t\t\t\"Ya puedes unir los archivos si hace falta\\ny obtener la copia completa eMMC RAW GPP.\", true);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\t\"#FF8000 Size of SD Card split backup does not match#\\n#FF8000 eMMC's selected part size!#\\n\\n\"\n\t\t\t\t\"#FFDD00 The backup might be corrupted,#\\n#FFDD00 or missing files!#\\n#FFDD00 Aborting is suggested!#\\n\\n\"\n\t\t\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\", false);",
+          "new": "create_mbox_text(\n\t\t\t\t\"#FF8000 Tam. de copia SD dividida no coincide#\\n#FF8000 con la particion eMMC elegida!#\\n\\n\"\n\t\t\t\t\"#FFDD00 La copia podria estar corrupta,#\\n#FFDD00 o faltan archivos!#\\n#FFDD00 Se recomienda abortar!#\\n\\n\"\n\t\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\t\"#FF8000 Copia SD no coincide con#\\n#FF8000 tam. de particion eMMC!#\\n\\n\"\n\t\t\t\t\"#FFDD00 The backup might be corrupted!#\\n#FFDD00 Se recomienda abortar!#\\n\\n\"\n\t\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "new": "create_mbox_text(\n\t\t\t\t\"#FF8000 Copia SD no coincide con#\\n#FF8000 tam. de particion eMMC!#\\n\\n\"\n\t\t\t\t\"#FFDD00 La copia podria estar corrupta!#\\n#FFDD00 Se recomienda abortar!#\\n\\n\"\n\t\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -1988,6 +2024,12 @@
         {
           "old": "s_printf(txt_buf, \"#00DDFF Type:# SD Raw Partition\\n#00DDFF Sector:# 0x%08X\\n#00DDFF Nintendo folder:# %s\\n\",\n\t\t\t\temu_info.sector, emu_info.nintendo_path ? emu_info.nintendo_path : \"\");",
           "new": "s_printf(txt_buf, \"#00DDFF Tipo:# Particion SD\\n#00DDFF Sector:# 0x%08X\\n#00DDFF Carpeta Nintendo:# %s\\n\",\n\t\t\t\temu_info.sector, emu_info.nintendo_path ? emu_info.nintendo_path : \"\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Sector start: 0x%08X\\nFolder: %s\", emummc_img->part_sector[raw_btn_idx], &emummc_img->part_path[raw_btn_idx * 128]);",
+          "new": "s_printf(txt_buf, \"Sector ini.: 0x%08X\\nRuta: %s\", emummc_img->part_sector[raw_btn_idx], &emummc_img->part_path[raw_btn_idx * 128]);",
           "count": 1,
           "kind": "display-buffer"
         }
