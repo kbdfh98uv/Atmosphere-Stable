@@ -315,6 +315,8 @@ jobs:
           name: nyx-es-glyph-audit
           path: glyph-audit/
           if-no-files-found: error
+      - name: Probar dibujo real LVGL de glifos en framebuffer de host
+        run: python3 scripts/audit_nyx_framebuffer.py font-source
       - name: Aplicar prototipo aislado
         run: |
           python3 scripts/localize_nyx.py font-source
