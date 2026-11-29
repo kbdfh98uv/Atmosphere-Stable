@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "channel": "development-only",
+  "localization_complete": false,
+  "hardware_validated": false,
+  "brand_visual_approved": false,
+  "maintainer_release_approval": false,
+  "release_published": false,
+  "master_baseline": "b15531d450feeff839b51823284aa97becfc9072",
+  "notes": [
+    "100% translation not established; review remaining indirect strings and uppercase accented characters.",
+    "Hardware validation must be performed by a maintainer on a compatible console.",
+    "License audit must clear every redistributed component, or exclude it from public distribution.",
+    "No release or merge until all applicable gates have been reviewed."
+  ]
+}

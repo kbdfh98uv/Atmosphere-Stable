@@ -43,10 +43,25 @@ def blockers(audit):
     return [{"id":r["id"],"status":r["redistribution"],"notes":r["notes"]}
             for r in audit["records"]+audit["embedded"] if r["redistribution"]!="approved"]
 
-def selected_copies(audit,ids):
+def selected_records(audit,ids):
     records=[r for r in audit["records"] if r["id"] in ids]
     records.extend(r for r in audit["embedded"] if r["parent_id"] in ids)
-    return sorted({e["copy"] for r in records for e in r["evidence"]})
+    return records
+
+def selected_copies(audit,ids):
+    return sorted({e["copy"] for r in selected_records(audit,ids) for e in r["evidence"]})
+
+def selected_notices(audit,ids):
+    lines=["# Avisos de terceros — perfil local","",
+           "No aprobado para redistribución. Este inventario comprende únicamente los componentes seleccionados.",""]
+    for r in selected_records(audit,ids):
+        lines.extend([f"## {r['id']} — {r['version']}",
+                      f"Fuente: https://github.com/{r['repository']}/tree/{r['ref']}",
+                      f"Estado: {r['redistribution']}",r["notes"]])
+        for e in r["evidence"]:
+            lines.append(f"- [{e['license']}](licenses/{Path(e['copy']).name})")
+        lines.append("")
+    return "\n".join(lines)+"\n"
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)

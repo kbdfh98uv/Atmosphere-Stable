@@ -3,7 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from release_guard import load,validate,blockers,selected_copies
+from release_guard import load,validate,blockers,selected_copies,selected_notices
 
 class LicenseAuditTests(unittest.TestCase):
     def test_coverage_and_blockers(self):
@@ -12,6 +12,15 @@ class LicenseAuditTests(unittest.TestCase):
         self.assertTrue(blockers(audit))
         self.assertIn("dbi",{b["id"] for b in blockers(audit)})
         self.assertTrue(selected_copies(audit,{"atmosphere"}))
+    def test_selected_notices_relative_links(self):
+        manifest,audit=load()
+        ids={"atmosphere"}
+        text=selected_notices(audit,ids)
+        for copy in selected_copies(audit,ids):
+            self.assertIn("](licenses/"+Path(copy).name+")",text)
+        self.assertIn("## hbl",text)
+        self.assertIn("## hbmenu",text)
+        self.assertNotIn("## dbi",text)
     def test_missing_or_stale_record(self):
         manifest,audit=load()
         changed=copy.deepcopy(audit)

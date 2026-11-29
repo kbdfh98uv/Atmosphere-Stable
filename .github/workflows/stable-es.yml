@@ -49,11 +49,21 @@ jobs:
           test -f "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/exefs.nsp"
           test ! -e "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
           test ! -e "${RUNNER_TEMP}/stable-tools/atmosphere/contents/420000000007E51A/flags/boot2.flag"
-      - name: Verificar inventarios de perfiles
+      - name: Verificar y registrar inventarios de perfiles
         run: |
-          for profile in base homebrew overlays extras tools; do
-            python scripts/stable_inventory.py "${RUNNER_TEMP}/stable-$profile"
+          mkdir -p profile-reports
+          for profile in base homebrew overlays extras tools tools-dbi; do
+            stage="${RUNNER_TEMP}/stable-$profile"
+            python scripts/stable_inventory.py "$stage" > "profile-reports/$profile-verification.json"
+            cat "profile-reports/$profile-verification.json"
+            cp "$stage/STABLE-INVENTORY.json" "profile-reports/$profile-inventory.json"
           done
+          printf '%s\n' "$GITHUB_SHA" > profile-reports/distribution-commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profile-verification-reports
+          path: profile-reports/
+          if-no-files-found: error
   inventory:
     runs-on: ubuntu-latest
     steps:
@@ -212,9 +222,10 @@ jobs:
           test -s "$stage/bootloader/sys/res.pak"
           test ! -e "$stage/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
           test ! -e "$stage/atmosphere/contents/420000000007E51A/flags/boot2.flag"
-          python3 scripts/stable_inventory.py "$stage"
-          python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["localized_hekate"] and d["localized_nyx"]; assert d["profile"]=="tools"' "$stage/STABLE-INVENTORY.json"
           mkdir -p combined-report
+          python3 scripts/stable_inventory.py "$stage" > combined-report/verification.json
+          cat combined-report/verification.json
+          python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["localized_hekate"] and d["localized_nyx"]; assert d["profile"]=="tools"' "$stage/STABLE-INVENTORY.json"
           cp "$stage/STABLE-INVENTORY.json" combined-report/
           printf '%s\n' "$GITHUB_SHA" > combined-report/distribution-commit.txt
       - uses: actions/upload-artifact@v4
@@ -353,10 +364,11 @@ jobs:
           test -s "$stage/bootloader/sys/res.pak"
           test ! -e "$stage/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
           test ! -e "$stage/atmosphere/contents/420000000007E51A/flags/boot2.flag"
-          python3 scripts/stable_inventory.py "$stage"
+          python3 scripts/stable_inventory.py "$stage" > accented-kit/verification.json
+          cat accented-kit/verification.json
           python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["branded"]' "$stage/STABLE-INVENTORY.json"
           cp "$stage/STABLE-INVENTORY.json" accented-kit/
-          (cd accented-kit && sha256sum *.bin source.tar.gz localization.patch STABLE-INVENTORY.json > SHA256SUMS && sha256sum -c SHA256SUMS)
+          (cd accented-kit && sha256sum *.bin source.tar.gz localization.patch STABLE-INVENTORY.json verification.json > SHA256SUMS && sha256sum -c SHA256SUMS)
       - uses: actions/upload-artifact@v4
         with:
           name: hekate-nyx-es-accented-validation
@@ -388,4 +400,40 @@ jobs:
         with:
           name: stable-es-brand-assets
           path: brand-artifact/
+          if-no-files-found: error
+  validation-report:
+    needs: [test, combined-integration, accented-integration, experimental-kit, brand-assets, tools-inventory, inventory, tencent-prerelease-audit]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: profile-verification-reports
+          path: evidence/profiles
+      - uses: actions/download-artifact@v4
+        with:
+          name: combined-es-integration-inventory
+          path: evidence/combined
+      - uses: actions/download-artifact@v4
+        with:
+          name: hekate-nyx-es-accented-validation
+          path: evidence/accented
+      - name: Consolidar evidencia de la misma ejecución
+        run: |
+          (cd evidence/accented && sha256sum -c SHA256SUMS)
+          mkdir -p final-report
+          python3 scripts/validation_report.py evidence "$GITHUB_SHA" final-report/validation-report.json
+          cat final-report/validation-report.json
+          cp stable/CONSOLE-VALIDATION.md final-report/
+          cp RELEASE-NOTES-DRAFT.md final-report/
+          cp stable/release-readiness.json final-report/
+          cp -r evidence/profiles final-report/
+          mkdir -p final-report/combined final-report/accented
+          cp evidence/combined/{STABLE-INVENTORY.json,verification.json,distribution-commit.txt} final-report/combined/
+          cp evidence/accented/{STABLE-INVENTORY.json,verification.json,distribution-commit.txt} final-report/accented/
+          (cd final-report && find . -type f ! -path './SHA256SUMS' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stable-es-final-validation-report
+          path: final-report/
           if-no-files-found: error

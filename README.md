@@ -61,3 +61,5 @@ Tencent Switcher 0.1.2 se fija con digest calculado en CI y NRO exacto. Los 15 N
 Identidad visual original de desarrollo: opción `--brand` con `--experimental-boot`. Véase [Fase 22](stable/PHASE-22.md). Los perfiles oficiales mantienen sus recursos originales.
 
 La auditoría de licencias está en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). El comando `python scripts/release_guard.py --require-ready` bloquea la redistribución integral mientras queden revisiones pendientes.
+
+Consulta el [borrador de notas](RELEASE-NOTES-DRAFT.md), [changelog](CHANGELOG.md) y [lista de validación física](stable/CONSOLE-VALIDATION.md). No se autoriza publicación ni merge a master.
