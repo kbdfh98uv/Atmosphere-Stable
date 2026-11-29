@@ -41,17 +41,17 @@ def patch(source):
             old, new, expected = rule["old"], rule["new"], rule["count"]
             direct = re.match(r'^lv_(?:label_set_(?:static_)?text|mbox_set_text)\(', old)
             buffer = (rule.get("kind") == "display-buffer"
-                      and path.name in ("fe_emmc_tools.c", "fe_emummc_tools.c")
-                      and re.match(r'^(?:s_printf|strcpy|strcat)\(\s*(?:gui->txt_buf|txt_buf)(?:\s*\+\s*orig_msg_len)?\s*,', old))
+                      and path.name in ("fe_emmc_tools.c", "fe_emummc_tools.c", "gui_tools.c", "gui_options.c", "gui_info.c", "gui_emummc_tools.c", "gui_tools_partition_manager.c")
+                      and re.match(r'^(?:s_printf|strcpy|strcat)\(\s*(?:gui->txt_buf|txt_buf2?)(?:\s*\+\s*(?:orig_msg_len|strlen\(txt_buf2?\)))?\s*,', old))
             if not (direct or buffer):
                 raise ValueError("Not a reviewed display call or buffer")
             if re.search(r'\\24[0-6]', new) and not direct:
                 raise ValueError("Uppercase private bytes allowed only in direct display calls")
             if buffer:
-                old_literals = re.findall(literal, old)
-                new_literals = re.findall(literal, new)
-                decoded = [re.sub(r'\\(?:36[2-7]|37[0-2]|24[0-6])', 'x', s) for s in new_literals]
-                if len(decoded) != len(old_literals) or any(len(b) > len(a) for a, b in zip(old_literals, decoded)):
+                def widths(text):
+                    return [len(re.sub(escapes, 'x', v))-2 for v in re.findall(literal, text)]
+                before, after = widths(old), widths(new)
+                if len(after) != len(before) or any(b > a for a,b in zip(before,after)):
                     raise ValueError("Display buffer grew")
             if re.sub(literal, '""', old) != re.sub(literal, '""', new):
                 raise ValueError("Nonliteral syntax changed")

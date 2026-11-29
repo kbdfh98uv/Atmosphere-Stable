@@ -420,6 +420,48 @@
           "new": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM ahora #FF8000 DESACTIVADO!#\\n\\n\"\n\t\t\t\"El arranque es normal. Usa #FF8000 VOL+# + #FF8000 HOME# (jig) para entrar en RCM.\\n\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 HID Emulation#\\n\\n#C7EA46 Device:# \");",
+          "new": "s_printf(txt_buf, \"#FF8000 HID Emulation#\\n\\n#C7EA46 Equipo:# \");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#96FF00 Done! No change was needed.#\");",
+          "new": "s_printf(txt_buf, \"#96FF00 Listo! No hubo cambios.#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#96FF00 Done! Archive bits fixed:# #FF8000 %d unset and %d set!#\", total[1], total[0]);",
+          "new": "s_printf(txt_buf, \"#96FF00 Listo! Bits reparados:# #FF8000 %d quit. y %d act.!#\", total[1], total[0]);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(txt_buf, \"#FF8000 Don't touch the screen!#\\n\\nThe tuning process will start in \");",
+          "new": "strcpy(txt_buf, \"#FF8000 No toques la pantalla!#\\n\\nLa calibracion empieza en \");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFFF00 The touchscreen calibration failed!\");",
+          "new": "strcat(txt_buf, \"#FFFF00 Fallo la calibracion tactil!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Failed to dump INI1 and kips!#\\n\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Error al volcar INI1 y kips!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"- Extracted %s.kip1\\n\", kip_name);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"- Extraido %s.kip1\\n\", kip_name);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -621,6 +663,132 @@
           "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Consulta y extrae #C7EA46 Fuses# y #C7EA46 KFuses# en cache.\\n\"\n\t\t\"Fuses contienen datos del SoC/SKU y KFuses claves HDCP.\\n\"\n\t\t\"Consulta tambien #C7EA46 DRAM#, #C7EA46 Pantalla# y #C7EA46 Panel tactil#.\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Failed to dump to# %s#FFDD00 !#\\nError: %d\", dump_filenames, error);",
+          "new": "s_printf(txt_buf, \"#FFDD00 Fallo al volcar# %s#FFDD00 !#\\nError: %d\", dump_filenames, error);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Unknown\");",
+          "new": "strcat(txt_buf, \"Descon.\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 SHA256 Hash Match:# %s\", valid_cal0 ? \"Pass\" : \"Failed\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Coincide SHA256:# %s\", valid_cal0 ? \"OK\" : \"Error\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Unknown# (%d)\", ram_vendor.chip0.rank0_ch0);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Descon.# (%d)\", ram_vendor.chip0.rank0_ch0);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Unknown# (%d)\", ram_vendor.chip1.rank0_ch0);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Descon.# (%d)\", ram_vendor.chip1.rank0_ch0);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Failed to get info!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Error al leer!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Unknown #FFDD00 Contact me!#\");",
+          "new": "strcat(txt_buf, \"Descon. #FFDD00 Contact me!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n\\n#FFDD00 Failed to get touch info!#\");",
+          "new": "strcat(txt_buf, \"\\n\\n#FFDD00 Error al leer tactil!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FFDD00 Failed to read ipatches. Error: %d#\", res);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FFDD00 Error al leer ipatches: %d#\", res);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"#00DDFF Device report#\\n\"\n\t\t//\"#FF8000 Average Erases SYS:#    %d\\n\"\n\t\t\"#FF8000 Average Erases SLC:#    %d\\n\"\n\t\t\"#FF8000 Average Erases MLC:#    %d\\n\"\n\t\t//\"#FF8000 Read Reclaims SYS:#     %d\\n\"\n\t\t\"#FF8000 Read Reclaims SLC:#     %d\\n\"\n\t\t\"#FF8000 Read Reclaims MLC:#     %d\\n\"\n\t\t\"#FF8000 Bad Blocks Factory:#    %d\\n\"\n\t\t\"#FF8000 Bad Blocks SYS:#        %d\\n\"\n\t\t\"#FF8000 Bad Blocks SLC:#        %d\\n\"\n\t\t\"#FF8000 Bad Blocks MLC:#        %d\\n\"\n\t\t\"#FF8000 FW Updates:#            %d\\n\"\n\t\t\"#FF8000 FW Buildtime:#          %s %s\\n\"\n\t\t\"#FF8000 Total Writes:#          %d MB\\n\"\n\t\t//\"#FF8000 Voltage Drops:#         %d\\n\"\n\t\t//\"#FF8000 Voltage Droops:#        %d\\n\"\n\t\t//\"#FF8000 VD Failed Recovers:#    %d\\n\"\n\t\t//\"#FF8000 VD Recover Operations:# %d\\n\"\n\t\t\"#FF8000 Total Writes SLC:#      %d MB\\n\"\n\t\t\"#FF8000 Total Writes MLC:#      %d MB\\n\"\n\t\t\"#FF8000 BigFile limit status:#  %d\\n\"\n\t\t\"#FF8000 Average Erases Hybrid:# %d\",\n\n\t\t//rpt->avg_erase_cycles_sys,\n\t\trpt->avg_erase_cycles_slc,\n\t\trpt->avg_erase_cycles_mlc,\n\t\t//rpt->read_reclaim_cnt_sys,\n\t\trpt->read_reclaim_cnt_slc,\n\t\trpt->read_reclaim_cnt_mlc,\n\t\trpt->bad_blocks_factory,\n\t\trpt->bad_blocks_sys,\n\t\trpt->bad_blocks_slc,\n\t\trpt->bad_blocks_mlc,\n\t\trpt->fw_updates_cnt,\n\t\tfw_update_date,\n\t\tfw_update_time,\n\t\trpt->total_writes_100mb * 100,\n\t\t//rpt->vdrops,\n\t\t//rpt->vdroops,\n\t\t//rpt->vdrops_failed_data_rec,\n\t\t//rpt->vdrops_data_rec_ops,\n\t\trpt->total_writes_slc_100mb * 100,\n\t\trpt->total_writes_mlc_100mb * 100,\n\t\trpt->mlc_bigfile_mode_limit_exceeded,\n\t\trpt->avg_erase_cycles_hybrid);",
+          "new": "s_printf(txt_buf,\n\t\t\"#00DDFF Device report#\\n\"\n\t\t//\"#FF8000 Average Erases SYS:#    %d\\n\"\n\t\t\"#FF8000 Average Erases SLC:#    %d\\n\"\n\t\t\"#FF8000 Average Erases MLC:#    %d\\n\"\n\t\t//\"#FF8000 Read Reclaims SYS:#     %d\\n\"\n\t\t\"#FF8000 Read Reclaims SLC:#     %d\\n\"\n\t\t\"#FF8000 Read Reclaims MLC:#     %d\\n\"\n\t\t\"#FF8000 Bad Blocks Factory:#    %d\\n\"\n\t\t\"#FF8000 Bad Blocks SYS:#        %d\\n\"\n\t\t\"#FF8000 Bad Blocks SLC:#        %d\\n\"\n\t\t\"#FF8000 Bad Blocks MLC:#        %d\\n\"\n\t\t\"#FF8000 FW Updates:#            %d\\n\"\n\t\t\"#FF8000 FW Buildtime:#          %s %s\\n\"\n\t\t\"#FF8000 Total Writes:#          %d MB\\n\"\n\t\t//\"#FF8000 Voltage Drops:#         %d\\n\"\n\t\t//\"#FF8000 Voltage Droops:#        %d\\n\"\n\t\t//\"#FF8000 VD Error Recovers:#    %d\\n\"\n\t\t//\"#FF8000 VD Recover Operations:# %d\\n\"\n\t\t\"#FF8000 Total Writes SLC:#      %d MB\\n\"\n\t\t\"#FF8000 Total Writes MLC:#      %d MB\\n\"\n\t\t\"#FF8000 BigFile limit status:#  %d\\n\"\n\t\t\"#FF8000 Average Erases Hybrid:# %d\",\n\n\t\t//rpt->avg_erase_cycles_sys,\n\t\trpt->avg_erase_cycles_slc,\n\t\trpt->avg_erase_cycles_mlc,\n\t\t//rpt->read_reclaim_cnt_sys,\n\t\trpt->read_reclaim_cnt_slc,\n\t\trpt->read_reclaim_cnt_mlc,\n\t\trpt->bad_blocks_factory,\n\t\trpt->bad_blocks_sys,\n\t\trpt->bad_blocks_slc,\n\t\trpt->bad_blocks_mlc,\n\t\trpt->fw_updates_cnt,\n\t\tfw_update_date,\n\t\tfw_update_time,\n\t\trpt->total_writes_100mb * 100,\n\t\t//rpt->vdrops,\n\t\t//rpt->vdroops,\n\t\t//rpt->vdrops_failed_data_rec,\n\t\t//rpt->vdrops_data_rec_ops,\n\t\trpt->total_writes_slc_100mb * 100,\n\t\trpt->total_writes_mlc_100mb * 100,\n\t\trpt->mlc_bigfile_mode_limit_exceeded,\n\t\trpt->avg_erase_cycles_hybrid);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Empty!#\");",
+          "new": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Vacio!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(txt_buf2 + strlen(txt_buf2), \"#00DDFF Health Report Data#\");",
+          "new": "strcpy(txt_buf2 + strlen(txt_buf2), \"#00DDFF Informe de estado#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf2 + strlen(txt_buf2), \"\\n#FF8000 %08X:# Empty\", health_rpt_args[i]);",
+          "new": "s_printf(txt_buf2 + strlen(txt_buf2), \"\\n#FF8000 %08X:# Vacio\", health_rpt_args[i]);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(txt_buf2 + strlen(txt_buf2), \"#00DDFF Health Report Data#\\n#FFDD00 Not supported!#\");",
+          "new": "strcpy(txt_buf2 + strlen(txt_buf2), \"#00DDFF Informe de estado#\\n#FFDD00 No compatible!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"\\n#FFDD00                 IO Error occurred!                #\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"\\n#FFDD00                 Error de E/S!                #\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Unknown \");",
+          "new": "strcat(txt_buf, \"Descon. \");",
+          "count": 2,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Table does not fit on screen...#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Tabla no cabe en pantalla...#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Unknown OTP# (%02X)\\n\", value);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Descon. OTP# (%02X)\\n\", value);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Not charging\\n\");",
+          "new": "strcat(txt_buf, \"Sin cargar\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"Unknown (%d)\\n\", value);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"Descon. (%d)\\n\", value);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"Unknown (%d)\", value);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"Descon. (%d)\", value);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -797,6 +965,60 @@
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Si la entrada de arranque usa #FF8000 FSS0#, el archivo reboot 2 payload\\n\"\n\t\t\"se comprueba y se fuerza su actualizacion a Hekate.\\n\\n\\n\\n\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Success!#\\n#C7EA46 Found 2 out of 2 Joy-Con pairing data!#\\n\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Listo!#\\n#C7EA46 Datos de enlace: 2 de 2 Joy-Con!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Failed!#\\n#FF8000 Warning:# Found #FFDD00 %d out of 2# pairing data!\\n\", joycon_found);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FF8000 Error!#\\n#FF8000 Aviso:# Datos de enlace: #FFDD00 %d de 2#!\\n\", joycon_found);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# #FFDD00 Left# pairing data is not HOS based!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# #FFDD00 Izq.# enlace no basado en HOS!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# #FFDD00 Right# pairing data is not HOS based!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# #FFDD00 Der.# enlace no basado en HOS!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# #FFDD00 No# pairing data is HOS based!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# #FFDD00 No# hay datos de enlace HOS!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"\\n\\n#FF8000 Warning: Failed (%d) to get IMU calibration!#\", cal_error);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"\\n\\n#FF8000 Aviso: Error (%d) de calibracion IMU!#\", cal_error);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Success!#\\n#C7EA46 Found Lite Gamepad data!#\\n\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Listo!#\\n#C7EA46 Datos del mando Lite!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Failed to dump Joy-Con pairing info!#\\n#FFDD00 Error: %d#\", error);",
+          "new": "s_printf(txt_buf, \"#FFDD00 Error al volcar enlace Joy-Con!#\\n#FFDD00 Error: %d#\", error);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Failed to get Lite Gamepad info!#\\n#FFDD00 Error: %d#\", error);",
+          "new": "s_printf(txt_buf, \"#FFDD00 Error al leer datos mando Lite!#\\n#FFDD00 Error: %d#\", error);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1372,6 +1594,30 @@
           "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Migra una copia a #C7EA46 emuMMC en archivos SD# o repara una\\n#C7EA46 emuMMC en particion SD# existente.\\n\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Failed to find applicable partition!#\\n\\n\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 No se encontro particion apta!#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\"Partition table:\\n\"\n\t\t\"#C0C0C0 Part 0: Type: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 1: Type: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 2: Type: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 3: Type: %02x, Start: %08x, Size: %08x#\",\n\t\tmbr->partitions[0].type, mbr->partitions[0].start_sct, mbr->partitions[0].size_sct,\n\t\t(mbr_ctx.available & BIT(0)) ? (mbr_ctx.resized_cnt[0] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[1].type, mbr->partitions[1].start_sct, mbr->partitions[1].size_sct,\n\t\t(mbr_ctx.available & BIT(1)) ? (mbr_ctx.resized_cnt[1] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[2].type, mbr->partitions[2].start_sct, mbr->partitions[2].size_sct,\n\t\t(mbr_ctx.available & BIT(2)) ? (mbr_ctx.resized_cnt[2] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[3].type, mbr->partitions[3].start_sct, mbr->partitions[3].size_sct);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\"Partition table:\\n\"\n\t\t\"#C0C0C0 Part 0: Tipo: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 1: Tipo: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 2: Tipo: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 3: Tipo: %02x, Start: %08x, Size: %08x#\",\n\t\tmbr->partitions[0].type, mbr->partitions[0].start_sct, mbr->partitions[0].size_sct,\n\t\t(mbr_ctx.available & BIT(0)) ? (mbr_ctx.resized_cnt[0] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[1].type, mbr->partitions[1].start_sct, mbr->partitions[1].size_sct,\n\t\t(mbr_ctx.available & BIT(1)) ? (mbr_ctx.resized_cnt[1] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[2].type, mbr->partitions[2].start_sct, mbr->partitions[2].size_sct,\n\t\t(mbr_ctx.available & BIT(2)) ? (mbr_ctx.resized_cnt[2] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[3].type, mbr->partitions[3].start_sct, mbr->partitions[3].size_sct);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n#FF8000 Do you want to partition the SD card?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (You will be asked on how to proceed)#\");",
+          "new": "strcat(txt_buf, \"\\n#FF8000 Quieres particionar la SD?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (You will be asked on how to proceed)#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"No emuMMC found!\\n\");",
+          "new": "s_printf(txt_buf, \"Sin emuMMC!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1731,6 +1977,144 @@
           "new": "lv_label_set_text(lbl_extra, \"Espera...\");",
           "count": 3,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 Warning:# Kernel image not found!\\n\");",
+          "new": "s_printf(txt_buf, \"#FF8000 Aviso:# Imagen kernel ausente!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 Warning:# Kernel image too big!\\n\");",
+          "new": "s_printf(txt_buf, \"#FF8000 Aviso:# Imagen kernel grande!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#C7EA46 Success:# Kernel image flashed!\\n\");",
+          "new": "s_printf(txt_buf, \"#C7EA46 Listo:# Imagen kernel escrita!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 Warning:# Kernel partition not found!\\n\");",
+          "new": "s_printf(txt_buf, \"#FF8000 Aviso:# Particion kernel ausente!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# Recovery image not found!\\n\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Imagen Recovery ausente!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# Recovery image too big!\\n\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Imagen Recovery grande!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Success:# Recovery image flashed!\\n\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Listo:# Imagen Recovery escrita!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# Recovery partition not found!\\n\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Particion Recovery ausente!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# DTB image not found!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Imagen DTB ausente!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# DTB image too big!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Imagen DTB grande!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Success:# DTB image flashed!\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Listo:# Imagen DTB escrita!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Warning:# DTB partition not found!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Particion DTB ausente!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf,\"\\n\\nDo you want to reboot into Recovery\\nto finish Android installation?\");",
+          "new": "strcat(txt_buf,\"\\n\\nReiniciar en Recovery\\npara terminar de instalar Android?\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF0000 Failed (%d)!#\\nPlease try again...\\n\", mkfs_error);",
+          "new": "s_printf(txt_buf, \"#FF0000 Error (%d)!#\\nReintenta...\\n\", mkfs_error);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Warning: This will partition the SD Card!#\\n\\n\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la SD!#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Your files will be backed up and restored!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Se copiaran y restauraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Your files will be wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Se borraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Warning: This will partition the eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF Current MBR Layout:#\\n\");",
+          "new": "s_printf(txt_buf, \"#00DDFF MBR actual:#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#00DDFF New MBR Layout:#\\n\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#00DDFF Nuevo MBR:#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF The following need to be corrected:#\\n\");",
+          "new": "s_printf(txt_buf, \"#00DDFF Es necesario corregir:#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"- MBR attributes\\n\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"- Atributos MBR\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"- emuMMC GPT Partition address and size\\n\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"- Direccion y tamano de GPT emuMMC\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     }

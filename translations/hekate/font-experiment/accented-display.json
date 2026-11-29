@@ -161,6 +161,16 @@
           "old": "gfx_printf(\n\t\t\t\" ID fabricante:  %02x\\n\"\n\t\t\t\" OEM ID:     %c%c\\n\"\n\t\t\t\" Modelo:      %c%c%c%c%c\\n\"\n\t\t\t\" HW rev:     %X\\n\"\n\t\t\t\" FW rev:     %X\\n\"\n\t\t\t\" S/N:        %08x\\n\"\n\t\t\t\" Mes/ano: %02d/%04d\\n\\n\",\n\t\t\tsd_storage.cid.manfid, (sd_storage.cid.oemid >> 8) & 0xFF, sd_storage.cid.oemid & 0xFF,\n\t\t\tsd_storage.cid.prod_name[0], sd_storage.cid.prod_name[1], sd_storage.cid.prod_name[2],\n\t\t\tsd_storage.cid.prod_name[3], sd_storage.cid.prod_name[4],\n\t\t\tsd_storage.cid.hwrev, sd_storage.cid.fwrev, sd_storage.cid.serial,\n\t\t\tsd_storage.cid.month, sd_storage.cid.year);",
           "new": "gfx_printf(\n\t\t\t\" ID fabricante:  %02x\\n\"\n\t\t\t\" OEM ID:     %c%c\\n\"\n\t\t\t\" Modelo:      %c%c%c%c%c\\n\"\n\t\t\t\" HW rev:     %X\\n\"\n\t\t\t\" FW rev:     %X\\n\"\n\t\t\t\" S/N:        %08x\\n\"\n\t\t\t\" Mes/a\\370o: %02d/%04d\\n\\n\",\n\t\t\tsd_storage.cid.manfid, (sd_storage.cid.oemid >> 8) & 0xFF, sd_storage.cid.oemid & 0xFF,\n\t\t\tsd_storage.cid.prod_name[0], sd_storage.cid.prod_name[1], sd_storage.cid.prod_name[2],\n\t\t\tsd_storage.cid.prod_name[3], sd_storage.cid.prod_name[4],\n\t\t\tsd_storage.cid.hwrev, sd_storage.cid.fwrev, sd_storage.cid.serial,\n\t\t\tsd_storage.cid.month, sd_storage.cid.year);",
           "count": 1
+        },
+        {
+          "old": "gfx_printf(\n\t\t\t\t\" Version esp.:  %02X\\n\"\n\t\t\t\t\" Rev. extend.:  1.%d\\n\"\n\t\t\t\t\" Version disp.:   %d\\n\"\n\t\t\t\t\" Clases CMD:   %02X\\n\"\n\t\t\t\t\" Capacidad:      %s\\n\"\n\t\t\t\t\" Vel. max.:      %d MB/s (%d MHz)\\n\"\n\t\t\t\t\" Vel. actual:  %d MB/s\\n\"\n\t\t\t\t\" Tipos admit.:  \",\n\t\t\t\temmc_storage.csd.mmca_vsn, emmc_storage.ext_csd.rev, emmc_storage.ext_csd.dev_version, emmc_storage.csd.cmdclass,\n\t\t\t\temmc_storage.csd.capacity == (4096 * EMMC_BLOCKSIZE) ? \"High\" : \"Low\", speed & 0xFFFF, (speed >> 16) & 0xFFFF,\n\t\t\t\temmc_storage.csd.busspeed);",
+          "new": "gfx_printf(\n\t\t\t\t\" Versi\\365n esp.:  %02X\\n\"\n\t\t\t\t\" Rev. extend.:  1.%d\\n\"\n\t\t\t\t\" Versi\\365n disp.:   %d\\n\"\n\t\t\t\t\" Clases CMD:   %02X\\n\"\n\t\t\t\t\" Capacidad:      %s\\n\"\n\t\t\t\t\" Vel. max.:      %d MB/s (%d MHz)\\n\"\n\t\t\t\t\" Vel. actual:  %d MB/s\\n\"\n\t\t\t\t\" Tipos admit.:  \",\n\t\t\t\temmc_storage.csd.mmca_vsn, emmc_storage.ext_csd.rev, emmc_storage.ext_csd.dev_version, emmc_storage.csd.cmdclass,\n\t\t\t\temmc_storage.csd.capacity == (4096 * EMMC_BLOCKSIZE) ? \"High\" : \"Low\", speed & 0xFFFF, (speed >> 16) & 0xFFFF,\n\t\t\t\temmc_storage.csd.busspeed);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Fria\\n\");",
+          "new": "gfx_printf(\"Fr\\364a\\n\");",
+          "count": 1
         }
       ]
     },

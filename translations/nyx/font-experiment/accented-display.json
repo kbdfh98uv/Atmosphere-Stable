@@ -103,6 +103,24 @@
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite reparar el bit de archivo en todas las carpetas, incluidas\\n\"\n\t\t\"las carpetas \\'Nintendo\\' de la raiz y de emuMMC.\\n\"\n\t\t\"#C7EA46 Establece el bit de archivo en carpetas con nombre ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Usa esta opcion si aparecen mensajes de corrupcion.#\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite reparar el bit de archivo en todas las carpetas, incluidas\\n\"\n\t\t\"las carpetas \\'Nintendo\\' de la raiz y de emuMMC.\\n\"\n\t\t\"#C7EA46 Establece el bit de archivo en carpetas con nombre ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Usa esta opci\\365n si aparecen mensajes de corrupcion.#\");",
           "count": 1
+        },
+        {
+          "old": "strcpy(txt_buf, \"#FF8000 No toques la pantalla!#\\n\\nLa calibracion empieza en \");",
+          "new": "strcpy(txt_buf, \"#FF8000 No toques la pantalla!#\\n\\nLa calibraci\\365n empieza en \");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFFF00 Fallo la calibracion tactil!\");",
+          "new": "strcat(txt_buf, \"#FFFF00 Fallo la calibraci\\365n t\\362ctil!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"- Extraido %s.kip1\\n\", kip_name);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"- Extra\\364do %s.kip1\\n\", kip_name);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -154,6 +172,24 @@
           "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revision Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revision prueba final:\\n\"\n\t\t\"Revision prueba del chip:\\n\"\n\t\t\"Revision BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"Codigo producto:\\n\"\n\t\t\"Codigo fabricante:\\n\"\n\t\t\"Codigo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
           "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revisi\\365n Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revisi\\365n prueba final:\\n\"\n\t\t\"Revisi\\365n prueba del chip:\\n\"\n\t\t\"Revisi\\365n BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"C\\365digo producto:\\n\"\n\t\t\"C\\365digo fabricante:\\n\"\n\t\t\"C\\365digo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
           "count": 1
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n\\n#FFDD00 Error al leer tactil!#\");",
+          "new": "strcat(txt_buf, \"\\n\\n#FFDD00 Error al leer t\\362ctil!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Vacio!#\");",
+          "new": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Vac\\364o!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf2 + strlen(txt_buf2), \"\\n#FF8000 %08X:# Vacio\", health_rpt_args[i]);",
+          "new": "s_printf(txt_buf2 + strlen(txt_buf2), \"\\n#FF8000 %08X:# Vac\\364o\", health_rpt_args[i]);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -204,6 +240,12 @@
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Comprueba los fusibles y aplica el parche automaticamente\\n\"\n\t\t\"si el firmware es superior. Es un ajuste global y esta\\n\"\n\t\t\"en automatico por defecto. (ON: Auto)\\n\\n\\n\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Comprueba los fusibles y aplica el parche autom\\362ticamente\\n\"\n\t\t\"si el firmware es superior. Es un ajuste global y esta\\n\"\n\t\t\"en automatico por defecto. (ON: Auto)\\n\\n\\n\");",
           "count": 1
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"\\n\\n#FF8000 Aviso: Error (%d) de calibracion IMU!#\", cal_error);",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"\\n\\n#FF8000 Aviso: Error (%d) de calibraci\\365n IMU!#\", cal_error);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -366,6 +408,12 @@
           "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Migra una copia a #C7EA46 emuMMC en archivos SD# o repara una\\n#C7EA46 emuMMC en particion SD# existente.\\n\");",
           "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Migra una copia a #C7EA46 emuMMC en archivos SD# o repara una\\n#C7EA46 emuMMC en partici\\365n SD# existente.\\n\");",
           "count": 1
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 No se encontro particion apta!#\\n\\n\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 No se encontr\\365 partici\\365n apta!#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -461,6 +509,54 @@
           "old": "lv_label_set_text(lbl_status, \"#FFDD00 Aviso:# No se encontro una GPT valida!\");",
           "new": "lv_label_set_text(lbl_status, \"#FFDD00 Aviso:# No se encontr\\365 una GPT valida!\");",
           "count": 1
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 Aviso:# Particion kernel ausente!\\n\");",
+          "new": "s_printf(txt_buf, \"#FF8000 Aviso:# Partici\\365n kernel ausente!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Aviso:# Particion Recovery ausente!\\n\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Partici\\365n Recovery ausente!\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FF8000 Aviso:# Particion DTB ausente!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Partici\\365n DTB ausente!\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la SD!#\\n\\n\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionar\\362 la SD!#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#C7EA46 Se copiaran y restauraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Se copiar\\362n y restaurar\\362n tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Se borraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Se borrar\\362n tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionar\\362 la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"- Direccion y tamano de GPT emuMMC\\n\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"- Direcci\\365n y tama\\370o de GPT emuMMC\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     }

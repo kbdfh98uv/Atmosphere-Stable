@@ -14,6 +14,18 @@ def display_signature(text):
     return re.sub(literal, '""', text), re.findall(tokens, text)
 
 
+def check_buffer_length(old, new):
+    """For each C string literal, count escape sequences as one output byte."""
+    literal = r'"(?:\\.|[^"\\])*"'
+    escape = r'\\(?:[0-7]{1,3}|x[0-9A-Fa-f]+|.)'
+    def widths(text):
+        return [len(re.sub(escape, 'x', value))-2 for value in re.findall(literal, text)]
+    before, after = widths(old), widths(new)
+    if len(before)!=len(after) or any(b>a for a,b in zip(before,after)):
+        raise ValueError("El literal de un búfer de presentación creció")
+    if re.findall(escape, old)!=re.findall(escape, new):
+        raise ValueError("Los escapes del búfer cambiaron")
+
 def translate(source):
     manifest = json.loads((ROOT / "translations/nyx/strings.json").read_text(encoding="utf-8"))
     changes = []
@@ -29,13 +41,17 @@ def translate(source):
                 raise ValueError(f"Cadena ambigua o ausente: {old}")
             if not new.isascii():
                 raise ValueError("La fuente actual solo contiene glifos ASCII")
+            if re.match(r'^(?:s_printf|snprintf|strcpy|strcat)\(', old):
+                check_buffer_length(old, new)
             text = text.replace(old, new, 1)
         for rule in item.get("counted_replacements", []):
             old, new, expected = rule["old"], rule["new"], rule["count"]
             if expected < 1 or text.count(old) != expected or not new.isascii():
                 raise ValueError(f"Cadena o cantidad inesperada: {old}")
-            if rule.get("kind") == "display-only" and display_signature(old) != display_signature(new):
+            if rule.get("kind") in ("display-only", "display-buffer") and display_signature(old) != display_signature(new):
                 raise ValueError(f"Regla de interfaz altera la sintaxis o formato: {old}")
+            if re.match(r'^(?:s_printf|snprintf|strcpy|strcat)\(', old):
+                check_buffer_length(old, new)
             text = text.replace(old, new)
         changes.append((path, text.encode("utf-8")))
     # The backup/restore dispatch depends on the visible label in upstream.
