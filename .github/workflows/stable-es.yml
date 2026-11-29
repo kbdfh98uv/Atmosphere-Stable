@@ -34,6 +34,11 @@ jobs:
           test -f "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/exefs.nsp"
           test ! -e "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
           test ! -e "${RUNNER_TEMP}/stable-tools/atmosphere/contents/420000000007E51A/flags/boot2.flag"
+      - name: Verificar inventarios de perfiles
+        run: |
+          for profile in base homebrew overlays extras tools; do
+            python scripts/stable_inventory.py "${RUNNER_TEMP}/stable-$profile"
+          done
   inventory:
     runs-on: ubuntu-latest
     steps:

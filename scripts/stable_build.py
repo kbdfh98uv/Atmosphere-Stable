@@ -9,6 +9,7 @@ import stat
 import tempfile
 import urllib.request
 import zipfile
+from stable_inventory import write_inventory
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -191,6 +192,7 @@ def main():
                 raise ValueError(f"Falta un archivo base: {name}")
         if output.exists():
             raise FileExistsError(output)
+        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin))
         stage.rename(output)
     print(f"Perfil {args.profile} verificado: {output}")
 

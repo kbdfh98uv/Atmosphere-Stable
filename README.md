@@ -45,3 +45,5 @@ El perfil `extras` experimental añade aplicaciones y overlays seleccionados de 
 El perfil `tools` amplía extras con Sphaira, EdiZon-SE y sys-clk sin arranque automático ni perfiles de frecuencias. DBI 921 en español latinoamericano queda como descarga local opcional (`--local-dbi`), no se incluye en los artefactos publicados mientras no se aclare el permiso sobre su binario. Los componentes no están validados en consola.
 
 El trabajo `experimental-kit` prepara un artefacto combinado de Hekate/Nyx ES con fuentes, licencias, parches y comprobaciones. Es un kit experimental de validación, no un paquete SD completo ni una release instalable. Consulte [sus instrucciones](stable/EXPERIMENTAL-KIT.md).
+
+Cada ensamblado genera `STABLE-INVENTORY.json` para comprobar posteriormente los archivos del directorio de salida. Véase la [guía de ensamblado y verificación](stable/BUILD-VERIFY.md). La auditoría de idiomas confirma español disponible en Goldleaf, Awoo y Checkpoint, sin garantizar su selección automática.
