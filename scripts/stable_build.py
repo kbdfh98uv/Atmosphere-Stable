@@ -11,7 +11,7 @@ import urllib.request
 import zipfile
 from stable_inventory import write_inventory
 from stable_brand import build_assets, manifest as brand_manifest
-from release_guard import load as load_audit, validate as validate_audit, selected_copies, selected_notices, select_assets, require_public
+from release_guard import load as load_audit, validate as validate_audit, selected_copies, selected_notices, select_assets, require_public, public_profile_plan
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -222,7 +222,10 @@ def main():
         _, audit = load_audit()
         validate_audit(manifest, audit)
         try:
+            plan=public_profile_plan(manifest,audit,args.profile)
             require_public(audit, {a["id"] for a in assets})
+            if not plan["complete_profile_approved"]:
+                raise ValueError("Public profile incomplete; excluded assets: "+", ".join(r["id"] for r in plan["excluded"]))
         except ValueError as exc:
             parser.error(str(exc))
     output.parent.mkdir(parents=True, exist_ok=True)

@@ -2,7 +2,7 @@
 
 Atmosphere Stable ES es una distribución independiente. Se conserva el LICENSE original de Atmosphère sin sustituir las licencias de terceros. El catálogo comprende todos los perfiles de desarrollo; no implica que cada perfil contenga cada aplicación.
 
-**NO aprobado para redistribución binaria integral.** Los siguientes avisos se comprobaron en las etiquetas indicadas. Una licencia disponible no demuestra que todos los recursos, dependencias y binarios estén cubiertos. La opción de ensamblado local descarga directamente de los autores; no autoriza redistribución.
+**NO aprobado para redistribución binaria integral.** El plan público de Fase 33 excluye automáticamente todo activo no aprobado por el auditor, incluidos los componentes embebidos a través de su activo padre. Si falta cualquier activo requerido, no se genera un perfil público incompleto. La exclusión no constituye aprobación ni convierte el número de registros pendientes en cero. Los siguientes avisos se comprobaron en las etiquetas indicadas. Una licencia disponible no demuestra que todos los recursos, dependencias y binarios estén cubiertos. La opción de ensamblado local descarga directamente de los autores; no autoriza redistribución.
 
 | Componente | Versión / referencia | Licencia y evidencia | Estado |
 | --- | --- | --- | --- |

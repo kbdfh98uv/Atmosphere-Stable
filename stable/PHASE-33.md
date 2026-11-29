@@ -36,3 +36,7 @@ La aprobación física previa queda como evidencia histórica; `physical_console
 ## Segunda revisión de Fase 33
 
 35 sustituciones adicionales de diagnósticos, avisos y etiquetas de Nyx. Se mantienen las llamadas y argumentos C, formatos y escapes; los búferes no amplían literales. Las dos fuentes de diagnóstico nuevas se fijan a SHA-256 del árbol del kit de Fase 32, sin modificaciones previas. Los candidatos que no cumplen los límites no se marcan como traducidos. El CI debe validar el binario resultante.
+
+## Exclusión explícita de perfiles públicos
+
+El auditor genera una lista de activos elegibles y excluidos por perfil y registra los componentes base faltantes. Se exige un perfil completo antes de descargar o generar un paquete público. Los ensamblados locales de desarrollo conservan su comportamiento; no se autorizan para redistribución. La exclusión no elimina los registros pendientes ni habilita una publicación vacía.

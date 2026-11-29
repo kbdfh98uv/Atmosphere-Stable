@@ -3,7 +3,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from release_guard import load,validate,blockers,selected_copies,selected_notices,select_assets,require_public,LOCAL_ONLY,PROFILES
+from release_guard import load,validate,blockers,selected_copies,selected_notices,select_assets,require_public,LOCAL_ONLY,PROFILES,public_profile_plan
 
 class LicenseAuditTests(unittest.TestCase):
     def test_coverage_and_blockers(self):
@@ -34,6 +34,19 @@ class LicenseAuditTests(unittest.TestCase):
             require_public(audit,{a["id"] for a in select_assets(manifest,"tools")})
         with self.assertRaises(ValueError):
             select_assets(manifest,"tools",["tinwoo","tinwoo"])
+    def test_public_plan_does_not_turn_exclusion_into_approval(self):
+        manifest,audit=load()
+        for profile in PROFILES:
+            plan=public_profile_plan(manifest,audit,profile)
+            self.assertFalse(plan["complete_profile_approved"])
+            self.assertEqual(set(plan["missing_required_base"]),
+                             {a["id"] for a in manifest["assets"]})
+            self.assertEqual({r["id"] for r in plan["excluded"]},
+                             {a["id"] for a in select_assets(manifest,profile)})
+            self.assertEqual(plan["eligible"],[])
+        self.assertIn("hbl",next(r["reason"] for r in
+            public_profile_plan(manifest,audit,"base")["excluded"]
+            if r["id"]=="atmosphere"))
     def test_no_default_local_leak(self):
         manifest,audit=load()
         manifest["tools_assets"].append(manifest["optional_local_assets"][0])

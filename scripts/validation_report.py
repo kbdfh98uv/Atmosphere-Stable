@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 from source_provenance import summarize
-from release_guard import load,validate,blockers,ROOT,select_assets,LOCAL_ONLY
+from release_guard import load,validate,blockers,ROOT,select_assets,LOCAL_ONLY,public_profile_plan
 
 PROFILES=("base","homebrew","overlays","extras","tools","tools-dbi","tools-local-all")
 
@@ -66,20 +66,23 @@ def collect(evidence,commit):
             raise ValueError("Local-only component in combined profile")
     public_ids={x["id"] for x in select_assets(m,"tools")}
     public_pending=blockers(a,public_ids)
+    public_plans={p:public_profile_plan(m,a,p) for p in PROFILES[:5]}
+    public_approved=all(p['complete_profile_approved'] for p in public_plans.values())
     state=json.loads((ROOT/"stable/release-readiness.json").read_text())
     # Never infer physical approval or a complete translation from successful CI.
     return {"schema":1,"distribution_commit":commit,"automatic_verification_passed":True,
             "profiles":results,"license_blockers":len(blockers(a)),
             "public_candidate_license_blockers":len(public_pending),
             "public_local_only_exclusion_verified":True,
-            "public_redistribution_approved":not public_pending,
+            "public_redistribution_approved":public_approved and not public_pending,
+            "public_profile_plans":public_plans,
             "source_provenance":summarize(a),
             "physical_console_validated":state["physical_console_validated"],
             "physical_validation_current_binary":state.get("physical_validation_current_binary",False),
             "localization_complete":state["localization_complete"],
             "hardware_validated":state["hardware_validated"],
             "brand_visual_approved":state["brand_visual_approved"],
-            "release_ready":not public_pending and all(state[k] for k in
+            "release_ready":public_approved and not public_pending and all(state[k] for k in
                 ("localization_complete","physical_console_validated","physical_validation_current_binary","brand_visual_approved","maintainer_release_approval")),
             "note":"Evidence from CI verifies files, not real console behavior."}
 

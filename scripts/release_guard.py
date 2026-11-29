@@ -87,6 +87,27 @@ def require_public(audit,ids):
         raise ValueError("Public redistribution not approved: "+", ".join(r["id"] for r in pending))
 
 
+def public_profile_plan(manifest,audit,profile):
+    """An explicit allowlist, not evidence of redistribution or a usable build."""
+    assets=select_assets(manifest,profile)
+    base_ids={a["id"] for a in manifest["assets"]}
+    eligible=[]
+    excluded=[]
+    for asset in assets:
+        asset_id=asset["id"]
+        try:
+            require_public(audit,{asset_id})
+        except ValueError as exc:
+            excluded.append({"id":asset_id,"required_base":asset_id in base_ids,
+                             "reason":str(exc)})
+        else:
+            eligible.append(asset_id)
+    missing_base=sorted(base_ids-set(eligible))
+    return {"profile":profile,"eligible":eligible,"excluded":excluded,
+            "missing_required_base":missing_base,
+            "complete_profile_approved":bool(eligible) and not excluded and not missing_base}
+
+
 def selected_records(audit,ids):
     records=[r for r in audit["records"] if r["id"] in ids]
     records.extend(r for r in audit["embedded"] if r["parent_id"] in ids)
@@ -129,5 +150,6 @@ if __name__=="__main__":
     print(json.dumps({"evidence_valid":True,"release_ready":not pending,
                       "component_count":len(audit["records"])+len(audit["embedded"]) if ids is None else len(selected_records(audit,ids)),
                       "profile":args.profile,"local_only_exclusion_verified":True,
-                      "blockers":pending},indent=2,ensure_ascii=False))
+                      "blockers":pending,
+                      "public_profile_plan":public_profile_plan(manifest,audit,args.profile) if args.profile else None},indent=2,ensure_ascii=False))
     raise SystemExit(2 if args.require_ready and pending else 0)
