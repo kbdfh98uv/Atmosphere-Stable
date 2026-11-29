@@ -1,0 +1,3 @@
+# Fase 31 — avisos de fuentes vendorizadas y dependencias de segundo nivel
+
+51 rutas de avisos de los árboles fijados se enlazan a los registros de cumplimiento; 20 rutas adicionales se detectaron por no estar asociadas a ningún registro original. Se preservan asimismo 11 avisos de SDL/GLFW. Se exige que todos los avisos enumerados se conserven byte a byte y que los dos gitlinks de segundo nivel coincidan con la evidencia. Se incluyen en el ensamblado local cuando se selecciona el componente correspondiente. No equivale a certificar el alcance real de los ejecutables ni autoriza redistribución. Se conserva la evidencia física previa y se exige comprobar los binarios modificados antes de publicar.

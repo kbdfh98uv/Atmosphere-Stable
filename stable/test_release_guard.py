@@ -52,6 +52,19 @@ class LicenseAuditTests(unittest.TestCase):
         notices=selected_notices(audit,ids)
         self.assertIn("DarkMatterCore/libusbhsfs",notices)
         self.assertIn("licenses/623b6258a134210f0b0ada106fdaab7f0370d9c5.txt",notices)
+    def test_source_tree_notices_and_nested(self):
+        manifest,audit=load()
+        from source_provenance import summarize
+        summary=summarize(audit)
+        self.assertEqual(summary["nested_gitlinks_with_notice_evidence"],2)
+        self.assertGreater(summary["source_tree_notice_paths_preserved"],20)
+        ids={"wiliwili"}
+        self.assertIn("libsdl-org/SDL",selected_notices(audit,ids))
+        self.assertIn("stable/licenses/83d8937efee7647d74bdb98e3f02f7d3902dfb90.txt",selected_copies(audit,ids))
+        changed=copy.deepcopy(audit)
+        r=next(r for r in changed["records"] if r["id"]=="atmosphere")
+        r["evidence"]=[e for e in r["evidence"] if e["path"]!="troposphere/daybreak/nanovg/LICENSE"]
+        with self.assertRaises(ValueError): validate(manifest,changed)
     def test_missing_or_stale_record(self):
         manifest,audit=load()
         changed=copy.deepcopy(audit)

@@ -3,7 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-from source_provenance import validate_provenance, selected_dependencies
+from source_provenance import validate_provenance, selected_dependencies, selected_nested_dependencies
 
 ROOT=Path(__file__).resolve().parents[1]
 GROUPS=("assets","homebrew_assets","overlay_assets","extra_assets","tools_assets","optional_local_assets","optional_dbi_assets")
@@ -93,7 +93,7 @@ def selected_records(audit,ids):
     return records
 
 def selected_copies(audit,ids):
-    return sorted({e["copy"] for r in selected_records(audit,ids)+selected_dependencies(audit,ids) for e in r["evidence"]})
+    return sorted({e["copy"] for r in selected_records(audit,ids)+selected_dependencies(audit,ids)+selected_nested_dependencies(audit,ids) for e in r["evidence"]})
 
 def selected_notices(audit,ids):
     lines=["# Avisos de terceros — perfil local","",
@@ -107,6 +107,11 @@ def selected_notices(audit,ids):
         lines.append("")
     lines.extend(["## Dependencias directas identificadas","La evidencia no implica aprobación de redistribución ni correspondencia con el binario.",""])
     for r in selected_dependencies(audit,ids):
+        lines.append(f"- {r['repository']} — {r['commit']} ({r['status']})")
+        for e in r["evidence"]:
+            lines.append(f"  - [Aviso de licencia](licenses/{Path(e['copy']).name})")
+    lines.extend(["## Dependencias de segundo nivel identificadas", "Se preservan los avisos de los árboles consultados; el alcance del binario sigue pendiente.", ""])
+    for r in selected_nested_dependencies(audit,ids):
         lines.append(f"- {r['repository']} — {r['commit']} ({r['status']})")
         for e in r["evidence"]:
             lines.append(f"  - [Aviso de licencia](licenses/{Path(e['copy']).name})")

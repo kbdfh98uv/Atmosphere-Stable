@@ -75,11 +75,12 @@ def collect(evidence,commit):
             "public_redistribution_approved":not public_pending,
             "source_provenance":summarize(a),
             "physical_console_validated":state["physical_console_validated"],
+            "physical_validation_current_binary":state.get("physical_validation_current_binary",False),
             "localization_complete":state["localization_complete"],
             "hardware_validated":state["hardware_validated"],
             "brand_visual_approved":state["brand_visual_approved"],
             "release_ready":not public_pending and all(state[k] for k in
-                ("localization_complete","physical_console_validated","brand_visual_approved","maintainer_release_approval")),
+                ("localization_complete","physical_console_validated","physical_validation_current_binary","brand_visual_approved","maintainer_release_approval")),
             "note":"Evidence from CI verifies files, not real console behavior."}
 
 if __name__=="__main__":

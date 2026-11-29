@@ -15,6 +15,30 @@
           "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
           "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
           "license": "GPL-2.0"
+        },
+        {
+          "path": "emummc/LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "libraries/LICENSE",
+          "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
+          "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "troposphere/daybreak/nanovg/LICENSE",
+          "blob_sha1": "53562c099dad82d732fa4296667a7300d044b60c",
+          "copy": "stable/licenses/53562c099dad82d732fa4296667a7300d044b60c.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "troposphere/daybreak/nanovg/source/framework/LICENSE",
+          "blob_sha1": "183debc3e459b5ca1b045149440d3a72007973cf",
+          "copy": "stable/licenses/183debc3e459b5ca1b045149440d3a72007973cf.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -35,6 +59,30 @@
           "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
           "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
           "license": "GPL-2.0"
+        },
+        {
+          "path": "emummc/LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "libraries/LICENSE",
+          "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
+          "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "troposphere/daybreak/nanovg/LICENSE",
+          "blob_sha1": "53562c099dad82d732fa4296667a7300d044b60c",
+          "copy": "stable/licenses/53562c099dad82d732fa4296667a7300d044b60c.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "troposphere/daybreak/nanovg/source/framework/LICENSE",
+          "blob_sha1": "183debc3e459b5ca1b045149440d3a72007973cf",
+          "copy": "stable/licenses/183debc3e459b5ca1b045149440d3a72007973cf.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -55,6 +103,12 @@
           "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
           "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
           "license": "GPL-2.0"
+        },
+        {
+          "path": "bdk/libs/lvgl/licence.txt",
+          "blob_sha1": "beaef1d26edab7f6fc0906a31ede27f9793572bf",
+          "copy": "stable/licenses/beaef1d26edab7f6fc0906a31ede27f9793572bf.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -75,6 +129,12 @@
           "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
           "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
           "license": "GPL-2.0"
+        },
+        {
+          "path": "bdk/libs/lvgl/licence.txt",
+          "blob_sha1": "beaef1d26edab7f6fc0906a31ede27f9793572bf",
+          "copy": "stable/licenses/beaef1d26edab7f6fc0906a31ede27f9793572bf.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -115,6 +175,18 @@
           "blob_sha1": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
           "copy": "stable/licenses/9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc.txt",
           "license": "GPL-3.0"
+        },
+        {
+          "path": "3rd-party/ftpd/LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "switch/source/gfx/LICENSE",
+          "blob_sha1": "183debc3e459b5ca1b045149440d3a72007973cf",
+          "copy": "stable/licenses/183debc3e459b5ca1b045149440d3a72007973cf.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -201,6 +273,12 @@
           "blob_sha1": "4c52139382a84bdf477086280d1c3dbff7612b25",
           "copy": "stable/licenses/4c52139382a84bdf477086280d1c3dbff7612b25.txt",
           "license": "MIT"
+        },
+        {
+          "path": "Forwarder/LICENSE.md",
+          "blob_sha1": "a25f02b5b932d8c8b80c2429fe2273d7979a1684",
+          "copy": "stable/licenses/a25f02b5b932d8c8b80c2429fe2273d7979a1684.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -247,6 +325,18 @@
           "blob_sha1": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
           "copy": "stable/licenses/2f244ac814036ecd9ba9f69782e89ce6b1dca9eb.txt",
           "license": "CC-BY-4.0"
+        },
+        {
+          "path": "common/LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "extra/LICENSE",
+          "blob_sha1": "d60efe46d6b8428805b711f1c135af5e9fac6d25",
+          "copy": "stable/licenses/d60efe46d6b8428805b711f1c135af5e9fac6d25.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -287,6 +377,18 @@
           "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
           "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
           "license": "GPL-2.0"
+        },
+        {
+          "path": "lib/Atmosphere-libs/LICENSE",
+          "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
+          "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "lib/libtesla/LICENSE",
+          "blob_sha1": "89e08fb002e48e22363b7b3789a5470ffe71fea1",
+          "copy": "stable/licenses/89e08fb002e48e22363b7b3789a5470ffe71fea1.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -359,6 +461,12 @@
           "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
           "license": "GPL-3.0"
+        },
+        {
+          "path": "lib/zipper/LICENSE.md",
+          "blob_sha1": "5a2c504a3d8f7c360ad7af8082ccafab10fb8469",
+          "copy": "stable/licenses/5a2c504a3d8f7c360ad7af8082ccafab10fb8469.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -379,6 +487,18 @@
           "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
           "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
           "license": "GPL-3.0"
+        },
+        {
+          "path": "resources/font/LICENSE.txt",
+          "blob_sha1": "6b3fac79c174c26493a02221040e802540e4efe7",
+          "copy": "stable/licenses/6b3fac79c174c26493a02221040e802540e4efe7.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "resources/material/LICENSE.txt",
+          "blob_sha1": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "copy": "stable/licenses/7a4a3ea2424c09fbe48d455aed1eaa94d9124835.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -399,6 +519,12 @@
           "blob_sha1": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a",
           "copy": "stable/licenses/e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a.txt",
           "license": "GPL-3.0"
+        },
+        {
+          "path": "sphaira/source/ff16/LICENSE.txt",
+          "blob_sha1": "25379e46fc4f4aef8782caee5db96e74d75b279e",
+          "copy": "stable/licenses/25379e46fc4f4aef8782caee5db96e74d75b279e.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -419,6 +545,24 @@
           "blob_sha1": "89e08fb002e48e22363b7b3789a5470ffe71fea1",
           "copy": "stable/licenses/89e08fb002e48e22363b7b3789a5470ffe71fea1.txt",
           "license": "GPL-2.0"
+        },
+        {
+          "path": "libs/lua/LICENSE.md",
+          "blob_sha1": "381feb23abb47c4587e4c3a9829b2a12c20b058f",
+          "copy": "stable/licenses/381feb23abb47c4587e4c3a9829b2a12c20b058f.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "libs/nlohmann/LICENSE.md",
+          "blob_sha1": "6ff79936d4e9b41bf50a421457ee11ae87ca148d",
+          "copy": "stable/licenses/6ff79936d4e9b41bf50a421457ee11ae87ca148d.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "libs/nxpy/LICENSE.md",
+          "blob_sha1": "38203c36d9ac87af6f9b5896d331a9a5d0ec9d2c",
+          "copy": "stable/licenses/38203c36d9ac87af6f9b5896d331a9a5d0ec9d2c.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",
@@ -439,6 +583,72 @@
           "blob_sha1": "72648e0e6d57e091add81626bac7558d2ec00f12",
           "copy": "stable/licenses/72648e0e6d57e091add81626bac7558d2ec00f12.txt",
           "license": "Beerware (rev. 42)"
+        },
+        {
+          "path": "manager/LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/lib/borealis/COPYING",
+          "blob_sha1": "69a91e84560455557dc7d91b95284a786e084256",
+          "copy": "stable/licenses/69a91e84560455557dc7d91b95284a786e084256.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/lib/borealis/LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/lib/borealis/library/include/borealis/extern/nanovg/LICENSE.txt",
+          "blob_sha1": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd",
+          "copy": "stable/licenses/c9a15346b7bc474ed958d28d33b5f58db43e2ffd.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/lib/borealis/library/lib/extern/nanovg/LICENSE.txt",
+          "blob_sha1": "c9a15346b7bc474ed958d28d33b5f58db43e2ffd",
+          "copy": "stable/licenses/c9a15346b7bc474ed958d28d33b5f58db43e2ffd.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/lib/borealis/resources/inter/LICENSE.txt",
+          "blob_sha1": "39830805d9fcb47c7b5420728f9cdc21992a57c2",
+          "copy": "stable/licenses/39830805d9fcb47c7b5420728f9cdc21992a57c2.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/lib/borealis/resources/material/LICENSE.txt",
+          "blob_sha1": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "copy": "stable/licenses/7a4a3ea2424c09fbe48d455aed1eaa94d9124835.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "manager/resources/fira/LICENSE.txt",
+          "blob_sha1": "5e4608f24a4b050232daa61b2d0d13cfe10317b6",
+          "copy": "stable/licenses/5e4608f24a4b050232daa61b2d0d13cfe10317b6.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "overlay/lib/tesla/LICENSE",
+          "blob_sha1": "89e08fb002e48e22363b7b3789a5470ffe71fea1",
+          "copy": "stable/licenses/89e08fb002e48e22363b7b3789a5470ffe71fea1.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "sysmodule/lib/minIni/LICENSE",
+          "blob_sha1": "cbf8eb4cffb587e2384a63fa425af999b6e02016",
+          "copy": "stable/licenses/cbf8eb4cffb587e2384a63fa425af999b6e02016.txt",
+          "license": "Aviso de fuente (ver texto original)"
+        },
+        {
+          "path": "sysmodule/lib/minIni/NOTICE",
+          "blob_sha1": "dbd0bba03b202563c0079168e3ab5bcf6b39306f",
+          "copy": "stable/licenses/dbd0bba03b202563c0079168e3ab5bcf6b39306f.txt",
+          "license": "Aviso de fuente (ver texto original)"
         }
       ],
       "redistribution": "pending-compliance",

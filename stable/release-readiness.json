@@ -10,8 +10,9 @@
   "notes": [
     "All 16 Spanish glyphs implemented; user confirms correct rendering on the tested console. Exhaustive translation and review of remaining strings are still open.",
     "Six unresolved-rights assets removed from all default profiles and available only as explicit local opt-ins.",
-    "20 public-candidate source references and 29 direct gitlinks identified; 27 dependency license records have evidence, two unresolved. Binary source correspondence and transitive dependency review remain pending.",
-    "Physical and visual validation of the tested configuration reported as passed by the user. Maintainer requests release and merge; release_ready remains false until localization and public redistribution gates pass."
+    "All enumerated source-tree notices now preserved; 27/29 direct dependency license evidence and 2 nested dependencies with notice evidence. Binary correspondence, actual linked dependencies and two unresolved permissions still pending.",
+    "Physical and visual validation of the tested configuration reported as passed by the user. Maintainer requests release and merge; release_ready remains false until localization and public redistribution gates pass.",
+    "Phase 30 modified display strings after the physical test. User's original hardware approval remains recorded for 897007d; repeat visual/boot checks on the new binary before final publication."
   ],
   "physical_console_validated": true,
   "public_candidate_excludes_local_only": true,
@@ -41,5 +42,6 @@
     "console_model": null,
     "firmware_version": null,
     "scope": "Configuration tested by user; no assertion of all console revisions or destructive operations."
-  }
+  },
+  "physical_validation_current_binary": false
 }

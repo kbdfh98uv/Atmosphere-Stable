@@ -1,0 +1,127 @@
+[
+  {
+    "parent": "xfangfang/borealis",
+    "parent_commit": "5f08b286f3df737f3321d2247a6fe633fcead03c",
+    "path": "library/lib/extern/SDL",
+    "repository": "libsdl-org/SDL",
+    "commit": "15ead9a40d09a1eb9972215cceac2bf29c9b77f6",
+    "gitlinks": [],
+    "license_paths": [
+      [
+        "LICENSE.txt",
+        "83d8937efee7647d74bdb98e3f02f7d3902dfb90"
+      ],
+      [
+        "Xcode-iOS/Demos/data/bitmapfont/license.txt",
+        "6949ec444bff948b42155cc5bfc4e8e4a320aff9"
+      ],
+      [
+        "Xcode/SDL/pkg-support/resources/License.txt",
+        "523c51e4968a78b8eb3c2ba1dfee307813c9dc39"
+      ],
+      [
+        "src/hidapi/LICENSE-bsd.txt",
+        "538cdf95cf63e6f8fab8e9c4c7222a35357b4ce1"
+      ],
+      [
+        "src/hidapi/LICENSE-gpl3.txt",
+        "94a9ed024d3859793618152ea559a168bbcbb5e2"
+      ],
+      [
+        "src/hidapi/LICENSE-orig.txt",
+        "e3f33808299600e580b63aee36a0eb18daaae916"
+      ],
+      [
+        "src/hidapi/LICENSE.txt",
+        "e1676d4c42d6d58af863c64fbe02e88186f6cae3"
+      ],
+      [
+        "src/video/yuv2rgb/LICENSE",
+        "a76efd7be2a36fd95ed2cdab5fe618ddd4405e31"
+      ],
+      [
+        "test/COPYING",
+        "c4c27e0968ca3be1688daa9ed4d453e3575e4ff5"
+      ],
+      [
+        "visualtest/COPYING.txt",
+        "6a3adc9014cd0840bdf4560b95062aaa78b437a6"
+      ]
+    ],
+    "status": "source-notices-preserved-build-scope-unverified",
+    "evidence": [
+      {
+        "path": "LICENSE.txt",
+        "blob_sha1": "83d8937efee7647d74bdb98e3f02f7d3902dfb90",
+        "copy": "stable/licenses/83d8937efee7647d74bdb98e3f02f7d3902dfb90.txt"
+      },
+      {
+        "path": "Xcode-iOS/Demos/data/bitmapfont/license.txt",
+        "blob_sha1": "6949ec444bff948b42155cc5bfc4e8e4a320aff9",
+        "copy": "stable/licenses/6949ec444bff948b42155cc5bfc4e8e4a320aff9.txt"
+      },
+      {
+        "path": "Xcode/SDL/pkg-support/resources/License.txt",
+        "blob_sha1": "523c51e4968a78b8eb3c2ba1dfee307813c9dc39",
+        "copy": "stable/licenses/523c51e4968a78b8eb3c2ba1dfee307813c9dc39.txt"
+      },
+      {
+        "path": "src/hidapi/LICENSE-bsd.txt",
+        "blob_sha1": "538cdf95cf63e6f8fab8e9c4c7222a35357b4ce1",
+        "copy": "stable/licenses/538cdf95cf63e6f8fab8e9c4c7222a35357b4ce1.txt"
+      },
+      {
+        "path": "src/hidapi/LICENSE-gpl3.txt",
+        "blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+        "copy": "stable/licenses/94a9ed024d3859793618152ea559a168bbcbb5e2.txt"
+      },
+      {
+        "path": "src/hidapi/LICENSE-orig.txt",
+        "blob_sha1": "e3f33808299600e580b63aee36a0eb18daaae916",
+        "copy": "stable/licenses/e3f33808299600e580b63aee36a0eb18daaae916.txt"
+      },
+      {
+        "path": "src/hidapi/LICENSE.txt",
+        "blob_sha1": "e1676d4c42d6d58af863c64fbe02e88186f6cae3",
+        "copy": "stable/licenses/e1676d4c42d6d58af863c64fbe02e88186f6cae3.txt"
+      },
+      {
+        "path": "src/video/yuv2rgb/LICENSE",
+        "blob_sha1": "a76efd7be2a36fd95ed2cdab5fe618ddd4405e31",
+        "copy": "stable/licenses/a76efd7be2a36fd95ed2cdab5fe618ddd4405e31.txt"
+      },
+      {
+        "path": "test/COPYING",
+        "blob_sha1": "c4c27e0968ca3be1688daa9ed4d453e3575e4ff5",
+        "copy": "stable/licenses/c4c27e0968ca3be1688daa9ed4d453e3575e4ff5.txt"
+      },
+      {
+        "path": "visualtest/COPYING.txt",
+        "blob_sha1": "6a3adc9014cd0840bdf4560b95062aaa78b437a6",
+        "copy": "stable/licenses/6a3adc9014cd0840bdf4560b95062aaa78b437a6.txt"
+      }
+    ]
+  },
+  {
+    "parent": "xfangfang/borealis",
+    "parent_commit": "5f08b286f3df737f3321d2247a6fe633fcead03c",
+    "path": "library/lib/extern/glfw",
+    "repository": "xfangfang/glfw",
+    "commit": "892256c3f630739fb02552544b8d83240883ec8a",
+    "gitlinks": [],
+    "license_paths": [
+      [
+        "LICENSE.md",
+        "7494a3f689caf46e268f7ac0b28a07f5416f8c65"
+      ]
+    ],
+    "status": "source-notices-preserved-build-scope-unverified",
+    "evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha1": "7494a3f689caf46e268f7ac0b28a07f5416f8c65",
+        "copy": "stable/licenses/7494a3f689caf46e268f7ac0b28a07f5416f8c65.txt"
+      }
+    ]
+  }
+]

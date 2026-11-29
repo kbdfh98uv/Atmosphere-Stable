@@ -76,7 +76,40 @@ def validate_provenance(audit,root=ROOT):
                     raise ValueError("Embedded license evidence changed")
             elif blob_sha(data)!=e["blob_sha1"]:
                 raise ValueError("Dependency license copy changed")
+    # Every enumerated top-level source-tree notice must have a matching
+    # exact blob in each selected record, including vendored dependencies.
+    index={(r["repository"],r["ref"]):r for r in sources}
+    for r in audit["records"]+audit["embedded"]:
+        if r.get("distribution_scope")=="local-opt-in-only":
+            continue
+        src=index[(r["repository"],r["ref"])]
+        expected={(e["path"],e["blob"]) for e in src["license_paths"]}
+        actual={(e["path"],e["blob_sha1"]) for e in r["evidence"]}
+        if not expected<=actual:
+            raise ValueError("Missing source-tree notices: "+r["id"])
+    nested=read(root,"nested-dependencies.json")
+    expected={(r["repository"],r["commit"],link["path"],link["commit"])
+              for r in deps for link in r.get("gitlinks",[])}
+    actual={(r["parent"],r["parent_commit"],r["path"],r["commit"]) for r in nested}
+    if actual!=expected or len(nested)!=len(actual):
+        raise ValueError("Nested gitlinks do not match evidence")
+    for r in nested:
+        if r["gitlinks"] or r["status"]!="source-notices-preserved-build-scope-unverified":
+            raise ValueError("Further nested source review required")
+        if not r["evidence"]:
+            raise ValueError("Nested license evidence absent")
+        if {(e["path"],e["blob_sha1"]) for e in r["evidence"]}!={tuple(e) for e in r["license_paths"]}:
+            raise ValueError("Nested license inventory mismatch")
+        for e in r["evidence"]:
+            data=safe_repo_file(root,e["copy"],"stable/licenses/").read_bytes()
+            if blob_sha(data)!=e["blob_sha1"]:
+                raise ValueError("Nested license copy changed")
     return sources,deps
+
+def selected_nested_dependencies(audit,ids,root=ROOT):
+    direct={(r["repository"],r["commit"]) for r in selected_dependencies(audit,ids,root)}
+    return [r for r in read(root,"nested-dependencies.json")
+            if (r["parent"],r["parent_commit"]) in direct]
 
 def selected_dependencies(audit,ids,root=ROOT):
     parents={r["repository"] for r in audit["records"] if r["id"] in ids}
@@ -90,6 +123,8 @@ def summarize(audit,root=ROOT):
             "direct_license_evidence_found":sum(bool(r["evidence"]) for r in deps),
             "direct_license_unresolved":unresolved,
             "nested_gitlinks_discovered":sum(len(r.get("gitlinks",[])) for r in deps),
+            "nested_gitlinks_with_notice_evidence":len(read(root,"nested-dependencies.json")),
+            "source_tree_notice_paths_preserved":sum(len(r["license_paths"]) for r in sources),
             "binary_source_correspondence_verified":False,
             "transitive_dependency_review_complete":False}
 
