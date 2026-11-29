@@ -90,6 +90,8 @@ def install(root, asset, data, seen):
                 raise ValueError("El archivo seleccionado no es un NRO/OVL")
             write_file(root, asset["destination"], payload, seen)
     elif asset["format"] == "file":
+        if Path(asset["destination"]).suffix.casefold() in (".nro", ".ovl") and data[16:20] != b"NRO0":
+            raise ValueError("Cabecera NRO/OVL invalida")
         write_file(root, asset["destination"], data, seen)
     else:
         raise ValueError("Formato no admitido")

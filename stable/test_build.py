@@ -31,6 +31,20 @@ class StableBuildTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 write_file(root, "A.bin", b"a", seen)
 
+    def test_direct_nro_header(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            asset = {"format":"file","destination":"switch/test.nro"}
+            invalid = b"not nro"
+            asset["sha256"] = hashlib.sha256(invalid).hexdigest()
+            with self.assertRaises(ValueError):
+                install(root,asset,invalid,{})
+            self.assertFalse((root/"switch/test.nro").exists())
+            valid = b"\x00"*16+b"NRO0"+b"sample"
+            asset["sha256"] = hashlib.sha256(valid).hexdigest()
+            install(root,asset,valid,{})
+            self.assertEqual((root/"switch/test.nro").read_bytes(),valid)
+
     def test_zip(self):
         stream = io.BytesIO()
         with zipfile.ZipFile(stream, "w") as archive:

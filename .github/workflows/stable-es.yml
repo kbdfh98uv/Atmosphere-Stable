@@ -346,3 +346,14 @@ jobs:
           name: hekate-nyx-es-accented-validation
           path: accented-kit/
           if-no-files-found: error
+  tencent-prerelease-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Auditar ZIP histórico sin instalarlo
+        run: python3 scripts/audit_tencent_prerelease.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tencent-prerelease-audit
+          path: tencent-audit.json
+          if-no-files-found: error

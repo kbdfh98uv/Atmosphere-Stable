@@ -143,8 +143,9 @@
     {
       "name": "N-Xplorer",
       "version": "2025.11.15",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-local-development-prerelease",
+      "translation": "pending",
+      "asset_id": "n-xplorer"
     },
     {
       "name": "NX Activity Log",
@@ -170,7 +171,7 @@
     {
       "name": "Tencent Switcher GUI",
       "version": "0.1.2",
-      "review": "pending",
+      "review": "prerelease-found-digest-audit-pending",
       "translation": "pending"
     },
     {
@@ -519,6 +520,19 @@
       "translation": "pending",
       "autostart": false,
       "license": "pending"
+    },
+    {
+      "id": "n-xplorer",
+      "version": "0.7.1-crash-fix (2025-11-15 recompile)",
+      "source": "Craftyawesome/N-Xplorer",
+      "url": "https://github.com/Craftyawesome/N-Xplorer/releases/download/0.7.1-crash-fix/N-Xplorer.nro",
+      "sha256": "6514c5215a6db067044fa16a5e0ff4cd77519b72c10097ed642836aa667941b0",
+      "format": "file",
+      "destination": "switch/N-Xplorer/N-Xplorer.nro",
+      "translation": "pending",
+      "redistribution": "blocked-license-not-found",
+      "release_asset_id": 316929259,
+      "prerelease": true
     }
   ],
   "optional_dbi_assets": [
