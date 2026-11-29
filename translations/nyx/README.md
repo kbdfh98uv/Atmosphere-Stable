@@ -13,3 +13,7 @@ Original: CTCaer/hekate commit 8e1392df4569ac501a115867056b13c361429e9e, Hekate 
 El script exige los SHA-256 exactos de los cuatro originales. No modifica ningún archivo hasta que todas las validaciones previas pasan. La CI comprueba que la localización se aplica al commit fijado; aún no compila el binario. El ensamblador de distribución sigue usando Nyx oficial sin cambios hasta validar la edición localizada.
 
 Licencia del código upstream: GPL-2.0. Crédito: CTCaer y colaboradores.
+
+## Segunda fase: Hekate ESP
+
+Referencia: [LopezTutoriales/Hekate-ESP](https://github.com/LopezTutoriales/Hekate-ESP/tree/e3b4fbdab79d4ee57d9eff6325d19958c1b41107), Hekate 6.5.2 / Nyx 1.9.2, GPL-2.0. A partir de la comparación de ambos ZIP se seleccionaron 95 llamadas de presentación, adaptando la redacción y conservando los símbolos, argumentos, colores y saltos de línea. Total: 136 sustituciones en 9 archivos. No se traslada código funcional de la versión antigua. Se mantienen ASCII y las fuentes oficiales por ahora. Falta compilar y revisar la interfaz en hardware. Atribución: LopezTutoriales y colaboradores; CTCaer y colaboradores.

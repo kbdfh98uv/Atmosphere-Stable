@@ -52,5 +52,5 @@ jobs:
       - name: Comprobar alcance de cambios
         run: |
           git -C hekate-source diff --check
-          test "$(git -C hekate-source diff --name-only | wc -l)" -eq 4
+          test "$(git -C hekate-source diff --name-only | wc -l)" -eq 9
           git -C hekate-source diff --stat

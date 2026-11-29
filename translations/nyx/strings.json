@@ -2,7 +2,7 @@
   "source_repository": "CTCaer/hekate",
   "source_commit": "8e1392df4569ac501a115867056b13c361429e9e",
   "version": "6.5.5 / 1.9.5",
-  "status": "partial-ascii",
+  "status": "partial-ascii-expanded",
   "files": [
     {
       "path": "nyx/nyx_gui/frontend/gui.c",
@@ -55,6 +55,46 @@
         [
           "SYMBOL_SETTINGS\" Options\"",
           "SYMBOL_SETTINGS\" Opciones\""
+        ],
+        [
+          "lv_mbox_set_text(mbox, SYMBOL_CAMERA\"  #FFDD00 Saving screenshot...#\");",
+          "lv_mbox_set_text(mbox, SYMBOL_CAMERA\"  #FFDD00 Guardando captura...#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, SYMBOL_CAMERA\"  #96FF00 Screenshot saved!#\");",
+          "lv_mbox_set_text(mbox, SYMBOL_CAMERA\"  #96FF00 Captura guardada!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, SYMBOL_WARNING\"  #FFDD00 Screenshot failed!#\");",
+          "lv_mbox_set_text(mbox, SYMBOL_WARNING\"  #FFDD00 Error de captura!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"\\n#FF8000 SD card was removed!#\\n\\n#96FF00 Nyx will reload after inserting it.#\\n\\nReminder that you can use UMS instead of removing it.\\n\");",
+          "lv_mbox_set_text(mbox, \"\\n#FF8000 Tarjeta SD retirada!#\\n\\n#96FF00 Nyx se recargara al insertarla.#\\n\\nRecuerda que puedes usar UMS en vez de retirarla.\\n\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Choose where to reboot:#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Elige donde reiniciar:#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"Select a payload to launch:\");",
+          "lv_mbox_set_text(mbox, \"Selecciona un payload:\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FFDD00 Failed to init SD!#\");",
+          "lv_mbox_set_text(mbox, \"#FFDD00 Error al iniciar la SD!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 hekate Configuration#\\n\\n#96FF00 The configuration was saved to sd card!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Hekate#\\n\\n#96FF00 Configuracion guardada en la SD!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 hekate Configuration#\\n\\n#FFDD00 Failed to save the configuration#\\n#FFDD00 to sd card!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Hekate#\\n\\n#FFDD00 Error al guardar la configuracion#\\n#FFDD00 en la SD!#\");"
+        ],
+        [
+          "lv_label_set_static_text(lbl_mid, \"Save Options\");",
+          "lv_label_set_static_text(lbl_mid, \"Guardar ajustes\");"
         ]
       ]
     },
@@ -113,6 +153,42 @@
         [
           "lv_label_set_static_text(label_txt3, \"Others\")",
           "lv_label_set_static_text(label_txt3, \"Otros\")"
+        ],
+        [
+          "lv_label_set_static_text(lbl_tip, \"Note: To end it, press #C7EA46 L3# + #C7EA46 HOME# or remove the cable.\");",
+          "lv_label_set_static_text(lbl_tip, \"Nota: Para terminar, pulsa #C7EA46 L3# + #C7EA46 HOME# o retira el cable.\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 USB Mass Storage#\\n\\n#FFFF00 Error mounting SD Card!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Almacenamiento USB#\\n\\n#FFFF00 Error al montar la SD!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 USB Mass Storage#\\n\\n#FFFF00 No emuMMC found active!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Almacenamiento USB#\\n\\n#FFFF00 No hay emuMMC activa!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 USB Mass Storage#\\n\\n#FFFF00 Active emuMMC is not partition based!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Almacenamiento USB#\\n\\n#FFFF00 emuMMC activa no basada en particion!#\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_CIRCUIT\"  Gamepad\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_CIRCUIT\"  Mando\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc, \"#00DDFF Traversing all SD card files!#\\nThis may take some time...\");",
+          "lv_label_set_text(lb_desc, \"#00DDFF Revisando los archivos de la SD!#\\nEsto puede tardar...\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#C7EA46 The touchscreen calibration finished!\");",
+          "lv_mbox_set_text(mbox, \"#C7EA46 Calibracion de pantalla finalizada!\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FFFF00 The touchscreen calibration failed!\");",
+          "lv_mbox_set_text(mbox, \"#FFFF00 Error al calibrar la pantalla!\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc, \"#FFDD00 Failed to init eMMC!#\");",
+          "lv_label_set_text(lb_desc, \"#FFDD00 Error al iniciar eMMC!#\");"
         ]
       ]
     },
@@ -135,6 +211,38 @@
         [
           "SYMBOL_BATTERY_FULL\"  Battery\"",
           "SYMBOL_BATTERY_FULL\"  Carga\""
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#C7EA46 CAL0 Info#\");",
+          "lv_mbox_set_text(mbox, \"#C7EA46 Info CAL0#\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc, \"#FFDD00 CAL0 is corrupt or wrong keys!#\\n\");",
+          "lv_label_set_text(lb_desc, \"#FFDD00 CAL0 corrupto o claves incorrectas!#\\n\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#C7EA46 Sandisk Device Report#\");",
+          "lv_mbox_set_text(mbox, \"#C7EA46 Informe del dispositivo Sandisk#\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc, \"#FFDD00 Device Report not supported!#\");",
+          "lv_label_set_text(lb_desc, \"#FFDD00 Informe no compatible!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FFDD00 Failed to init Storage!#\");",
+          "lv_mbox_set_text(mbox, \"#FFDD00 Error al iniciar almacenamiento!#\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc, \"#D4FF00 Please wait...#\");",
+          "lv_label_set_text(lb_desc, \"#D4FF00 Espera...#\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc3, \"#D4FF00 Acquiring info...#\");",
+          "lv_label_set_text(lb_desc3, \"#D4FF00 Obteniendo info...#\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  KFuses\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  KFusibles\");"
         ]
       ]
     },
@@ -189,8 +297,315 @@
         [
           "SYMBOL_BRIGHTNESS\" Backlight\"",
           "SYMBOL_BRIGHTNESS\" Brillo\""
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Nyx Configuration#\\n\\n#96FF00 The configuration was saved to sd card!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Nyx#\\n\\n#96FF00 Configuracion guardada en la SD!#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Nyx Configuration#\\n\\n#FFDD00 Failed to save the configuration#\\n#FFDD00 to sd card!#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Nyx#\\n\\n#FFDD00 Error al guardar la configuracion#\\n#FFDD00 en la SD!#\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt2, \"Customize #C7EA46 Theme# and #C7EA46 Accent# colors in Nyx.\\n\");",
+          "lv_label_set_static_text(label_txt2, \"Define los colores de #C7EA46 Tema# y #C7EA46 Acento# de Nyx.\\n\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt, SYMBOL_MODULES_ALT\" Data Verification\");",
+          "lv_label_set_static_text(label_txt, SYMBOL_MODULES_ALT\" Verificacion de datos\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt2, \"Choose which boot entry or payload to automatically boot\\nwhen injecting.\");",
+          "lv_label_set_static_text(label_txt2, \"Elige la entrada o payload que iniciara\\nal inyectar el cargador.\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt, SYMBOL_CLOCK\" Boot Time Delay  \");",
+          "lv_label_set_static_text(label_txt, SYMBOL_CLOCK\" Retardo de inicio  \");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt2, \"Set backlight brightness.\\n\\n\");",
+          "lv_label_set_static_text(label_txt2, \"Ajusta el brillo de la pantalla.\\n\\n\");"
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/fe_emmc_tools.c",
+      "sha256": "7121148e4edd99b8e9c9127e38132cae1b80de6c56e115ae4de3e9d18a96a24c",
+      "replacements": [
+        [
+          "lv_label_set_text(gui->label_info, \"Checking for available free space...\");",
+          "lv_label_set_text(gui->label_info, \"Comprobando espacio libre...\");"
+        ],
+        [
+          "lv_label_set_text(gui->label_info, \"#FFDD00 Restore operation was aborted!#\");",
+          "lv_label_set_text(gui->label_info, \"#FFDD00 Restauracion cancelada!#\");"
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/fe_emummc_tools.c",
+      "sha256": "045bfd5284fba054a9ba693959752e799a1b4e7365d1a337b3aafa389dfb0508",
+      "replacements": [
+        [
+          "lv_label_set_text(gui->label_info, \"Checking for available free space...\");",
+          "lv_label_set_text(gui->label_info, \"Comprobando espacio libre...\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#C7EA46 BIS Keys Generation#\");",
+          "lv_mbox_set_text(mbox, \"#C7EA46 Generacion de claves BIS#\");"
+        ],
+        [
+          "lv_label_set_text(lb_desc, \"#FFDD00 BIS keys validation failed!#\\n\");",
+          "lv_label_set_text(lb_desc, \"#FFDD00 Error al validar claves BIS!#\\n\");"
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_emmc_tools.c",
+      "sha256": "983871803ce104e288463accc9c0f8b06098c14975c60509fd00a905082ad85e",
+      "replacements": [
+        [
+          "lv_label_set_static_text(label_txt, \"Full\");",
+          "lv_label_set_static_text(label_txt, \"Completo\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"GPP Partitions\");",
+          "lv_label_set_static_text(label_txt3, \"Particiones GPP\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_UPLOAD\"  eMMC BOOT0 & BOOT1\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_UPLOAD\"  eMMC BOOT0 y BOOT1\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  eMMC BOOT0 & BOOT1\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  eMMC BOOT0 y BOOT1\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_MODULES\"  eMMC ALL\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_MODULES\"  eMMC completa\");"
+        ],
+        [
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_UPLOAD\"  eMMC BOOT0 & BOOT1\");",
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_UPLOAD\"  eMMC BOOT0 y BOOT1\");"
+        ],
+        [
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_DOWNLOAD\"  eMMC BOOT0 & BOOT1\");",
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_DOWNLOAD\"  eMMC BOOT0 y BOOT1\");"
+        ],
+        [
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_UPLOAD\"  SD emuMMC BOOT0 & BOOT1\");",
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_UPLOAD\"  SD emuMMC BOOT0 y BOOT1\");"
+        ],
+        [
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_DOWNLOAD\"  SD emuMMC BOOT0 & BOOT1\");",
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_boot, NULL), SYMBOL_DOWNLOAD\"  SD emuMMC BOOT0 y BOOT1\");"
+        ],
+        [
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_sys, NULL), SYMBOL_MODULES\"  eMMC ALL\");",
+          "lv_label_set_static_text(lv_obj_get_child(emmc_btn_ctxt.emmc_sys, NULL), SYMBOL_MODULES\"  eMMC completa\");"
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_emummc_tools.c",
+      "sha256": "f0c1ada0d127d33f50a8a0b7552b25c5362c1aa2c973cb9a93651f05fb94006b",
+      "replacements": [
+        [
+          "lv_label_set_static_text(label_txt, \"SD Raw Partitions\");",
+          "lv_label_set_static_text(label_txt, \"Particiones SD\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"SD File Based\");",
+          "lv_label_set_static_text(label_txt3, \"Archivos en SD\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt, \"emuMMC Info & Selection\");",
+          "lv_label_set_static_text(label_txt, \"Info y seleccion emuMMC\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt2, \"emuMMC is disabled and eMMC will be used for boot.\\n\\n\\n\");",
+          "lv_label_set_static_text(label_txt2, \"emuMMC desactivada. Se usara eMMC para arrancar.\\n\\n\\n\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_SETTINGS\"  Change emuMMC\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_SETTINGS\"  Cambiar emuMMC\");"
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"emuMMC Tools\");",
+          "lv_label_set_static_text(label_txt3, \"Herramientas de emuMMC\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_DRIVE\"  Create emuMMC\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_DRIVE\"  Crear emuMMC\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  Migrate emuMMC\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  Migrar emuMMC\");"
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_tools_partition_manager.c",
+      "sha256": "6334713dd27c6866dd0c50432b61983348a081918193b43cea92cb2aff3ab009",
+      "replacements": [
+        [
+          "lv_label_set_text(lbl_status, \"#C7EA46 Status:# Flashing Linux...\");",
+          "lv_label_set_text(lbl_status, \"#C7EA46 Estado:# Instalando Linux...\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Failed to open 1st part!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se pudo abrir la primera parte!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Reading from SD!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Lectura de SD!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Writing to SD!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Escritura en SD!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Installation files not found!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encuentran archivos de instalacion!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No partition found!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro la particion!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# The image is not aligned to 4 MiB!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Imagen no alineada a 4 MiB!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# The image is bigger than the partition!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Imagen mayor que la particion!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No Android GPT was found!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro GPT de Android!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#00DDFF Status:# Initializing Ramdisk...\");",
+          "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Inicializando Ramdisk...\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Failed to initialize Ramdisk!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se pudo iniciar Ramdisk!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#00DDFF Status:# Backing up files...\");",
+          "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Respaldando archivos...\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Failed to back up files!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se pudo respaldar archivos!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Failed to back up files!\\nBootloader folder exceeds 1.2GB or corrupt!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se pudo respaldar archivos!\\nCarpeta bootloader supera 1.2GB o esta corrupta!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#00DDFF Status:# Formatting FAT32 partition...\");",
+          "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Formateando particion FAT32...\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#00DDFF Status:# Restored files but the operation failed!\");",
+          "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Archivos restaurados, pero la operacion fallo!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#00DDFF Status:# Initializing...\");",
+          "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Inicializando...\");"
+        ],
+        [
+          "lv_label_set_text(lbl_extra, \"#FFDD00 Failed to init eMMC!#\");",
+          "lv_label_set_text(lbl_extra, \"#FFDD00 Error al iniciar eMMC!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl_extra, \"#FFDD00 For formatting USER partition,#\\n#FFDD00 BIS keys are needed!#\");",
+          "lv_label_set_text(lbl_extra, \"#FFDD00 Para formatear la particion USER,#\\n#FFDD00 se necesitan las claves BIS!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#00DDFF Status:# Formatting USER partition...\");",
+          "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Formateando particion USER...\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Partition Manager#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Gestor de particiones#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Android Partitioning#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Particionando Android#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"Analyzing SD card usage. This might take a while...\");",
+          "lv_mbox_set_text(mbox, \"Analizando uso de la SD. Esto puede tardar...\");"
+        ],
+        [
+          "lv_label_set_text(lbl_part, \"#00DDFF Current MBR partition layout:#\");",
+          "lv_label_set_text(lbl_part, \"#00DDFF Esquema actual de particiones MBR:#\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Fix Hybrid MBR#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Reparar MBR hibrido#\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Failed to init SD!#\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Error al iniciar SD!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Warning:# No valid GPT was found!\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Aviso:# No se encontro una GPT valida!\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#96FF00 Warning:# The Hybrid MBR needs no change!#\");",
+          "lv_label_set_text(lbl_status, \"#96FF00 Aviso:# MBR hibrido no requiere cambios!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#96FF00 The new Hybrid MBR was written successfully!#\");",
+          "lv_label_set_text(lbl_status, \"#96FF00 Nuevo MBR hibrido escrito correctamente!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl_status, \"#FFDD00 Warning: The Hybrid MBR Fix was canceled!#\");",
+          "lv_label_set_text(lbl_status, \"#FFDD00 Aviso: Reparacion de MBR cancelada!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl, \"#FFDD00 Failed to init SD!#\");",
+          "lv_label_set_text(lbl, \"#FFDD00 Error al iniciar SD!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl, \"#FFDD00 Failed to init eMMC!#\");",
+          "lv_label_set_text(lbl, \"#FFDD00 Error al iniciar eMMC!#\");"
+        ],
+        [
+          "lv_label_set_text(lbl, \"Choose #FFDD00 new# partition layout:\");",
+          "lv_label_set_text(lbl, \"Elige el #FFDD00 nuevo# esquema de particiones:\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Flash Linux\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Instalar Linux\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Flash Android\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Instalar Android\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Flash Android 11\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Instalar Android 11\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Flash Android 13+\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_DOWNLOAD\"  Instalar Android 13+\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, SYMBOL_SD\"  Next Step\");",
+          "lv_label_set_static_text(label_btn, SYMBOL_SD\"  Siguiente\");"
         ]
       ]
     }
-  ]
+  ],
+  "translation_reference": {
+    "repository": "LopezTutoriales/Hekate-ESP",
+    "commit": "e3b4fbdab79d4ee57d9eff6325d19958c1b41107",
+    "license": "GPL-2.0"
+  }
 }
