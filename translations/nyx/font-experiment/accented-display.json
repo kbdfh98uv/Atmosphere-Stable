@@ -75,6 +75,12 @@
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite calibrar la pantalla tactil.\\n\"\n\t\t\"#FF8000 Puede solucionar problemas tactiles en Nyx y HOS.#\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite calibrar la pantalla t\\362ctil.\\n\"\n\t\t\"#FF8000 Puede solucionar problemas t\\362ctiles en Nyx y HOS.#\");",
           "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM ahora #C7EA46 ACTIVADO!#\\n\\n\"\n\t\t\t\"Ahora puedes entrar en RCM pulsando solo #FF8000 POWER#.\\n\"\n\t\t\t\"Pulsa de nuevo el boton AutoRCM para desactivarlo.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM ahora #C7EA46 ACTIVADO!#\\n\\n\"\n\t\t\t\"Ahora puedes entrar en RCM pulsando solo #FF8000 POWER#.\\n\"\n\t\t\t\"Pulsa de nuevo el bot\\365n AutoRCM para desactivarlo.\");",
+          "count": 1,
+          "kind": "display-call"
         }
       ]
     },
@@ -115,6 +121,12 @@
           "old": "lv_label_set_static_text(label_txt6,\n\t\t\"Consulta informacion de la bateria y su cargador.\\n\"\n\t\t\"Tambien puedes extraer los registros del cargador.\\n\");",
           "new": "lv_label_set_static_text(label_txt6,\n\t\t\"Consulta informaci\\365n de la bater\\364a y su cargador.\\n\"\n\t\t\"Tambi\\363n puedes extraer los registros del cargador.\\n\");",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Consulta y extrae #C7EA46 Fuses# y #C7EA46 KFuses# en cache.\\n\"\n\t\t\"Fuses contienen datos del SoC/SKU y KFuses claves HDCP.\\n\"\n\t\t\"Consulta tambien #C7EA46 DRAM#, #C7EA46 Pantalla# y #C7EA46 Panel tactil#.\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Consulta y extrae #C7EA46 Fuses# y #C7EA46 KFuses# en cach\\363.\\n\"\n\t\t\"Fuses contienen datos del SoC/SKU y KFuses claves HDCP.\\n\"\n\t\t\"Consulta tambi\\363n #C7EA46 DRAM#, #C7EA46 Pantalla# y #C7EA46 Panel t\\362ctil#.\");",
+          "count": 1,
+          "kind": "display-call"
         }
       ]
     },
@@ -165,6 +177,60 @@
           "old": "lv_label_set_text(gui->label_info, \"#FFDD00 Restauracion cancelada!#\");",
           "new": "lv_label_set_text(gui->label_info, \"#FFDD00 Restauraci\\365n cancelada!#\");",
           "count": 1
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"#FFDD00 Verificacion cancelada!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"#FFDD00 Verificaci\\365n cancelada!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 Archivo ausente o ilegible!#\\n#FFDD00 Error de verificacion..#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Archivo ausente o ilegible!#\\n#FFDD00 Error de verificaci\\365n..#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 No se encontro particion...#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 No se encontr\\365 particion...#\\n\");",
+          "count": 2,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 Espacio libre SD:# %d MiB\\n#96FF00 Tamano total copia:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Espacio libre SD:# %d MiB\\n#96FF00 Tama\\370o total copia:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Duracion: %dm %ds.\\n#96FF00 Terminado y verificado!#\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duraci\\365n: %dm %ds.\\n#96FF00 Terminado y verificado!#\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Duracion: %dm %ds.\\nTerminado!\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duraci\\365n: %dm %ds.\\nTerminado!\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Duracion: %dm %ds.\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duraci\\365n: %dm %ds.\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\nSin archivo unico. Buscando partes...\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\nSin archivo \\366nico. Buscando partes...\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 El archivo debe ser#\\n#FFDD00 multiplo de 4 MiB.#\\n#FFDD00 Cancelando...#\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 El archivo debe ser#\\n#FFDD00 m\\366ltiplo de 4 MiB.#\\n#FFDD00 Cancelando...#\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -175,6 +241,24 @@
           "old": "lv_mbox_set_text(mbox, \"#C7EA46 Generacion de claves BIS#\");",
           "new": "lv_mbox_set_text(mbox, \"#C7EA46 Generaci\\365n de claves BIS#\");",
           "count": 1
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 Espacio libre SD:# %d MiB\\n#96FF00 Tamano total:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Espacio libre SD:# %d MiB\\n#96FF00 Tama\\370o total:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Duracion: %dm %ds.\\nTerminado!\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duraci\\365n: %dm %ds.\\nTerminado!\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Duracion: %dm %ds.\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duraci\\365n: %dm %ds.\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-buffer"
         }
       ]
     },

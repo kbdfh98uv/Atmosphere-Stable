@@ -39,8 +39,18 @@ def patch(source):
         labels = path.read_text(encoding="utf-8")
         for rule in item["rules"]:
             old, new, expected = rule["old"], rule["new"], rule["count"]
-            if not re.match(r'^lv_(?:label_set_(?:static_)?text|mbox_set_text)\(', old):
-                raise ValueError("Not a display call")
+            direct = re.match(r'^lv_(?:label_set_(?:static_)?text|mbox_set_text)\(', old)
+            buffer = (rule.get("kind") == "display-buffer"
+                      and path.name in ("fe_emmc_tools.c", "fe_emummc_tools.c")
+                      and re.match(r'^(?:s_printf|strcpy|strcat)\(\s*(?:gui->txt_buf|txt_buf)(?:\s*\+\s*orig_msg_len)?\s*,', old))
+            if not (direct or buffer):
+                raise ValueError("Not a reviewed display call or buffer")
+            if buffer:
+                old_literals = re.findall(literal, old)
+                new_literals = re.findall(literal, new)
+                decoded = [re.sub(r'\\(?:36[2-7]|37[0-2])', 'x', s) for s in new_literals]
+                if len(decoded) != len(old_literals) or any(len(b) > len(a) for a, b in zip(old_literals, decoded)):
+                    raise ValueError("Display buffer grew")
             if re.sub(literal, '""', old) != re.sub(literal, '""', new):
                 raise ValueError("Nonliteral syntax changed")
             old_escapes = re.findall(escapes, old)

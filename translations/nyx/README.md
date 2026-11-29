@@ -67,3 +67,5 @@ CI anterior 46300577663 completado correctamente, incluido el prototipo de acent
 Se sincroniza también la regla acentuada de identificación microSD con las cuatro etiquetas nuevas, manteniendo el prototipo compatible con el manifiesto base. Se añade una tilde adicional en potencia máxima.
 
 Fase 19: integración de la variante acentuada en el kit experimental independiente, sin sustituir el Nyx ASCII por defecto. Consulte stable/PHASE-19.md.
+
+Fase 20: 106 sustituciones adicionales, 388 acumuladas. 20 reglas nuevas acentuadas. Ver stable/PHASE-20.md.

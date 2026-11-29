@@ -145,7 +145,7 @@ jobs:
         run: |
           python3 scripts/localize_hekate.py hekate-text
           git -C hekate-text diff --check
-          test "$(git -C hekate-text diff --name-only | wc -l)" -eq 3
+          test "$(git -C hekate-text diff --name-only | wc -l)" -eq 12
           mkdir -p hekate-artifact
           git -C hekate-text diff > hekate-artifact/hekate-es.patch
           cp hekate-text/LICENSE hekate-artifact/LICENSE

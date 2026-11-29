@@ -408,6 +408,18 @@
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite reparar el bit de archivo en todas las carpetas, incluidas\\n\"\n\t\t\"las carpetas \\'Nintendo\\' de la raiz y de emuMMC.\\n\"\n\t\t\"#C7EA46 Establece el bit de archivo en carpetas con nombre ##FF8000 .[ext]#\\n\"\n\t\t\"#FF8000 Usa esta opcion si aparecen mensajes de corrupcion.#\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM is now #C7EA46 ENABLED!#\\n\\n\"\n\t\t\t\"You can now automatically enter RCM by only pressing #FF8000 POWER#.\\n\"\n\t\t\t\"Use the AutoRCM button here again if you want to remove it later on.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM ahora #C7EA46 ACTIVADO!#\\n\\n\"\n\t\t\t\"Ahora puedes entrar en RCM pulsando solo #FF8000 POWER#.\\n\"\n\t\t\t\"Pulsa de nuevo el boton AutoRCM para desactivarlo.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM is now #FF8000 DISABLED!#\\n\\n\"\n\t\t\t\"The boot process is now normal and you need the #FF8000 VOL+# + #FF8000 HOME# (jig) combo to enter RCM.\\n\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"AutoRCM ahora #FF8000 DESACTIVADO!#\\n\\n\"\n\t\t\t\"El arranque es normal. Usa #FF8000 VOL+# + #FF8000 HOME# (jig) para entrar en RCM.\\n\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -603,6 +615,12 @@
           "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"Rev. HW:\\n\"\n\t\t\"Rev. FW:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Potencia max.:\\n\"\n\t\t\"Bus inicial:\"\n\t);",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"View and dump the cached #C7EA46 Fuses# and #C7EA46 KFuses#.\\n\"\n\t\t\"Fuses contain info about the SoC/SKU and KFuses HDCP keys.\\n\"\n\t\t\"You can also see info about #C7EA46 DRAM#, #C7EA46 Screen# and #C7EA46 Touch panel#.\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Consulta y extrae #C7EA46 Fuses# y #C7EA46 KFuses# en cache.\\n\"\n\t\t\"Fuses contienen datos del SoC/SKU y KFuses claves HDCP.\\n\"\n\t\t\"Consulta tambien #C7EA46 DRAM#, #C7EA46 Pantalla# y #C7EA46 Panel tactil#.\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -795,7 +813,224 @@
           "lv_label_set_text(gui->label_info, \"#FFDD00 Restauracion cancelada!#\");"
         ]
       ],
-      "counted_replacements": []
+      "counted_replacements": [
+        {
+          "old": "lv_label_set_text(gui->label_info, \"#FFDD00 Failed to init SD!#\");",
+          "new": "lv_label_set_text(gui->label_info, \"#FFDD00 Error al iniciar SD!#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(gui->label_info, \"#FFDD00 Failed to init eMMC!#\");",
+          "new": "lv_label_set_text(gui->label_info, \"#FFDD00 Error al iniciar eMMC!#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"#FFDD00 Verification was cancelled!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"#FFDD00 Verificacion cancelada!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 File not found or could not be loaded!#\\n#FFDD00 Verification failed..#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Archivo ausente o ilegible!#\\n#FFDD00 Error de verificacion..#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 Failed to find a partition...#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 No se encontro particion...#\\n\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 SD Card free space:# %d MiB\\n#96FF00 Total backup size:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Espacio libre SD:# %d MiB\\n#96FF00 Tamano total copia:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFBA00 Free space is smaller than backup size.#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFBA00 Espacio libre insuficiente para copia.#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"#FFDD00 Not enough free space for Partial Backup!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"#FFDD00 Espacio insuficiente para copia parcial!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#AEFD14 Partial Backup in progress. Continuing...#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#AEFD14 Copia parcial en curso. Continuando...#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 Not enough free space for Partial Backup!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Espacio insuficiente para copia parcial!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFBA00 Partial Backup enabled (%d MiB parts)...#\\n\", multipartSplitSize >> 20);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFBA00 Copia parcial activa (partes %d MiB)...#\\n\", multipartSplitSize >> 20);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 Filepath:#\\n%s\\n#96FF00 Filename:# #FF8000 %s#\",\n\t\tgui->base_path, outFilename + strlen(gui->base_path));",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Ruta:#\\n%s\\n#96FF00 Archivo:# #FF8000 %s#\",\n\t\tgui->base_path, outFilename + strlen(gui->base_path));",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) while creating#\\n#FFDD00 %s#\\n\", res, outFilename);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) al crear#\\n#FFDD00 %s#\\n\", res, outFilename);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 Please try again...#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Reintenta...#\\n\");",
+          "count": 4,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF0000 Error creating partial.idx file!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF0000 Error al crear partial.idx!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"#FF0000 Aborting...#\\nPlease try again...\\n\");",
+          "new": "strcpy(gui->txt_buf, \"#FF0000 Cancelando...#\\nReintenta...\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 Fatal error (%d) when writing to SD Card#\\nPlease try again...\\n\", res);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 Error fatal (%d) al escribir en SD#\\nReintenta...\\n\", res);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 The backup was cancelled!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Copia cancelada!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\t\ti, bootPart.name, bootPart.lba_start, bootPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\t\ti, bootPart.name, bootPart.lba_start, bootPart.lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(txt_buf, \"#FFDD00 Failed!#\\n\");",
+          "new": "strcpy(txt_buf, \"#FFDD00 Error!#\\n\");",
+          "count": 6,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\t\t\ti, part->name, part->lba_start, part->lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\t\t\ti, part->name, part->lba_start, part->lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Time taken: %dm %ds.\\n#96FF00 Finished and verified!#\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duracion: %dm %ds.\\n#96FF00 Terminado y verificado!#\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Time taken: %dm %ds.\\nFinished!\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duracion: %dm %ds.\\nTerminado!\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Time taken: %dm %ds.\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duracion: %dm %ds.\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\nNo single file, checking for part files...\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\nSin archivo unico. Buscando partes...\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 Filepath:#\\n%s\\n#96FF00 Filename:# #FF8000 %s#\",\n\t\t\tgui->base_path, outFilename + strlen(gui->base_path));",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Ruta:#\\n%s\\n#96FF00 Archivo:# #FF8000 %s#\",\n\t\t\tgui->base_path, outFilename + strlen(gui->base_path));",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 The split file must be a#\\n#FFDD00 multiple of 4 MiB.#\\n#FFDD00 Aborting...#\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 El archivo debe ser#\\n#FFDD00 multiplo de 4 MiB.#\\n#FFDD00 Cancelando...#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) while opening file. Continuing...#\\n\", res);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) al abrir archivo. Continuando...#\\n\", res);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) while opening file#\\n#FFDD00 %s!#\\n\", res, outFilename);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) al abrir archivo#\\n#FFDD00 %s!#\\n\", res, outFilename);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(txt_buf, \"#FFDD00 This may render the device inoperative!#\");",
+          "new": "strcpy(txt_buf, \"#FFDD00 Puede inutilizar la consola!#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(txt_buf, \"#FFDD00 This may render the emuMMC inoperative!#\");",
+          "new": "strcpy(txt_buf, \"#FFDD00 Puede inutilizar la emuMMC!#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n\\nOnly the 1st emuMMC found can be restored!\");",
+          "new": "strcat(txt_buf, \"\\n\\nSolo se restaura la primera emuMMC!\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, bootPart.name, bootPart.lba_start, bootPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, bootPart.name, bootPart.lba_start, bootPart.lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, part->name, part->lba_start, part->lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, part->name, part->lba_start, part->lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
     },
     {
       "path": "nyx/nyx_gui/frontend/fe_emummc_tools.c",
@@ -819,6 +1054,102 @@
           "old": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Close\", \"\\251\", \"\" };",
           "new": "static const char * mbox_btn_map[] = { \"\\251\", \"\\222Cerrar\", \"\\251\", \"\" };",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_text(gui->label_info, \"#FFDD00 Failed to init SD!#\");",
+          "new": "lv_label_set_text(gui->label_info, \"#FFDD00 Error al iniciar SD!#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(gui->label_info, \"#FFDD00 Failed to init eMMC!#\");",
+          "new": "lv_label_set_text(gui->label_info, \"#FFDD00 Error al iniciar eMMC!#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 SD Card free space:# %d MiB\\n#96FF00 Total size:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Espacio libre SD:# %d MiB\\n#96FF00 Tamano total:# %d MiB\\n\\n\",\n\t\t(u32)(sd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF),\n\t\ttotalSectors >> SECTORS_TO_MIB_COEFF);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFDD00 Not enough free space for file based emuMMC!#\\n\");",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFDD00 Sin espacio para emuMMC en archivos!#\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#96FF00 Filepath:#\\n%s\\n#96FF00 Filename:# #FF8000 %s#\",\n\t\tgui->base_path, outFilename + strlen(gui->base_path));",
+          "new": "s_printf(gui->txt_buf, \"#96FF00 Ruta:#\\n%s\\n#96FF00 Archivo:# #FF8000 %s#\",\n\t\tgui->base_path, outFilename + strlen(gui->base_path));",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) while creating#\\n#FFDD00 %s#\\n\", res, outFilename);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 Error (%d) al crear#\\n#FFDD00 %s#\\n\", res, outFilename);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#FF0000 Aborting...#\\nPlease try again...\\n\");",
+          "new": "s_printf(gui->txt_buf, \"#FF0000 Cancelando...#\\nReintenta...\\n\");",
+          "count": 3,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 Fatal error (%d) when writing to SD Card#\\nPlease try again...\\n\", res);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 Error fatal (%d) al escribir en SD#\\nReintenta...\\n\", res);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\ti, bootPart.name, bootPart.lba_start, bootPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\ti, bootPart.name, bootPart.lba_start, bootPart.lba_end);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FFDD00 Failed!#\\n\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Error!#\\n\");",
+          "count": 4,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\",\n\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Time taken: %dm %ds.\\nFinished!\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duracion: %dm %ds.\\nTerminado!\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"Time taken: %dm %ds.\", timer / 60, timer % 60);",
+          "new": "s_printf(txt_buf, \"Duracion: %dm %ds.\", timer / 60, timer % 60);",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"#FF0000 Failed (%d)!#\\nPlease try again...\\n\", mkfs_error);",
+          "new": "s_printf(gui->txt_buf, \"#FF0000 Failed (%d)!#\\nReintenta...\\n\", mkfs_error);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FF0000 No USER partition...#\\nPlease try again...\\n\");",
+          "new": "s_printf(gui->txt_buf, \"\\n#FF0000 No USER partition...#\\nReintenta...\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Range: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\",\n\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -1333,6 +1664,72 @@
           "old": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Note 1: Any partition existing after the selected ones gets removed from the table.\\n\"\n\t\t\t\"Note 2: The HOS USER partition gets formatted. A save data manager can be used to move them over.\\n\"\n\t\t\t\"Note 3: The #C7EA46 Flash Linux# and #C7EA46 Flash Android# will flash files if suitable partitions and installer files are found.\\n\");",
           "new": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Las particiones que sigan a las seleccionadas se eliminan de la tabla.\\n\"\n\t\t\t\"Nota 2: Se formatea la particion USER de HOS. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
           "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Linux Flasher#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Instalador Linux#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#C7EA46 Status:# Searching for files and partitions...\");",
+          "new": "lv_label_set_text(lbl_status, \"#C7EA46 Estado:# Buscando archivos y particiones...\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Android Flasher#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Instalador Android#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 SD Partition Manager#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Gestor particiones SD#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_paths[0], \"Please wait...\");",
+          "new": "lv_label_set_text(lbl_paths[0], \"Espera...\");",
+          "count": 3,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#00DDFF Status:# Restoring files...\");",
+          "new": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Restaurando archivos...\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Failed to restore files!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Error al restaurar archivos!\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#00DDFF Status:# Flashing partition table...\");",
+          "new": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Escribiendo tabla de particiones...\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#00DDFF Status:# Done!\");",
+          "new": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Listo!\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 eMMC Partition Manager#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Gestor particiones eMMC#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_extra, \"Please wait...\");",
+          "new": "lv_label_set_text(lbl_extra, \"Espera...\");",
+          "count": 3,
           "kind": "display-only"
         }
       ]

@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +21,12 @@ def translate(source):
             old, new, expected = rule["old"], rule["new"], rule["count"]
             if expected < 1 or text.count(old) != expected or not new.isascii():
                 raise ValueError(f"Regla no aplicable: {old}")
+            if rule.get("kind") == "display-only":
+                literal = r'"(?:\\.|[^"\\])*"'
+                tokens = r'\\(?:[0-7]{3}|x[0-9A-Fa-f]+|.)|%(?:[-+ 0-9.*lhz]*[A-Za-z%])'
+                if (re.sub(literal, '""', old) != re.sub(literal, '""', new)
+                        or re.findall(tokens, old) != re.findall(tokens, new)):
+                    raise ValueError("Display rule changes format or syntax")
             text = text.replace(old, new)
             count += expected
         changes.append((path, text.encode("utf-8")))

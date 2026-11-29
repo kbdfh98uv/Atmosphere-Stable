@@ -1,0 +1,66 @@
+{
+  "phase": 20,
+  "status": "partial-review",
+  "hekate": {
+    "new_display_rules": 67,
+    "total": 160,
+    "accented_new": 22,
+    "files": [
+      {
+        "path": "bootloader/main.c",
+        "n": 3,
+        "accent": 1
+      },
+      {
+        "path": "bootloader/frontend/fe_info.c",
+        "n": 20,
+        "accent": 7
+      },
+      {
+        "path": "bootloader/l4t/l4t.c",
+        "n": 2,
+        "accent": 1
+      },
+      {
+        "path": "bootloader/storage/emummc.c",
+        "n": 4,
+        "accent": 0
+      },
+      {
+        "path": "bootloader/gfx/tui.c",
+        "n": 3,
+        "accent": 2
+      },
+      {
+        "path": "bootloader/hos/pkg3.c",
+        "n": 2,
+        "accent": 0
+      },
+      {
+        "path": "bootloader/hos/hos.c",
+        "n": 18,
+        "accent": 4
+      },
+      {
+        "path": "bootloader/hos/hos_config.c",
+        "n": 1,
+        "accent": 0
+      },
+      {
+        "path": "bootloader/hos/pkg1.c",
+        "n": 3,
+        "accent": 0
+      },
+      {
+        "path": "bootloader/hos/secmon_exo.c",
+        "n": 4,
+        "accent": 2
+      },
+      {
+        "path": "bootloader/hos/pkg2.c",
+        "n": 7,
+        "accent": 4
+      }
+    ]
+  }
+}

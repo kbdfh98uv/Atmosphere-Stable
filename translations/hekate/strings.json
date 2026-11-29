@@ -220,6 +220,24 @@
           "old": "MDEF_HANDLER(\"About\", _about),",
           "new": "MDEF_HANDLER(\"Acerca de\", _about),",
           "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Color: %k####%k, Code: %02X\\n\\n\", color, TXT_CLR_DEFAULT, panic_status);",
+          "new": "gfx_printf(\"Color: %k####%k, Codigo: %02X\\n\\n\", color, TXT_CLR_DEFAULT, panic_status);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "MDEF_CAPTION(\"---- SoC Info ----\", TXT_CLR_CYAN_L),",
+          "new": "MDEF_CAPTION(\"---- Info. SoC ----\", TXT_CLR_CYAN_L),",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "MDEF_CAPTION(\"------ Misc ------\", TXT_CLR_CYAN_L),",
+          "new": "MDEF_CAPTION(\"------ Varios ------\", TXT_CLR_CYAN_L),",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -447,6 +465,438 @@
           "old": "gfx_printf(\"%k\\n\\nBattery Fuel Gauge Registers:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
           "new": "gfx_printf(\"%k\\n\\nRegistros medidor de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
           "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Retail\\n\");",
+          "new": "gfx_printf(\"Comercial\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Dev\\n\");",
+          "new": "gfx_printf(\"Desarrollo\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Sdram ID:    %d\\n\", fuse_read_dramid(true));",
+          "new": "gfx_printf(\"ID SDRAM:    %d\\n\", fuse_read_dramid(true));",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Burnt fuses: %d / 64\\n\", bit_count(fuse_read_odm(7)));",
+          "new": "gfx_printf(\"Fusibles quemados: %d / 64\\n\", bit_count(fuse_read_odm(7)));",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Secure key:  %08X%08X%08X%08X\\n\\n\\n\",\n\t\tbyte_swap_32(FUSE(FUSE_PRIVATE_KEY0)), byte_swap_32(FUSE(FUSE_PRIVATE_KEY1)),\n\t\tbyte_swap_32(FUSE(FUSE_PRIVATE_KEY2)), byte_swap_32(FUSE(FUSE_PRIVATE_KEY3)));",
+          "new": "gfx_printf(\"Clave segura:  %08X%08X%08X%08X\\n\\n\\n\",\n\t\tbyte_swap_32(FUSE(FUSE_PRIVATE_KEY0)), byte_swap_32(FUSE(FUSE_PRIVATE_KEY1)),\n\t\tbyte_swap_32(FUSE(FUSE_PRIVATE_KEY2)), byte_swap_32(FUSE(FUSE_PRIVATE_KEY3)));",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kFuse cache:\\n\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kCache fusibles:\\n\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\n\t\t\t\t\" Vendor ID:  %X\\n\"\n\t\t\t\t\" OEM ID:     %02X\\n\"\n\t\t\t\t\" Model:      %c%c%c%c%c%c\\n\"\n\t\t\t\t\" Prd Rev:    %X\\n\"\n\t\t\t\t\" S/N:        %04X\\n\"\n\t\t\t\t\" Month/Year: %02d/%04d\\n\\n\",\n\t\t\t\temmc_storage.cid.manfid, emmc_storage.cid.oemid,\n\t\t\t\temmc_storage.cid.prod_name[0], emmc_storage.cid.prod_name[1], emmc_storage.cid.prod_name[2],\n\t\t\t\temmc_storage.cid.prod_name[3], emmc_storage.cid.prod_name[4],\temmc_storage.cid.prod_name[5],\n\t\t\t\temmc_storage.cid.prv, emmc_storage.cid.serial, emmc_storage.cid.month, emmc_storage.cid.year);",
+          "new": "gfx_printf(\n\t\t\t\t\" ID fabricante:  %X\\n\"\n\t\t\t\t\" OEM ID:     %02X\\n\"\n\t\t\t\t\" Modelo:      %c%c%c%c%c%c\\n\"\n\t\t\t\t\" Rev. producto:    %X\\n\"\n\t\t\t\t\" S/N:        %04X\\n\"\n\t\t\t\t\" Mes/ano: %02d/%04d\\n\\n\",\n\t\t\t\temmc_storage.cid.manfid, emmc_storage.cid.oemid,\n\t\t\t\temmc_storage.cid.prod_name[0], emmc_storage.cid.prod_name[1], emmc_storage.cid.prod_name[2],\n\t\t\t\temmc_storage.cid.prod_name[3], emmc_storage.cid.prod_name[4],\temmc_storage.cid.prod_name[5],\n\t\t\t\temmc_storage.cid.prv, emmc_storage.cid.serial, emmc_storage.cid.month, emmc_storage.cid.year);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kExtended CSD V1.%d:%k\\n\",\n\t\t\t\tTXT_CLR_CYAN_L, emmc_storage.ext_csd.ext_struct, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kCSD extendido V1.%d:%k\\n\",\n\t\t\t\tTXT_CLR_CYAN_L, emmc_storage.ext_csd.ext_struct, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%keMMC Partitions:%k\\n\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kParticiones eMMC:%k\\n\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\" 1: %kBOOT0      %k\\n    Size: %5d KiB (LBA Sectors: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "new": "gfx_printf(\" 1: %kBOOT0      %k\\n    Tamano: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\" 2: %kBOOT1      %k\\n    Size: %5d KiB (LBA Sectors: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "new": "gfx_printf(\" 2: %kBOOT1      %k\\n    Tamano: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\" 3: %kRPMB       %k\\n    Size: %5d KiB (LBA Sectors: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\trpmb_size / 1024, rpmb_size / EMMC_BLOCKSIZE);",
+          "new": "gfx_printf(\" 3: %kRPMB       %k\\n    Tamano: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\trpmb_size / 1024, rpmb_size / EMMC_BLOCKSIZE);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\" 0: %kGPP (USER) %k\\n    Size: %5d MiB (LBA Sectors: 0x%07X)\\n\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\temmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
+          "new": "gfx_printf(\" 0: %kGPP (USER) %k\\n    Tamano: %5d MiB (Sectores LBA: 0x%07X)\\n\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\temmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kGPP (eMMC USER) partition table:%k\\n\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kTabla de particiones GPP (eMMC USER):%k\\n\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\" %02d: %k%s%k\\n     Size: % 5d MiB (LBA Sectors 0x%07X)\\n     LBA Range: %08X-%08X\\n\",\n\t\t\t\t\tgpp_idx++, TXT_CLR_GREENISH, part->name, TXT_CLR_DEFAULT, (part->lba_end - part->lba_start + 1) >> SECTORS_TO_MIB_COEFF,\n\t\t\t\t\tpart->lba_end - part->lba_start + 1, part->lba_start, part->lba_end);",
+          "new": "gfx_printf(\" %02d: %k%s%k\\n     Tamano: % 5d MiB (Sectores LBA 0x%07X)\\n     Rango LBA: %08X-%08X\\n\",\n\t\t\t\t\tgpp_idx++, TXT_CLR_GREENISH, part->name, TXT_CLR_DEFAULT, (part->lba_end - part->lba_start + 1) >> SECTORS_TO_MIB_COEFF,\n\t\t\t\t\tpart->lba_end - part->lba_start + 1, part->lba_start, part->lba_end);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kCard IDentification:%k\\n\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kIdentificacion de tarjeta:%k\\n\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\n\t\t\t\" Vendor ID:  %02x\\n\"\n\t\t\t\" OEM ID:     %c%c\\n\"\n\t\t\t\" Model:      %c%c%c%c%c\\n\"\n\t\t\t\" HW rev:     %X\\n\"\n\t\t\t\" FW rev:     %X\\n\"\n\t\t\t\" S/N:        %08x\\n\"\n\t\t\t\" Month/Year: %02d/%04d\\n\\n\",\n\t\t\tsd_storage.cid.manfid, (sd_storage.cid.oemid >> 8) & 0xFF, sd_storage.cid.oemid & 0xFF,\n\t\t\tsd_storage.cid.prod_name[0], sd_storage.cid.prod_name[1], sd_storage.cid.prod_name[2],\n\t\t\tsd_storage.cid.prod_name[3], sd_storage.cid.prod_name[4],\n\t\t\tsd_storage.cid.hwrev, sd_storage.cid.fwrev, sd_storage.cid.serial,\n\t\t\tsd_storage.cid.month, sd_storage.cid.year);",
+          "new": "gfx_printf(\n\t\t\t\" ID fabricante:  %02x\\n\"\n\t\t\t\" OEM ID:     %c%c\\n\"\n\t\t\t\" Modelo:      %c%c%c%c%c\\n\"\n\t\t\t\" HW rev:     %X\\n\"\n\t\t\t\" FW rev:     %X\\n\"\n\t\t\t\" S/N:        %08x\\n\"\n\t\t\t\" Mes/ano: %02d/%04d\\n\\n\",\n\t\t\tsd_storage.cid.manfid, (sd_storage.cid.oemid >> 8) & 0xFF, sd_storage.cid.oemid & 0xFF,\n\t\t\tsd_storage.cid.prod_name[0], sd_storage.cid.prod_name[1], sd_storage.cid.prod_name[2],\n\t\t\tsd_storage.cid.prod_name[3], sd_storage.cid.prod_name[4],\n\t\t\tsd_storage.cid.hwrev, sd_storage.cid.fwrev, sd_storage.cid.serial,\n\t\t\tsd_storage.cid.month, sd_storage.cid.year);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kCard-Specific Data V%d.0:%k\\n\", TXT_CLR_CYAN_L, sd_storage.csd.structure + 1, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kDatos de tarjeta V%d.0:%k\\n\", TXT_CLR_CYAN_L, sd_storage.csd.structure + 1, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kFound %s volume:%k\\n Free:    %d MiB\\n Cluster: %d KiB\\n\",\n\t\t\t\t\tTXT_CLR_CYAN_L, sd_fs.fs_type == FS_EXFAT ? \"exFAT\" : \"FAT32\", TXT_CLR_DEFAULT,\n\t\t\t\t\tsd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF, (sd_fs.csize > 1) ? (sd_fs.csize >> 1) : 512);",
+          "new": "gfx_printf(\"%kVolumen %s detectado:%k\\n Libre:    %d MiB\\n Cluster: %d KiB\\n\",\n\t\t\t\t\tTXT_CLR_CYAN_L, sd_fs.fs_type == FS_EXFAT ? \"exFAT\" : \"FAT32\", TXT_CLR_DEFAULT,\n\t\t\t\t\tsd_fs.free_clst * sd_fs.csize >> SECTORS_TO_MIB_COEFF, (sd_fs.csize > 1) ? (sd_fs.csize >> 1) : 512);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTFARGS(\"Failed to mount SD card (FatFS Error %d).\\n\"\n\t\t\t\t\"Make sure that a FAT partition exists..\", res);",
+          "new": "EPRINTFARGS(\"Error al montar SD (error FatFS %d).\\n\"\n\t\t\t\t\"Make sure that a FAT partition exists..\", res);",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/l4t/l4t.c",
+      "sha256": "869b34fdb5537f9637fb97eb8bbf41efcaad9665be0534583157fea725133bd3",
+      "rules": [
+        {
+          "old": "gfx_printf(\"%kL4T Error: %s!%sFailed to launch L4T!\\n%k\",\n\t\tTXT_CLR_ERROR, text, needs_update ? \"\\nUpdate bootloader folder!\\n\\n\" : \"\\n\\n\", TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kError L4T: %s!%sError al iniciar L4T!\\n%k\",\n\t\tTXT_CLR_ERROR, text, needs_update ? \"\\nUpdate bootloader folder!\\n\\n\" : \"\\n\\n\", TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"\\nPress POWER to continue.\\nPress VOL to go to the menu.\\n\");",
+          "new": "gfx_puts(\"\\nPulsa POWER para continuar.\\nPulsa VOL para volver al menu.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/storage/emummc.c",
+      "sha256": "bc92f01f444f00c45ce237926f595222f58875da4c74a5e0d98ded4b22b4a104",
+      "rules": [
+        {
+          "old": "EPRINTF(\"Failed to open eMMC folder.\");",
+          "new": "EPRINTF(\"Error al abrir carpeta eMMC.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"Failed to open emuMMC rawnand.\");",
+          "new": "EPRINTF(\"Error al abrir rawnand de emuMMC.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"Failed to open emuMMC image.\");",
+          "new": "EPRINTF(\"Error al abrir imagen emuMMC.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"Failed to read emuMMC image.\");",
+          "new": "EPRINTF(\"Error al leer imagen emuMMC.\");",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/gfx/tui.c",
+      "sha256": "79afe54d5cfad058f3a8123e64ae794a4ea31c9441bb482c34f57e41a322a6da",
+      "rules": [
+        {
+          "old": "gfx_printf(\"%K%k Battery: %d.%d%% (%d mV) - Charge:\", TXT_CLR_GREY_D, TXT_CLR_GREY,\n\t\t(battPercent >> 8) & 0xFF, (battPercent & 0xFF) / 26, battVoltCurr);",
+          "new": "gfx_printf(\"%K%k Bateria: %d.%d%% (%d mV) - Carga:\", TXT_CLR_GREY_D, TXT_CLR_GREY,\n\t\t(battPercent >> 8) & 0xFF, (battPercent & 0xFF) / 26, battVoltCurr);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%k Warning: %kNyx is missing!\", TXT_CLR_RED_D, TXT_CLR_GREY_M);",
+          "new": "gfx_printf(\"%k Aviso: %kFalta Nyx!\", TXT_CLR_RED_D, TXT_CLR_GREY_M);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%k VOL: Move up/down\\n PWR: Select option%k\", TXT_CLR_GREY_M, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%k VOL: Arriba/abajo\\n PWR: Elegir opcion%k\", TXT_CLR_GREY_M, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/pkg3.c",
+      "sha256": "3f7bea51eb575e634093dff5364ee203f0f95e69894d29669aad7c1b0bbb9070",
+      "rules": [
+        {
+          "old": "gfx_printf(\"Skipped %s.kip1 from PKG3\\n\", curr_pkg3_cnt[i].name);",
+          "new": "gfx_printf(\"Omitido %s.kip1 de PKG3\\n\", curr_pkg3_cnt[i].name);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Done!\\n\");",
+          "new": "gfx_printf(\"Listo!\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/hos.c",
+      "sha256": "6ceacbabc81fa6d644fa87248993001af8ca936d0c92dc11f70872d6f9203d37",
+      "rules": [
+        {
+          "old": "EPRINTFARGS(\"HOS version not supported!%s\",\n\t\t\t\t(emu_cfg.enabled && !h_cfg.emummc_force_disable) ? \"\\nOr emuMMC corrupt!\" : \"\");",
+          "new": "EPRINTFARGS(\"Version de HOS no compatible!%s\",\n\t\t\t\t(emu_cfg.enabled && !h_cfg.emummc_force_disable) ? \"\\nOr emuMMC corrupt!\" : \"\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"\\nTrying backup bootloader...\");",
+          "new": "EPRINTF(\"\\nProbando gestor de arranque de respaldo...\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Identified pkg1 and mkey %d\\n\\n\", ctxt->pkg1_id->mkey);",
+          "new": "gfx_printf(\"Identificados pkg1 y mkey %d\\n\\n\", ctxt->pkg1_id->mkey);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"Initializing...\\n\\n\");",
+          "new": "gfx_puts(\"Inicializando...\\n\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTF(\"\\nRebooting to OFW in 5s...\");",
+          "new": "WPRINTF(\"\\nReiniciando a OFW en 5s...\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Loaded config and pkg1\\n%s mode\\n\", ctxt.stock ? \"Stock\" : \"CFW\");",
+          "new": "gfx_printf(\"Configuracion y pkg1 cargados\\nModo %s\\n\", ctxt.stock ? \"Stock\" : \"CFW\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"Generated keys\\n\");",
+          "new": "gfx_puts(\"Claves generadas\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"Pkg1 corrupt?\");",
+          "new": "EPRINTF(\"Pkg1 corrupto?\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"BEK is missing!\");",
+          "new": "EPRINTF(\"Falta BEK!\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"Decrypted & unpacked pkg1\\n\");",
+          "new": "gfx_puts(\"pkg1 descifrado y desempaquetado\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"\\nPress POWER to continue.\\nPress VOL to go to the menu.\\n\");",
+          "new": "gfx_puts(\"\\nPulsa POWER para continuar.\\nPulsa VOL para volver al menu.\\n\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"Loaded warmboot and secmon\\n\");",
+          "new": "gfx_puts(\"Warmboot y secmon cargados\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"Read pkg2\\n\");",
+          "new": "gfx_puts(\"pkg2 leido\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_puts(\"Parsed ini1\\n\");",
+          "new": "gfx_puts(\"ini1 analizado\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kPatching kernel%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kAplicando parche al kernel%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Rebuilt & loaded pkg2\\n\\n%kBooting...%k\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"pkg2 reconstruido y cargado\\n\\n%kIniciando...%k\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "EPRINTF(\"\\nFailed to launch HOS!\");",
+          "new": "EPRINTF(\"\\nError al iniciar HOS!\");",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/hos_config.c",
+      "sha256": "560d55729bbef4ab42e8ed820786521b2aa8cf308d71ca19cb420ba5d1a336f8",
+      "rules": [
+        {
+          "old": "EPRINTFARGS(\"Error while loading %s:\\n%s\", kv->key, kv->val);",
+          "new": "EPRINTFARGS(\"Error al cargar %s:\\n%s\", kv->key, kv->val);",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/pkg1.c",
+      "sha256": "9db4832dbc0ebbe20ce472756965a22b02ae45a31d2316a947aa58b1f422ea43",
+      "rules": [
+        {
+          "old": "gfx_printf(\"Found pkg1 ('%s').\\n\\n\", build_date);",
+          "new": "gfx_printf(\"pkg1 encontrado ('%s').\\n\\n\", build_date);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kPatching Secure Monitor%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kAplicando parche a Secure Monitor%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kPatching Warmboot%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kAplicando parche a Warmboot%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/secmon_exo.c",
+      "sha256": "2aa72d55cff43868d897caa7bffc29b3b524620654e18a86056b92cd8a0465aa",
+      "rules": [
+        {
+          "old": "WPRINTF(\"Atmosphere panic occurred!\\n\\n\");",
+          "new": "WPRINTF(\"Fallo critico de Atmosphere!\\n\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTFARGS(\"Title ID: %08X%08X\", (u32)((u64)rpt->title_id >> 32), (u32)rpt->title_id);",
+          "new": "WPRINTFARGS(\"ID titulo: %08X%08X\", (u32)((u64)rpt->title_id >> 32), (u32)rpt->title_id);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "WPRINTFARGS(\"Report saved to %s\\n\", filepath);",
+          "new": "WPRINTFARGS(\"Informe guardado en %s\\n\", filepath);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"\\n\\nPress POWER to continue.\\n\");",
+          "new": "gfx_printf(\"\\n\\nPulsa POWER para continuar.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/pkg2.c",
+      "sha256": "e59ecfce4ca1710de3bdaa62a54ecca7c93503f331616132b9dede6da71322ee",
+      "rules": [
+        {
+          "old": "gfx_printf(\"Decomping '%s', sect %d, size %d..\\n\", (char *)hdr.name, sect_idx, comp_size);",
+          "new": "gfx_printf(\"Descomprimiendo '%s', seccion %d, tamano %d..\\n\", (char *)hdr.name, sect_idx, comp_size);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kERROR decomping sect %d of '%s'!%k\\n\", TXT_CLR_ERROR, sect_idx, (char *)hdr.name, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kERROR al descomprimir seccion %d de '%s'!%k\\n\", TXT_CLR_ERROR, sect_idx, (char *)hdr.name, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kPatching kips%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kAplicando parches a kips%k\\n\", TXT_CLR_ORANGE, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Applying '%s' on %s, sect %d\\n\", patchset->name, (char *)ki->kip1->name, section_idx);",
+          "new": "gfx_printf(\"Aplicando '%s' a %s, seccion %d\\n\", patchset->name, (char *)ki->kip1->name, section_idx);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kPatch empty!%k\\n\", TXT_CLR_ERROR, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kParche vacio!%k\\n\", TXT_CLR_ERROR, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"%kPatch mismatch at 0x%x!%k\\n\", TXT_CLR_ERROR, patch_offset, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kParche no coincide en 0x%x!%k\\n\", TXT_CLR_ERROR, patch_offset, TXT_CLR_DEFAULT);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Injecting emuMMC. FS ID: %d\\n\", emu_cfg.fs_ver);",
+          "new": "gfx_printf(\"Inyectando emuMMC. ID FS: %d\\n\", emu_cfg.fs_ver);",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     }

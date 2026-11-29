@@ -39,6 +39,11 @@
           "old": "MDEF_HANDLER(\"Bateria\", print_battery_info),",
           "new": "MDEF_HANDLER(\"Bater\\364a\", print_battery_info),",
           "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Color: %k####%k, Codigo: %02X\\n\\n\", color, TXT_CLR_DEFAULT, panic_status);",
+          "new": "gfx_printf(\"Color: %k####%k, C\\365digo: %02X\\n\\n\", color, TXT_CLR_DEFAULT, panic_status);",
+          "count": 1
         }
       ]
     },
@@ -113,6 +118,131 @@
         {
           "old": "gfx_printf(\"%k\\n\\nRegistros medidor de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
           "new": "gfx_printf(\"%k\\n\\nRegistros medidor de bater\\364a:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\n\t\t\t\t\" ID fabricante:  %X\\n\"\n\t\t\t\t\" OEM ID:     %02X\\n\"\n\t\t\t\t\" Modelo:      %c%c%c%c%c%c\\n\"\n\t\t\t\t\" Rev. producto:    %X\\n\"\n\t\t\t\t\" S/N:        %04X\\n\"\n\t\t\t\t\" Mes/ano: %02d/%04d\\n\\n\",\n\t\t\t\temmc_storage.cid.manfid, emmc_storage.cid.oemid,\n\t\t\t\temmc_storage.cid.prod_name[0], emmc_storage.cid.prod_name[1], emmc_storage.cid.prod_name[2],\n\t\t\t\temmc_storage.cid.prod_name[3], emmc_storage.cid.prod_name[4],\temmc_storage.cid.prod_name[5],\n\t\t\t\temmc_storage.cid.prv, emmc_storage.cid.serial, emmc_storage.cid.month, emmc_storage.cid.year);",
+          "new": "gfx_printf(\n\t\t\t\t\" ID fabricante:  %X\\n\"\n\t\t\t\t\" OEM ID:     %02X\\n\"\n\t\t\t\t\" Modelo:      %c%c%c%c%c%c\\n\"\n\t\t\t\t\" Rev. producto:    %X\\n\"\n\t\t\t\t\" S/N:        %04X\\n\"\n\t\t\t\t\" Mes/a\\370o: %02d/%04d\\n\\n\",\n\t\t\t\temmc_storage.cid.manfid, emmc_storage.cid.oemid,\n\t\t\t\temmc_storage.cid.prod_name[0], emmc_storage.cid.prod_name[1], emmc_storage.cid.prod_name[2],\n\t\t\t\temmc_storage.cid.prod_name[3], emmc_storage.cid.prod_name[4],\temmc_storage.cid.prod_name[5],\n\t\t\t\temmc_storage.cid.prv, emmc_storage.cid.serial, emmc_storage.cid.month, emmc_storage.cid.year);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\" 1: %kBOOT0      %k\\n    Tamano: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "new": "gfx_printf(\" 1: %kBOOT0      %k\\n    Tama\\370o: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\" 2: %kBOOT1      %k\\n    Tamano: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "new": "gfx_printf(\" 2: %kBOOT1      %k\\n    Tama\\370o: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\tboot_size / 1024, boot_size / EMMC_BLOCKSIZE);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\" 3: %kRPMB       %k\\n    Tamano: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\trpmb_size / 1024, rpmb_size / EMMC_BLOCKSIZE);",
+          "new": "gfx_printf(\" 3: %kRPMB       %k\\n    Tama\\370o: %5d KiB (Sectores LBA: 0x%07X)\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\trpmb_size / 1024, rpmb_size / EMMC_BLOCKSIZE);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\" 0: %kGPP (USER) %k\\n    Tamano: %5d MiB (Sectores LBA: 0x%07X)\\n\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\temmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
+          "new": "gfx_printf(\" 0: %kGPP (USER) %k\\n    Tama\\370o: %5d MiB (Sectores LBA: 0x%07X)\\n\\n\", TXT_CLR_GREENISH, TXT_CLR_DEFAULT,\n\t\t\t\temmc_storage.sec_cnt >> SECTORS_TO_MIB_COEFF, emmc_storage.sec_cnt);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\" %02d: %k%s%k\\n     Tamano: % 5d MiB (Sectores LBA 0x%07X)\\n     Rango LBA: %08X-%08X\\n\",\n\t\t\t\t\tgpp_idx++, TXT_CLR_GREENISH, part->name, TXT_CLR_DEFAULT, (part->lba_end - part->lba_start + 1) >> SECTORS_TO_MIB_COEFF,\n\t\t\t\t\tpart->lba_end - part->lba_start + 1, part->lba_start, part->lba_end);",
+          "new": "gfx_printf(\" %02d: %k%s%k\\n     Tama\\370o: % 5d MiB (Sectores LBA 0x%07X)\\n     Rango LBA: %08X-%08X\\n\",\n\t\t\t\t\tgpp_idx++, TXT_CLR_GREENISH, part->name, TXT_CLR_DEFAULT, (part->lba_end - part->lba_start + 1) >> SECTORS_TO_MIB_COEFF,\n\t\t\t\t\tpart->lba_end - part->lba_start + 1, part->lba_start, part->lba_end);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\n\t\t\t\" ID fabricante:  %02x\\n\"\n\t\t\t\" OEM ID:     %c%c\\n\"\n\t\t\t\" Modelo:      %c%c%c%c%c\\n\"\n\t\t\t\" HW rev:     %X\\n\"\n\t\t\t\" FW rev:     %X\\n\"\n\t\t\t\" S/N:        %08x\\n\"\n\t\t\t\" Mes/ano: %02d/%04d\\n\\n\",\n\t\t\tsd_storage.cid.manfid, (sd_storage.cid.oemid >> 8) & 0xFF, sd_storage.cid.oemid & 0xFF,\n\t\t\tsd_storage.cid.prod_name[0], sd_storage.cid.prod_name[1], sd_storage.cid.prod_name[2],\n\t\t\tsd_storage.cid.prod_name[3], sd_storage.cid.prod_name[4],\n\t\t\tsd_storage.cid.hwrev, sd_storage.cid.fwrev, sd_storage.cid.serial,\n\t\t\tsd_storage.cid.month, sd_storage.cid.year);",
+          "new": "gfx_printf(\n\t\t\t\" ID fabricante:  %02x\\n\"\n\t\t\t\" OEM ID:     %c%c\\n\"\n\t\t\t\" Modelo:      %c%c%c%c%c\\n\"\n\t\t\t\" HW rev:     %X\\n\"\n\t\t\t\" FW rev:     %X\\n\"\n\t\t\t\" S/N:        %08x\\n\"\n\t\t\t\" Mes/a\\370o: %02d/%04d\\n\\n\",\n\t\t\tsd_storage.cid.manfid, (sd_storage.cid.oemid >> 8) & 0xFF, sd_storage.cid.oemid & 0xFF,\n\t\t\tsd_storage.cid.prod_name[0], sd_storage.cid.prod_name[1], sd_storage.cid.prod_name[2],\n\t\t\tsd_storage.cid.prod_name[3], sd_storage.cid.prod_name[4],\n\t\t\tsd_storage.cid.hwrev, sd_storage.cid.fwrev, sd_storage.cid.serial,\n\t\t\tsd_storage.cid.month, sd_storage.cid.year);",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/l4t/l4t.c",
+      "rules": [
+        {
+          "old": "gfx_puts(\"\\nPulsa POWER para continuar.\\nPulsa VOL para volver al menu.\\n\");",
+          "new": "gfx_puts(\"\\nPulsa POWER para continuar.\\nPulsa VOL para volver al men\\366.\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/gfx/tui.c",
+      "rules": [
+        {
+          "old": "gfx_printf(\"%K%k Bateria: %d.%d%% (%d mV) - Carga:\", TXT_CLR_GREY_D, TXT_CLR_GREY,\n\t\t(battPercent >> 8) & 0xFF, (battPercent & 0xFF) / 26, battVoltCurr);",
+          "new": "gfx_printf(\"%K%k Bater\\364a: %d.%d%% (%d mV) - Carga:\", TXT_CLR_GREY_D, TXT_CLR_GREY,\n\t\t(battPercent >> 8) & 0xFF, (battPercent & 0xFF) / 26, battVoltCurr);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%k VOL: Arriba/abajo\\n PWR: Elegir opcion%k\", TXT_CLR_GREY_M, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%k VOL: Arriba/abajo\\n PWR: Elegir opci\\365n%k\", TXT_CLR_GREY_M, TXT_CLR_DEFAULT);",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/hos.c",
+      "rules": [
+        {
+          "old": "EPRINTFARGS(\"Version de HOS no compatible!%s\",\n\t\t\t\t(emu_cfg.enabled && !h_cfg.emummc_force_disable) ? \"\\nOr emuMMC corrupt!\" : \"\");",
+          "new": "EPRINTFARGS(\"Versi\\365n de HOS no compatible!%s\",\n\t\t\t\t(emu_cfg.enabled && !h_cfg.emummc_force_disable) ? \"\\nOr emuMMC corrupt!\" : \"\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Configuracion y pkg1 cargados\\nModo %s\\n\", ctxt.stock ? \"Stock\" : \"CFW\");",
+          "new": "gfx_printf(\"Configuraci\\365n y pkg1 cargados\\nModo %s\\n\", ctxt.stock ? \"Stock\" : \"CFW\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_puts(\"\\nPulsa POWER para continuar.\\nPulsa VOL para volver al menu.\\n\");",
+          "new": "gfx_puts(\"\\nPulsa POWER para continuar.\\nPulsa VOL para volver al men\\366.\\n\");",
+          "count": 2
+        },
+        {
+          "old": "gfx_puts(\"pkg2 leido\\n\");",
+          "new": "gfx_puts(\"pkg2 le\\364do\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/secmon_exo.c",
+      "rules": [
+        {
+          "old": "WPRINTF(\"Fallo critico de Atmosphere!\\n\\n\");",
+          "new": "WPRINTF(\"Fallo cr\\364tico de Atmosphere!\\n\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTFARGS(\"ID titulo: %08X%08X\", (u32)((u64)rpt->title_id >> 32), (u32)rpt->title_id);",
+          "new": "WPRINTFARGS(\"ID t\\364tulo: %08X%08X\", (u32)((u64)rpt->title_id >> 32), (u32)rpt->title_id);",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/hos/pkg2.c",
+      "rules": [
+        {
+          "old": "gfx_printf(\"Descomprimiendo '%s', seccion %d, tamano %d..\\n\", (char *)hdr.name, sect_idx, comp_size);",
+          "new": "gfx_printf(\"Descomprimiendo '%s', secci\\365n %d, tama\\370o %d..\\n\", (char *)hdr.name, sect_idx, comp_size);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%kERROR al descomprimir seccion %d de '%s'!%k\\n\", TXT_CLR_ERROR, sect_idx, (char *)hdr.name, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kERROR al descomprimir secci\\365n %d de '%s'!%k\\n\", TXT_CLR_ERROR, sect_idx, (char *)hdr.name, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Aplicando '%s' a %s, seccion %d\\n\", patchset->name, (char *)ki->kip1->name, section_idx);",
+          "new": "gfx_printf(\"Aplicando '%s' a %s, secci\\365n %d\\n\", patchset->name, (char *)ki->kip1->name, section_idx);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%kParche vacio!%k\\n\", TXT_CLR_ERROR, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kParche vac\\364o!%k\\n\", TXT_CLR_ERROR, TXT_CLR_DEFAULT);",
           "count": 1
         }
       ]
