@@ -27,3 +27,7 @@ Los archivos de idioma de Goldleaf, Awoo y Checkpoint se comprobaron en las etiq
 N-Xplorer: repositorios de referencia y upstream sin release disponible en el endpoint consultado. Tencent Switcher GUI: 0.1.1 sin digest publicado, frente a 0.1.2 del paquete chino. CommonProblemResolver 0.3.4: digest publicado, pero requiere revisar sus acciones y compatibilidad antes de añadirlo. Las demás herramientas de mantenimiento de bajo nivel no se incorporan automáticamente. No se distribuyen aquí binarios de procedencia o licencia sin verificar.
 
 La distribución no está validada para uso en una consola real. La comprobación de hashes no demuestra compatibilidad funcional ni seguridad de una operación.
+
+## Integración conjunta de desarrollo
+
+La opción `--hekate-bin` exige el SHA-256 correspondiente, Nyx localizado y `--experimental-boot`. Solo modifica el directorio temporal nuevo; sustituye conjuntamente `payload.bin` y `bootloader/update.bin` para que las dos copias de Hekate coincidan. El límite de tamaño es el mismo que en CI. El perfil por defecto conserva las versiones oficiales. El CI integra ambos binarios ASCII de la misma ejecución en `tools`, comprueba los hashes, recursos y servicios desactivados y publica únicamente el inventario, no la SD ni los binarios adicionales. No incluye el prototipo de acentos. No se considera un paquete validado en hardware ni se recomienda instalarlo sobre una SD existente.

@@ -47,3 +47,7 @@ El perfil `tools` amplía extras con Sphaira, EdiZon-SE y sys-clk sin arranque a
 El trabajo `experimental-kit` prepara un artefacto combinado de Hekate/Nyx ES con fuentes, licencias, parches y comprobaciones. Es un kit experimental de validación, no un paquete SD completo ni una release instalable. Consulte [sus instrucciones](stable/EXPERIMENTAL-KIT.md).
 
 Cada ensamblado genera `STABLE-INVENTORY.json` para comprobar posteriormente los archivos del directorio de salida. Véase la [guía de ensamblado y verificación](stable/BUILD-VERIFY.md). La auditoría de idiomas confirma español disponible en Goldleaf, Awoo y Checkpoint, sin garantizar su selección automática.
+
+## Integración conjunta de desarrollo
+
+La opción `--hekate-bin` exige el SHA-256 correspondiente, Nyx localizado y `--experimental-boot`. Solo modifica el directorio temporal nuevo; sustituye conjuntamente `payload.bin` y `bootloader/update.bin` para que las dos copias de Hekate coincidan. El límite de tamaño es el mismo que en CI. El perfil por defecto conserva las versiones oficiales. El CI integra ambos binarios ASCII de la misma ejecución en `tools`, comprueba los hashes, recursos y servicios desactivados y publica únicamente el inventario, no la SD ni los binarios adicionales. No incluye el prototipo de acentos. No se considera un paquete validado en hardware ni se recomienda instalarlo sobre una SD existente.

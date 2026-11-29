@@ -29,10 +29,10 @@ def files(root):
         result.append({"path":name,"size":p.stat().st_size,"sha256":digest.hexdigest()})
     return result
 
-def write_inventory(root, profile, assets, experimental_boot=False, localized_nyx=False):
+def write_inventory(root, profile, assets, experimental_boot=False, localized_nyx=False, localized_hekate=False):
     root = Path(root)
     record = {"schema":1,"profile":profile,"experimental_boot":experimental_boot,
-              "localized_nyx":localized_nyx,"assets":[{"id":a["id"],"version":a["version"],"sha256":a["sha256"]} for a in assets],
+              "localized_nyx":localized_nyx,"localized_hekate":localized_hekate,"assets":[{"id":a["id"],"version":a["version"],"sha256":a["sha256"]} for a in assets],
               "files":files(root)}
     (root / NAME).write_text(json.dumps(record,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
 

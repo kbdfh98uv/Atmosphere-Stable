@@ -7,7 +7,7 @@ import zipfile
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from stable_build import install, safe_path, verify, write_file, configure_boot, install_localized_nyx
+from stable_build import install, safe_path, verify, write_file, configure_boot, install_localized_nyx, install_localized_hekate
 
 class StableBuildTests(unittest.TestCase):
     def test_paths(self):
@@ -54,6 +54,32 @@ class StableBuildTests(unittest.TestCase):
             self.assertEqual(target.read_bytes(), b"official")
             install_localized_nyx(root, binary, hashlib.sha256(b"localized").hexdigest())
             self.assertEqual(target.read_bytes(), b"localized")
+
+    def test_localized_hekate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "bootloader").mkdir()
+            primary = root / "payload.bin"
+            update = root / "bootloader/update.bin"
+            primary.write_bytes(b"official")
+            binary = root / "candidate.bin"
+            binary.write_bytes(b"localized")
+            digest = hashlib.sha256(b"localized").hexdigest()
+            with self.assertRaises(ValueError):
+                install_localized_hekate(root, binary, digest)
+            self.assertEqual(primary.read_bytes(), b"official")
+            update.write_bytes(b"official-update")
+            with self.assertRaises(ValueError):
+                install_localized_hekate(root, binary, "0" * 64)
+            self.assertEqual(primary.read_bytes(), b"official")
+            self.assertEqual(update.read_bytes(), b"official-update")
+            binary.write_bytes(b"x" * 126297)
+            with self.assertRaises(ValueError):
+                install_localized_hekate(root, binary, hashlib.sha256(binary.read_bytes()).hexdigest())
+            binary.write_bytes(b"localized")
+            install_localized_hekate(root, binary, digest)
+            self.assertEqual(primary.read_bytes(), b"localized")
+            self.assertEqual(update.read_bytes(), b"localized")
 
     def test_boot_config(self):
         with tempfile.TemporaryDirectory() as tmp:

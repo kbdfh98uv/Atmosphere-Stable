@@ -168,8 +168,47 @@ jobs:
           name: hekate-6.5.5-es-experimental
           path: hekate-artifact/
           if-no-files-found: error
+  combined-integration:
+    needs: [test, nyx-build, hekate-build]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: hekate-6.5.5-es-experimental
+          path: hekate-artifact
+      - uses: actions/download-artifact@v4
+        with:
+          name: nyx-1.9.5-es-experimental
+          path: nyx-artifact
+      - name: Integrar ambos binarios en perfil tools (sin publicar SD)
+        run: |
+          for component in hekate nyx; do
+            (cd "$component-artifact" && sha256sum -c SHA256SUMS)
+            test "$(cat "$component-artifact/source-commit.txt")" = "8e1392df4569ac501a115867056b13c361429e9e"
+          done
+          h=$(sha256sum hekate-artifact/hekate-es.bin | cut -d ' ' -f 1)
+          n=$(sha256sum nyx-artifact/nyx.bin | cut -d ' ' -f 1)
+          stage="${RUNNER_TEMP}/stable-combined-es"
+          python3 scripts/stable_build.py --profile tools --experimental-boot --hekate-bin hekate-artifact/hekate-es.bin --hekate-sha256 "$h" --nyx-bin nyx-artifact/nyx.bin --nyx-sha256 "$n" --output "$stage"
+          cmp "$stage/payload.bin" hekate-artifact/hekate-es.bin
+          cmp "$stage/bootloader/update.bin" hekate-artifact/hekate-es.bin
+          cmp "$stage/bootloader/sys/nyx.bin" nyx-artifact/nyx.bin
+          test -s "$stage/bootloader/sys/res.pak"
+          test ! -e "$stage/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
+          test ! -e "$stage/atmosphere/contents/420000000007E51A/flags/boot2.flag"
+          python3 scripts/stable_inventory.py "$stage"
+          python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["localized_hekate"] and d["localized_nyx"]; assert d["profile"]=="tools"' "$stage/STABLE-INVENTORY.json"
+          mkdir -p combined-report
+          cp "$stage/STABLE-INVENTORY.json" combined-report/
+          printf '%s\n' "$GITHUB_SHA" > combined-report/distribution-commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: combined-es-integration-inventory
+          path: combined-report/
+          if-no-files-found: error
   experimental-kit:
-    needs: [test, hekate-build, nyx-integration]
+    needs: [test, hekate-build, nyx-integration, combined-integration]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

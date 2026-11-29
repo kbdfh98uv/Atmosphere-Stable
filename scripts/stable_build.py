@@ -138,6 +138,21 @@ def install_localized_nyx(stage, binary, expected):
     dest.write_bytes(data)
 
 
+def install_localized_hekate(stage, binary, expected):
+    """Replace both matching official payload copies in a new staging tree."""
+    if len(expected) != 64 or any(c not in "0123456789abcdef" for c in expected):
+        raise ValueError("SHA-256 de Hekate invalido")
+    if not 0 < binary.stat().st_size <= 126296:
+        raise ValueError("Tamano de Hekate invalido")
+    data = binary.read_bytes()
+    verify(data, expected)
+    targets = [stage / "payload.bin", stage / "bootloader/update.bin"]
+    if not all(p.is_file() and not p.is_symlink() for p in targets):
+        raise ValueError("Faltan las dos copias oficiales de Hekate")
+    for dest in targets:
+        dest.write_bytes(data)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
@@ -145,12 +160,18 @@ def main():
     parser.add_argument("--experimental-boot", action="store_true")
     parser.add_argument("--nyx-bin", type=Path, help="Binario experimental de Nyx generado por CI")
     parser.add_argument("--nyx-sha256", help="SHA-256 esperado, obtenido del CI de confianza")
+    parser.add_argument("--hekate-bin", type=Path, help="Hekate ES experimental de CI")
+    parser.add_argument("--hekate-sha256", help="SHA-256 esperado de Hekate ES")
     parser.add_argument("--local-dbi", action="store_true", help="Descarga local opcional; no implica permiso de redistribucion")
     args = parser.parse_args()
     if bool(args.nyx_bin) != bool(args.nyx_sha256):
         parser.error("--nyx-bin y --nyx-sha256 deben utilizarse juntos")
     if args.nyx_bin and not args.experimental_boot:
         parser.error("Nyx localizado requiere --experimental-boot")
+    if bool(args.hekate_bin) != bool(args.hekate_sha256):
+        parser.error("--hekate-bin y --hekate-sha256 deben utilizarse juntos")
+    if args.hekate_bin and not (args.experimental_boot and args.nyx_bin):
+        parser.error("Hekate localizado requiere Nyx localizado y --experimental-boot")
     output = args.output.resolve()
     if output.exists():
         parser.error("El directorio de salida debe ser nuevo")
@@ -186,13 +207,15 @@ def main():
             configure_boot(stage, seen)
         if args.nyx_bin:
             install_localized_nyx(stage, args.nyx_bin, args.nyx_sha256)
+        if args.hekate_bin:
+            install_localized_hekate(stage, args.hekate_bin, args.hekate_sha256)
         for name in ("atmosphere/package3", "hbmenu.nro", "bootloader/sys/nyx.bin",
                      "bootloader/payloads/fusee.bin", "payload.bin"):
             if not (stage / name).is_file():
                 raise ValueError(f"Falta un archivo base: {name}")
         if output.exists():
             raise FileExistsError(output)
-        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin))
+        write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin), bool(args.hekate_bin))
         stage.rename(output)
     print(f"Perfil {args.profile} verificado: {output}")
 
