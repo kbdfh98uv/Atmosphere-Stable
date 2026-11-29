@@ -564,6 +564,24 @@
           "new": "s_printf(txt_buf, \"#00DDFF Visto %s pkg1 ('%s')#\\n\\n\", !idx ? \"Ppal\" : \"Seg.\", build_date);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"\\n\\n#FFDD00 Errores: carpetas: %d, bits arc: %d!#\\n\"\n\t\t\t\t\t          \"#FFDD00 Filesystem should be checked for errors.#\",\n\t\t\t\t\t          total[2], total[3]);",
+          "new": "s_printf(txt_buf, \"\\n\\n#FFDD00 Errores: carpetas: %d, bits arc: %d!#\\n\"\n\t\t\t\t\t          \"#FFDD00 Comprueba errores del sist. de archivos.#\",\n\t\t\t\t\t          total[2], total[3]);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "nyx_create_standard_window(SYMBOL_MODULES\" Dump package1/2\", NULL);",
+          "new": "nyx_create_standard_window(SYMBOL_MODULES\" Volcar package1/2\", NULL);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_btn, SYMBOL_MODULES\"  Dump Package1/2\");",
+          "new": "lv_label_set_static_text(label_btn, SYMBOL_MODULES\"  Volcar Package1/2\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -981,6 +999,54 @@
           "new": "s_printf(txt_buf,\n\t\t\t\"#FF8000 Aviso fallos eMMC#\\n\\n\"\n\t\t\t\"#FFDD00 La eMMC inicio en modo lento,#\\n\"\n\t\t\t\"#FFDD00 o hubo fallos de inicio o E/S!#\\n\"\n\t\t\t\"#FFDD00 Posible fallo de hardware!#\\n\\n\"\n\t\t\t\"#00DDFF Vel. bus:# %d MB/s\\n\\n\"\n\t\t\t\"#00DDFF Fallos SDMMC4:#\\n\"\n\t\t\t\"Fallos ini: %d\\n\"\n\t\t\t\"Fallos E/S: %d\\n\"\n\t\t\t\"Errores E/S: %d\",\n\t\t\temmc_storage.csd.busspeed,\n\t\t\temmc_errors[EMMC_ERROR_INIT_FAIL],\n\t\t\temmc_errors[EMMC_ERROR_RW_FAIL],\n\t\t\temmc_errors[EMMC_ERROR_RW_RETRY]);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_DOWNLOAD\" Dump fuses\", _fuse_dump_window_action);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_DOWNLOAD\" Volcar fusibles\", _fuse_dump_window_action);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \" - %s)\\n#FF8000 FTB ver:# %04X\\n#FF8000 FW rev:# %04X\",\n\t\t\tpanel_ic_paired ? \"Paired\" : \"#FFDD00 Error#\",\n\t\t\ttouch_fw.ftb_ver,\n\t\t\tbyte_swap_16(touch_fw.fw_rev));",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \" - %s)\\n#FF8000 FTB ver:# %04X\\n#FF8000 FW rev:# %04X\",\n\t\t\tpanel_ic_paired ? \"Enlace\" : \"#FFDD00 Error#\",\n\t\t\ttouch_fw.ftb_ver,\n\t\t\tbyte_swap_16(touch_fw.fw_rev));",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_DOWNLOAD\" Dump Bootrom\", _bootrom_dump_window_action);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_DOWNLOAD\" Volcar BootROM\", _bootrom_dump_window_action);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"#00DDFF Device report#\\n\"\n\t\t//\"#FF8000 Average Erases SYS:#    %d\\n\"\n\t\t\"#FF8000 Average Erases SLC:#    %d\\n\"\n\t\t\"#FF8000 Average Erases MLC:#    %d\\n\"\n\t\t//\"#FF8000 Read Reclaims SYS:#     %d\\n\"\n\t\t\"#FF8000 Read Reclaims SLC:#     %d\\n\"\n\t\t\"#FF8000 Read Reclaims MLC:#     %d\\n\"\n\t\t\"#FF8000 Bad Blocks Factory:#    %d\\n\"\n\t\t\"#FF8000 Bad Blocks SYS:#        %d\\n\"\n\t\t\"#FF8000 Bad Blocks SLC:#        %d\\n\"\n\t\t\"#FF8000 Bad Blocks MLC:#        %d\\n\"\n\t\t\"#FF8000 FW Updates:#            %d\\n\"\n\t\t\"#FF8000 FW Buildtime:#          %s %s\\n\"\n\t\t\"#FF8000 Total Writes:#          %d MB\\n\"\n\t\t//\"#FF8000 Voltage Drops:#         %d\\n\"\n\t\t//\"#FF8000 Voltage Droops:#        %d\\n\"\n\t\t//\"#FF8000 VD Error Recovers:#    %d\\n\"\n\t\t//\"#FF8000 VD Recover Operations:# %d\\n\"\n\t\t\"#FF8000 Total Writes SLC:#      %d MB\\n\"\n\t\t\"#FF8000 Total Writes MLC:#      %d MB\\n\"\n\t\t\"#FF8000 BigFile limit status:#  %d\\n\"\n\t\t\"#FF8000 Average Erases Hybrid:# %d\",\n\n\t\t//rpt->avg_erase_cycles_sys,\n\t\trpt->avg_erase_cycles_slc,\n\t\trpt->avg_erase_cycles_mlc,\n\t\t//rpt->read_reclaim_cnt_sys,\n\t\trpt->read_reclaim_cnt_slc,\n\t\trpt->read_reclaim_cnt_mlc,\n\t\trpt->bad_blocks_factory,\n\t\trpt->bad_blocks_sys,\n\t\trpt->bad_blocks_slc,\n\t\trpt->bad_blocks_mlc,\n\t\trpt->fw_updates_cnt,\n\t\tfw_update_date,\n\t\tfw_update_time,\n\t\trpt->total_writes_100mb * 100,\n\t\t//rpt->vdrops,\n\t\t//rpt->vdroops,\n\t\t//rpt->vdrops_failed_data_rec,\n\t\t//rpt->vdrops_data_rec_ops,\n\t\trpt->total_writes_slc_100mb * 100,\n\t\trpt->total_writes_mlc_100mb * 100,\n\t\trpt->mlc_bigfile_mode_limit_exceeded,\n\t\trpt->avg_erase_cycles_hybrid);",
+          "new": "s_printf(txt_buf,\n\t\t\"#00DDFF Informe eMMC#\\n\"\n\t\t//\"#FF8000 Average Erases SYS:#    %d\\n\"\n\t\t\"#FF8000 Borrado prom. SLC:#    %d\\n\"\n\t\t\"#FF8000 Borrado prom. MLC:#    %d\\n\"\n\t\t//\"#FF8000 Read Reclaims SYS:#     %d\\n\"\n\t\t\"#FF8000 Recup. lect. SLC:#     %d\\n\"\n\t\t\"#FF8000 Recup. lect. MLC:#     %d\\n\"\n\t\t\"#FF8000 Bloq. mal orig.:#    %d\\n\"\n\t\t\"#FF8000 Bloq. mal SYS:#        %d\\n\"\n\t\t\"#FF8000 Bloq. mal SLC:#        %d\\n\"\n\t\t\"#FF8000 Bloq. mal MLC:#        %d\\n\"\n\t\t\"#FF8000 Act. FW:#            %d\\n\"\n\t\t\"#FF8000 Fecha FW:#          %s %s\\n\"\n\t\t\"#FF8000 Escrituras:#          %d MB\\n\"\n\t\t//\"#FF8000 Voltage Drops:#         %d\\n\"\n\t\t//\"#FF8000 Voltage Droops:#        %d\\n\"\n\t\t//\"#FF8000 VD Error Recovers:#    %d\\n\"\n\t\t//\"#FF8000 VD Recover Operations:# %d\\n\"\n\t\t\"#FF8000 Escrituras SLC:#      %d MB\\n\"\n\t\t\"#FF8000 Escrituras MLC:#      %d MB\\n\"\n\t\t\"#FF8000 Limite BigFile:#  %d\\n\"\n\t\t\"#FF8000 Borrado prom. Hybrid:# %d\",\n\n\t\t//rpt->avg_erase_cycles_sys,\n\t\trpt->avg_erase_cycles_slc,\n\t\trpt->avg_erase_cycles_mlc,\n\t\t//rpt->read_reclaim_cnt_sys,\n\t\trpt->read_reclaim_cnt_slc,\n\t\trpt->read_reclaim_cnt_mlc,\n\t\trpt->bad_blocks_factory,\n\t\trpt->bad_blocks_sys,\n\t\trpt->bad_blocks_slc,\n\t\trpt->bad_blocks_mlc,\n\t\trpt->fw_updates_cnt,\n\t\tfw_update_date,\n\t\tfw_update_time,\n\t\trpt->total_writes_100mb * 100,\n\t\t//rpt->vdrops,\n\t\t//rpt->vdroops,\n\t\t//rpt->vdrops_failed_data_rec,\n\t\t//rpt->vdrops_data_rec_ops,\n\t\trpt->total_writes_slc_100mb * 100,\n\t\trpt->total_writes_mlc_100mb * 100,\n\t\trpt->mlc_bigfile_mode_limit_exceeded,\n\t\trpt->avg_erase_cycles_hybrid);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf2,\n\t\t\t\"#00DDFF Advanced Health Status#\\n\"\n\t\t\t\"#FF8000 Power ups:#             %d\\n\"\n\t\t\t//\"#FF8000 Maximum Erases SYS:#    %d\\n\"\n\t\t\t\"#FF8000 Maximum Erases SLC:#    %d\\n\"\n\t\t\t\"#FF8000 Maximum Erases MLC:#    %d\\n\"\n\t\t\t//\"#FF8000 Minimum Erases SYS:#    %d\\n\"\n\t\t\t\"#FF8000 Minimum Erases SLC:#    %d\\n\"\n\t\t\t\"#FF8000 Minimum Erases MLC:#    %d\\n\"\n\t\t\t\"#FF8000 Maximum Erases EUDA:#   %d\\n\"\n\t\t\t\"#FF8000 Minimum Erases EUDA:#   %d\\n\"\n\t\t\t\"#FF8000 Average Erases EUDA:#   %d\\n\"\n\t\t\t\"#FF8000 Read Reclaims EUDA:#    %d\\n\"\n\t\t\t\"#FF8000 Bad Blocks EUDA:#       %d\\n\"\n\t\t\t//\"#FF8000 Pre EOL State EUDA:#    %d\\n\"\n\t\t\t//\"#FF8000 Pre EOL State SYS:#     %d\\n\"\n\t\t\t//\"#FF8000 Pre EOL State MLC:#     %d\\n\"\n\t\t\t\"#FF8000 Uncorrectable ECC:#     %d\\n\"\n\t\t\t\"#FF8000 Temperature Now:#       %d oC\\n\"\n\t\t\t//\"#FF8000 Temperature Min:#       %d oC\\n\"\n\t\t\t\"#FF8000 Temperature Max:#       %d oC\\n\"\n\t\t\t\"#FF8000 Health Level EUDA:#     %d%%\\n\"\n\t\t\t//\"#FF8000 Health Level SYS:#      %d%%\\n\"\n\t\t\t\"#FF8000 Health Level MLC:#      %d%%\",\n\n\t\t\trpt->advanced.power_inits,\n\t\t\t//rpt->advanced.max_erase_cycles_sys,\n\t\t\trpt->advanced.max_erase_cycles_slc,\n\t\t\trpt->advanced.max_erase_cycles_mlc,\n\t\t\t//rpt->advanced.min_erase_cycles_sys,\n\t\t\trpt->advanced.min_erase_cycles_slc,\n\t\t\trpt->advanced.min_erase_cycles_mlc,\n\t\t\trpt->advanced.max_erase_cycles_euda,\n\t\t\trpt->advanced.min_erase_cycles_euda,\n\t\t\trpt->advanced.avg_erase_cycles_euda,\n\t\t\trpt->advanced.read_reclaim_cnt_euda,\n\t\t\trpt->advanced.bad_blocks_euda,\n\t\t\t//rpt->advanced.pre_eol_euda,\n\t\t\t//rpt->advanced.pre_eol_sys,\n\t\t\t//rpt->advanced.pre_eol_mlc,\n\t\t\trpt->advanced.uncorrectable_ecc,\n\t\t\trpt->advanced.temperature_now,\n\t\t\t//rpt->advanced.temperature_min,\n\t\t\trpt->advanced.temperature_max,\n\t\t\trpt->advanced.health_pct_euda ? 101 - rpt->advanced.health_pct_euda : 0,\n\t\t\t//rpt->advanced.health_pct_sys ? 101 - rpt->advanced.health_pct_sys : 0,\n\t\t\trpt->advanced.health_pct_mlc ? 101 - rpt->advanced.health_pct_mlc : 0);",
+          "new": "s_printf(txt_buf2,\n\t\t\t\"#00DDFF Estado avanzado eMMC#\\n\"\n\t\t\t\"#FF8000 Arranques:#             %d\\n\"\n\t\t\t//\"#FF8000 Maximum Erases SYS:#    %d\\n\"\n\t\t\t\"#FF8000 Borrado max. SLC:#    %d\\n\"\n\t\t\t\"#FF8000 Borrado max. MLC:#    %d\\n\"\n\t\t\t//\"#FF8000 Minimum Erases SYS:#    %d\\n\"\n\t\t\t\"#FF8000 Borrado min. SLC:#    %d\\n\"\n\t\t\t\"#FF8000 Borrado min. MLC:#    %d\\n\"\n\t\t\t\"#FF8000 Borrado max. EUDA:#   %d\\n\"\n\t\t\t\"#FF8000 Borrado min. EUDA:#   %d\\n\"\n\t\t\t\"#FF8000 Borrado prom. EUDA:#   %d\\n\"\n\t\t\t\"#FF8000 Recup. lect. EUDA:#    %d\\n\"\n\t\t\t\"#FF8000 Bloq. mal EUDA:#       %d\\n\"\n\t\t\t//\"#FF8000 Pre EOL State EUDA:#    %d\\n\"\n\t\t\t//\"#FF8000 Pre EOL State SYS:#     %d\\n\"\n\t\t\t//\"#FF8000 Pre EOL State MLC:#     %d\\n\"\n\t\t\t\"#FF8000 ECC incorregible:#     %d\\n\"\n\t\t\t\"#FF8000 Temp. actual:#       %d oC\\n\"\n\t\t\t//\"#FF8000 Temperature Min:#       %d oC\\n\"\n\t\t\t\"#FF8000 Temp. max.:#       %d oC\\n\"\n\t\t\t\"#FF8000 Nivel salud EUDA:#     %d%%\\n\"\n\t\t\t//\"#FF8000 Health Level SYS:#      %d%%\\n\"\n\t\t\t\"#FF8000 Nivel salud MLC:#      %d%%\",\n\n\t\t\trpt->advanced.power_inits,\n\t\t\t//rpt->advanced.max_erase_cycles_sys,\n\t\t\trpt->advanced.max_erase_cycles_slc,\n\t\t\trpt->advanced.max_erase_cycles_mlc,\n\t\t\t//rpt->advanced.min_erase_cycles_sys,\n\t\t\trpt->advanced.min_erase_cycles_slc,\n\t\t\trpt->advanced.min_erase_cycles_mlc,\n\t\t\trpt->advanced.max_erase_cycles_euda,\n\t\t\trpt->advanced.min_erase_cycles_euda,\n\t\t\trpt->advanced.avg_erase_cycles_euda,\n\t\t\trpt->advanced.read_reclaim_cnt_euda,\n\t\t\trpt->advanced.bad_blocks_euda,\n\t\t\t//rpt->advanced.pre_eol_euda,\n\t\t\t//rpt->advanced.pre_eol_sys,\n\t\t\t//rpt->advanced.pre_eol_mlc,\n\t\t\trpt->advanced.uncorrectable_ecc,\n\t\t\trpt->advanced.temperature_now,\n\t\t\t//rpt->advanced.temperature_min,\n\t\t\trpt->advanced.temperature_max,\n\t\t\trpt->advanced.health_pct_euda ? 101 - rpt->advanced.health_pct_euda : 0,\n\t\t\t//rpt->advanced.health_pct_sys ? 101 - rpt->advanced.health_pct_sys : 0,\n\t\t\trpt->advanced.health_pct_mlc ? 101 - rpt->advanced.health_pct_mlc : 0);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"Rev. HW:\\n\"\n\t\t\"Rev. FW:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Potencia max.:\\n\"\n\t\t\"Bus inicial:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF ID SD#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"Rev. HW:\\n\"\n\t\t\"Rev. FW:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Potencia max.:\\n\"\n\t\t\"Bus inicial:\"\n\t);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_win_add_btn(win, NULL, SYMBOL_DOWNLOAD\" Dump Fuel Regs\", _battery_dump_window_action);",
+          "new": "lv_win_add_btn(win, NULL, SYMBOL_DOWNLOAD\" Volcar reg. bateria\", _battery_dump_window_action);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcat(txt_buf, \"Charge terminated\\n\");",
+          "new": "strcat(txt_buf, \"Carga terminada\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1233,6 +1299,30 @@
         {
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to save the Switch and Joy-Con MAC addresses\\n\"\n\t\t\"and the LTKs associated with them. For #C7EA46 Android# and #C7EA46 Linux#.\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Guarda las MAC de Switch y Joy-Con\\n\"\n\t\t\"y sus LTK asociadas. Para #C7EA46 Android# and #C7EA46 Linux#.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/joycon_mac.[bin/ini]#\\n\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\t\"Volcado a SD terminado!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/joycon_mac.[bin/ini]#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/switch.cal#\\n\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\t\"Volcado a SD terminado!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/switch.cal#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_static_text(label_btn3, SYMBOL_DOWNLOAD\" Dump Joy-Con BT\");",
+          "new": "lv_label_set_static_text(label_btn3, SYMBOL_DOWNLOAD\" Volcar Joy-Con BT\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Guarda las MAC de Switch y Joy-Con\\n\"\n\t\t\"y sus LTK asociadas. Para #C7EA46 Android# and #C7EA46 Linux#.\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Guarda las MAC de Switch y Joy-Con\\n\"\n\t\t\"y sus LTK asociadas. Para #C7EA46 Android# y #C7EA46 Linux#.\");",
           "count": 1,
           "kind": "display-only"
         }
@@ -1611,6 +1701,30 @@
           "new": "create_mbox_text(\n\t\t\t\t\"#FF8000 Copia SD no coincide con#\\n#FF8000 tam. de particion eMMC!#\\n\\n\"\n\t\t\t\t\"#FFDD00 La copia podria estar corrupta!#\\n#FFDD00 Se recomienda abortar!#\\n\\n\"\n\t\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Hash file could not be written (error %d)!#\\n\"\n\t\t\t\t\t\t\"#FF0000 Aborting..#\\n\", res);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 No se pudo escribir el hash (error %d)!#\\n\"\n\t\t\t\t\t\t\"#FF0000 Cancelado.#\\n\", res);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\t\t\t\"#96FF00 Partial Backup in progress!#\\n\\n\"\n\t\t\t\t\t\t\"#96FF00 1.# Press OK to unmount SD Card.\\n\"\n\t\t\t\t\t\t\"#96FF00 2.# Remove SD Card and move files to free space.\\n\"\n\t\t\t\t\t\t\"#FFDD00 Don\\'t move the partial.idx file!#\\n\"\n\t\t\t\t\t\t\"#96FF00 3.# Re-insert SD Card.\\n\"\n\t\t\t\t\t\t\"#96FF00 4.# Select the SAME option again to continue.\", true);",
+          "new": "create_mbox_text(\n\t\t\t\t\t\t\"#96FF00 Copia parcial en curso!#\\n\\n\"\n\t\t\t\t\t\t\"#96FF00 1.# Pulsa OK para desmontar la SD.\\n\"\n\t\t\t\t\t\t\"#96FF00 2.# Retira la SD y libera espacio moviendo archivos.\\n\"\n\t\t\t\t\t\t\"#FFDD00 No muevas el archivo partial.idx!#\\n\"\n\t\t\t\t\t\t\"#96FF00 3.# Reinserta la SD.\\n\"\n\t\t\t\t\t\t\"#96FF00 4.# Elige la MISMA opcion para seguir.\", true);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\"\\n#FFDD00 Error reading %d blocks @ LBA %08X,#\\n\"\n\t\t\t\t\t\"#FFDD00 from eMMC (try %d). #\",\n\t\t\t\t\tnum, lba_curr, ++retryCount);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\"\\n#FFDD00 Fallo leer %d bloques @ LBA %08X,#\\n\"\n\t\t\t\t\t\"#FFDD00 en eMMC (int. %d). #\",\n\t\t\t\t\tnum, lba_curr, ++retryCount);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\"\\n#FFDD00 Error reading %d blocks @ LBA %08X,#\\n\"\n\t\t\t\t\t\"#FFDD00 from emuMMC @ %08X (try %d). #\",\n\t\t\t\t\tnum, lba_curr + sd_sector_off, lba_curr, ++retryCount);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\"\\n#FFDD00 Fallo leer %d bloques @ LBA %08X,#\\n\"\n\t\t\t\t\t\"#FFDD00 en emuMMC @ %08X (int. %d). #\",\n\t\t\t\t\tnum, lba_curr + sd_sector_off, lba_curr, ++retryCount);",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1748,6 +1862,18 @@
         {
           "old": "s_printf(gui->txt_buf, \"#FF0000 Failed (%d)!#\\nReintenta...\\n\", mkfs_error);",
           "new": "s_printf(gui->txt_buf, \"#FF0000 Fallo (%d)!#\\nReintenta...\\n\", mkfs_error);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Error reading %d blocks @ LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 from eMMC (try %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Fallo leer %d bloques @ LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 en eMMC (int. %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Error reading %d blocks @LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 from eMMC (try %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FFDD00 Fallo leer %d bloques @LBA %08X,#\\n\"\n\t\t\t\t\"#FFDD00 en eMMC (int. %d). #\",\n\t\t\t\tnum, lba_curr, ++retryCount);",
           "count": 1,
           "kind": "display-buffer"
         }
