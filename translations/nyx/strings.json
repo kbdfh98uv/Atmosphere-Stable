@@ -1353,6 +1353,126 @@
           "new": "s_printf(txt_buf, \"#00DDFF %02d: %s#\\n#00DDFF Rango: 0x%08X - 0x%08X#\\n\\n\\n\\n\\n\",\n\t\t\t\ti, rawPart.name, rawPart.lba_start, rawPart.lba_end);",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Failed to read %d blocks (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 from eMMC! Verification failed..#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Fallo: leer %d bloques (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 en eMMC! Fallo de verificacion.#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Failed to read %d blocks (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 from SD card! Verification failed..#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Fallo: leer %d bloques (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 en SD! Fallo de verificacion.#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 SD & eMMC data (@LBA %08X) do not match!#\\n\"\n\t\t\t\t\t\t\"\\n#FF0000 Verification failed..#\\n\",\n\t\t\t\t\t\tlba_curr);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Datos SD/eMMC (@LBA %08X) no coinciden!#\\n\"\n\t\t\t\t\t\t\"\\n#FF0000 Fallo de verificacion#\\n\",\n\t\t\t\t\t\tlba_curr);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\"#FFDD00 An existing backup has been detected!#\\n\\n\"\n\t\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\", false);",
+          "new": "create_mbox_text(\n\t\t\t\"#FFDD00 An existing backup has been detected!#\\n\\n\"\n\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF8000 Size of SD Card split backup exceeds#\\n#FF8000 eMMC's selected part size!#\\n#FFDD00 Aborting...#\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF8000 Copia SD dividida supera el#\\n#FF8000 tam. de particion eMMC!#\\n#FFDD00 Cancelando.#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFDD00 Error file not found#\\n#FFDD00 %s.#\\n\\n\", outFilename);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFDD00 Archivo no hallado#\\n#FFDD00 %s.#\\n\\n\", outFilename);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 Restore folder is empty.#\\n\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Carpeta destino vacia.#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"%X sectors total.\\n\", (u32)((u64)totalCheckFileSize >> (u64)9));",
+          "new": "s_printf(gui->txt_buf, \"%X sectores.\\n\", (u32)((u64)totalCheckFileSize >> (u64)9));",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF0000 Size of SD Card split backup does not match#\\n#FF0000 eMMC's selected part size!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF0000 Copia SD dividida no coincide con#\\n#FF0000 tam. de particion eMMC!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\n#FFDD00 Error (%d) file not found. Continuing...#\\n\", res);",
+          "new": "s_printf(gui->txt_buf, \"\\n#FFDD00 Error (%d) sin archivo. Continuando...#\\n\", res);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF8000 Size of SD Card backup exceeds#\\n#FF8000 eMMC's selected part size!#\\n#FFDD00 Aborting...#\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF8000 Copia SD supera el#\\n#FF8000 tam. de particion eMMC!#\\n#FFDD00 Cancelando.#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "create_mbox_text(\n\t\t\t\t\"#FF8000 Size of the SD Card backup does not match#\\n#FF8000 eMMC's selected part size!#\\n\\n\"\n\t\t\t\t\"#FFDD00 The backup might be corrupted!#\\n#FFDD00 Aborting is suggested!#\\n\\n\"\n\t\t\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\", false);",
+          "new": "create_mbox_text(\n\t\t\t\t\"#FF8000 Copia SD no coincide con#\\n#FF8000 tam. de particion eMMC!#\\n\\n\"\n\t\t\t\t\"#FFDD00 The backup might be corrupted!#\\n#FFDD00 Se recomienda abortar!#\\n\\n\"\n\t\t\t\t\"Pulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\", false);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF0000 Size of the SD Card backup does not match#\\n#FF0000 eMMC's selected part size.#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF0000 Copia SD no coincide con#\\n#FF0000 tam. de particion eMMC.#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf, \"\\nTotal restore size: %d MiB.\\n\",\n\t\t\t(u32)((use_multipart ? (u64)totalCheckFileSize : fileSize) >> (u64)9) >> SECTORS_TO_MIB_COEFF);",
+          "new": "s_printf(gui->txt_buf, \"\\nRestaurar: %d MiB total.\\n\",\n\t\t\t(u32)((use_multipart ? (u64)totalCheckFileSize : fileSize) >> (u64)9) >> SECTORS_TO_MIB_COEFF);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FF0000 Fatal error (%d) when reading from SD!#\\n\"\n\t\t\t\t\"#FF0000 This device may be in an inoperative state!#\\n\"\n\t\t\t\t\"#FFDD00 Please try again now!#\\n\", res);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\"\\n#FF0000 Error fatal (%d) al leer SD!#\\n\"\n\t\t\t\t\"#FF0000 El dispositivo puede quedar inoperativo!#\\n\"\n\t\t\t\t\"#FFDD00 Reintenta ahora!#\\n\", res);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"#FF0000 Aborting...#\\n\"\n\t\t\t\t\t\"#FF0000 This device may be in an inoperative state!#\\n\"\n\t\t\t\t\t\"#FFDD00 Please try again now!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"#FF0000 Cancelando.#\\n\"\n\t\t\t\t\t\"#FF0000 El dispositivo puede quedar inoperativo!#\\n\"\n\t\t\t\t\t\"#FFDD00 Reintenta ahora!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n\\n#FFDD00 Are you really sure?#\");",
+          "new": "strcat(txt_buf, \"\\n\\n#FFDD00 Seguro de continuar?#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf,\n\t\t\t\"\\n\\nThe mode you selected will only restore\\nthe partitions that it can find.\\n\"\n\t\t\t\"If it is not found, it will be skipped\\nand continue with the next.\");",
+          "new": "strcat(txt_buf,\n\t\t\t\"\\n\\nEl modo elegido solo restaura\\nlas particiones que encuentre.\\n\"\n\t\t\t\"Si no existe, se omite\\ny sigue con la siguiente.\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + orig_msg_len, \"\\n\\n#888888 Wait... (%ds)#\", failsafe_wait);",
+          "new": "s_printf(txt_buf + orig_msg_len, \"\\n\\n#888888 Espera (%ds)#\", failsafe_wait);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + orig_msg_len, \"\\n\\nPress #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\");",
+          "new": "s_printf(txt_buf + orig_msg_len, \"\\n\\nPulsa #FF8000 POWER# y sigue.\\nPulsa #FF8000 VOL# y aborta.\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },

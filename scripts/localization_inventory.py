@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 
 TOKEN = re.compile(r'//[^\n]*|/\*.*?\*/|"(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\'|[A-Za-z_]\w*|[()]', re.S)
-DISPLAY = re.compile(r'^(?:gfx_printf|gfx_puts|[EW]PRINTF(?:ARGS)?|MDEF_(?:CAPTION|HANDLER|CHOICE)|lv_label_set_(?:static_)?text|lv_mbox_set_text|lv_win_add_btn|lv_tabview_add_tab|nyx_create_standard_window|create_window_autoboot|lv_btnm_set_map|lv_mbox_add_btns)$')
+DISPLAY = re.compile(r'^(?:gfx_printf|gfx_puts|[EW]PRINTF(?:ARGS)?|MDEF_(?:CAPTION|HANDLER|CHOICE)|lv_label_set_(?:static_)?text|lv_mbox_set_text|lv_win_add_btn|lv_tabview_add_tab|nyx_create_standard_window|create_window_autoboot|lv_btnm_set_map|lv_mbox_add_btns|create_mbox_text|lv_label_ins_text|lv_label_set_array_text)$')
 BUFFER = re.compile(r'^(?:s_printf|snprintf|strcpy|strcat)$')
 BUFFER_DEST = re.compile(r'\(\s*(?:gui->txt_buf|txt_buf2?|lbl_text)(?:\s*[+,])')
 ENGLISH = re.compile(r'\b(?:failed|failure|warning|please|press|unknown|found|missing|continue|your|the|you|size|sector[s]?|read|write|enabled|disabled|current|backup|restore|settings|loading|success)\b',re.I)

@@ -334,6 +334,54 @@
           "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 El archivo debe ser#\\n#FFDD00 m\\366ltiplo de 4 MiB.#\\n#FFDD00 Cancelando...#\");",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Fallo: leer %d bloques (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 en eMMC! Fallo de verificacion.#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Fallo: leer %d bloques (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 en eMMC! Fallo de verificaci\\365n.#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Fallo: leer %d bloques (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 en SD! Fallo de verificacion.#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Fallo: leer %d bloques (@LBA %08X),#\\n\"\n\t\t\t\t\t\t\"#FF0000 en SD! Fallo de verificaci\\365n.#\\n\",\n\t\t\t\t\t\tnum, lba_curr);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Datos SD/eMMC (@LBA %08X) no coinciden!#\\n\"\n\t\t\t\t\t\t\"\\n#FF0000 Fallo de verificacion#\\n\",\n\t\t\t\t\t\tlba_curr);",
+          "new": "s_printf(gui->txt_buf,\n\t\t\t\t\t\t\"\\n#FF0000 Datos SD/eMMC (@LBA %08X) no coinciden!#\\n\"\n\t\t\t\t\t\t\"\\n#FF0000 Fallo de verificaci\\365n#\\n\",\n\t\t\t\t\t\tlba_curr);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF8000 Copia SD dividida supera el#\\n#FF8000 tam. de particion eMMC!#\\n#FFDD00 Cancelando.#\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF8000 Copia SD dividida supera el#\\n#FF8000 tam. de partici\\365n eMMC!#\\n#FFDD00 Cancelando.#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FFDD00 Carpeta destino vacia.#\\n\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FFDD00 Carpeta destino vac\\364a.#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF0000 Copia SD dividida no coincide con#\\n#FF0000 tam. de particion eMMC!#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF0000 Copia SD dividida no coincide con#\\n#FF0000 tam. de partici\\365n eMMC!#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF8000 Copia SD supera el#\\n#FF8000 tam. de particion eMMC!#\\n#FFDD00 Cancelando.#\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF8000 Copia SD supera el#\\n#FF8000 tam. de partici\\365n eMMC!#\\n#FFDD00 Cancelando.#\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcpy(gui->txt_buf, \"\\n#FF0000 Copia SD no coincide con#\\n#FF0000 tam. de particion eMMC.#\\n\");",
+          "new": "strcpy(gui->txt_buf, \"\\n#FF0000 Copia SD no coincide con#\\n#FF0000 tam. de partici\\365n eMMC.#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
