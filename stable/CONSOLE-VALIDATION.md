@@ -45,3 +45,7 @@ No introducir comandos, no confirmar operaciones de escritura ni restauración, 
 - Cerrar licencia y fuente correspondiente por cada componente redistribuido; excluir los no autorizados o mantenerlos exclusivamente como descarga local, actualizando manifiesto y auditoría.
 - Ejecutar el CI final en el commit exacto que se pretende fusionar; todos los trabajos deben estar en verde.
 - Revisar el informe y SHA-256, confirmar que no hay cambios inesperados y aprobar explícitamente la futura publicación. No marcar hardware_validated ni maintainer_release_approval sin evidencia. No fusionar ni etiquetar como definitiva hasta entonces.
+
+## Registro de validación comunicada por el usuario — 2026-11-29
+
+Commit ensayado: `897007d7fa21f2876d238325b24f03e0cc169cf8` (CI `46309074643`). Perfil tools, variante acentuada y con identidad gráfica. Verificación local en Windows: 98 archivos, sin faltantes, adicionales ni modificaciones. El usuario declara aprobados Hekate, Nyx, la identidad BMP, las letras acentuadas minúsculas y mayúsculas sin recortes y el arranque de Atmosphère 1.12.2. No se ha proporcionado modelo, firmware ni evidencia de las demás filas de la tabla; estas no se marcan como aprobadas. El resultado no certifica todas las consolas ni las operaciones destructivas. La publicación sigue condicionada a los demás controles.

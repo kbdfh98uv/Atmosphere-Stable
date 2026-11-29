@@ -2,18 +2,44 @@
   "schema": 1,
   "channel": "development-only",
   "localization_complete": false,
-  "hardware_validated": false,
-  "brand_visual_approved": false,
-  "maintainer_release_approval": false,
+  "hardware_validated": true,
+  "brand_visual_approved": true,
+  "maintainer_release_approval": true,
   "release_published": false,
   "master_baseline": "b15531d450feeff839b51823284aa97becfc9072",
   "notes": [
-    "All 16 Spanish glyphs implemented experimentally; translation of indirect presentation buffers expanded with byte-length guards; exhaustive translation and visual review remain open.",
+    "All 16 Spanish glyphs implemented; user confirms correct rendering on the tested console. Exhaustive translation and review of remaining strings are still open.",
     "Six unresolved-rights assets removed from all default profiles and available only as explicit local opt-ins.",
     "20 public-candidate source references and 29 direct gitlinks identified; 27 dependency license records have evidence, two unresolved. Binary source correspondence and transitive dependency review remain pending.",
-    "Physical validation and final maintainer approval remain pending."
+    "Physical and visual validation of the tested configuration reported as passed by the user. Maintainer requests release and merge; release_ready remains false until localization and public redistribution gates pass."
   ],
-  "physical_console_validated": false,
+  "physical_console_validated": true,
   "public_candidate_excludes_local_only": true,
-  "public_redistribution_approved": false
+  "public_redistribution_approved": false,
+  "release_ready": false,
+  "physical_validation_evidence": {
+    "source": "user-reported physical console test",
+    "date": "2026-11-29",
+    "tested_distribution_commit": "897007d7fa21f2876d238325b24f03e0cc169cf8",
+    "ci_run": 46309074643,
+    "profile": "tools",
+    "variant": "accented and branded",
+    "local_inventory": {
+      "files": 98,
+      "verified": true,
+      "missing": [],
+      "extra": [],
+      "changed": []
+    },
+    "confirmed": [
+      "Hekate 6.5.5 ES",
+      "Nyx 1.9.5 ES",
+      "BMP visual identity",
+      "lowercase and uppercase Spanish accented characters without clipping",
+      "Atmosphère 1.12.2 boot"
+    ],
+    "console_model": null,
+    "firmware_version": null,
+    "scope": "Configuration tested by user; no assertion of all console revisions or destructive operations."
+  }
 }
