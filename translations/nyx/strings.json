@@ -95,6 +95,10 @@
         [
           "lv_label_set_static_text(lbl_mid, \"Save Options\");",
           "lv_label_set_static_text(lbl_mid, \"Guardar ajustes\");"
+        ],
+        [
+          "lv_mbox_set_text(mbox, \"#FF8000 Do you really want#\\n#FF8000 to power off?#\");",
+          "lv_mbox_set_text(mbox, \"#FF8000 Quieres apagar#\\n#FF8000 la consola?#\");"
         ]
       ]
     },
@@ -441,6 +445,10 @@
         [
           "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  Migrate emuMMC\");",
           "lv_label_set_static_text(label_btn, SYMBOL_SHUFFLE\"  Migrar emuMMC\");"
+        ],
+        [
+          "lv_label_set_static_text(label_btn, emu_info.enabled ? \"#96FF00 \"SYMBOL_OK\"  Enabled!#\" : \"#FF8000 \"SYMBOL_CLOSE\"  Disabled!#\");",
+          "lv_label_set_static_text(label_btn, emu_info.enabled ? \"#96FF00 \"SYMBOL_OK\"  Activada!#\" : \"#FF8000 \"SYMBOL_CLOSE\"  Desactivada!#\");"
         ]
       ]
     },

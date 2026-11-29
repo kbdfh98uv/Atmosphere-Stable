@@ -17,3 +17,13 @@ Licencia del código upstream: GPL-2.0. Crédito: CTCaer y colaboradores.
 ## Segunda fase: Hekate ESP
 
 Referencia: [LopezTutoriales/Hekate-ESP](https://github.com/LopezTutoriales/Hekate-ESP/tree/e3b4fbdab79d4ee57d9eff6325d19958c1b41107), Hekate 6.5.2 / Nyx 1.9.2, GPL-2.0. A partir de la comparación de ambos ZIP se seleccionaron 95 llamadas de presentación, adaptando la redacción y conservando los símbolos, argumentos, colores y saltos de línea. Total: 136 sustituciones en 9 archivos. No se traslada código funcional de la versión antigua. Se mantienen ASCII y las fuentes oficiales por ahora. Falta compilar y revisar la interfaz en hardware. Atribución: LopezTutoriales y colaboradores; CTCaer y colaboradores.
+
+## Tercera fase: compilación experimental
+
+Total de sustituciones: 138 en nueve archivos; 2 nuevas para confirmación de apagado y estado de emuMMC. El workflow compila solo Nyx con devkitARM, conserva el cargador oficial y publica un artefacto de CI separado (no una release) con el binario, parche, licencia, commit de fuente, digest de imagen de herramientas y SHA-256. La imagen de devkitARM usa etiqueta latest y el digest se registra en cada ejecución; queda pendiente fijarla una vez validada. El binario no se añade todavía a los perfiles Stable.
+
+### Fuentes y caracteres españoles
+
+En la fuente oficial, bdk/libs/lv_conf.h define LV_TXT_UTF8=0. Las tablas InterUI 20/30 y Ubuntu Mono solo incluyen el rango ASCII; las tablas de símbolos se encadenan en lv_font_builtin.c. Las imágenes de glifos de InterUI se leen de res.pak en direcciones y desplazamientos fijos. El fork ESP tampoco amplía estas tablas. No habilitar UTF-8 a ciegas: primero auditar los códigos de símbolos, diseñar una extensión de glifos sin colisiones, probar dibujo, anchura, recorte y navegación. Mientras tanto mantener texto ASCII.
+
+Las pruebas automáticas no sustituyen las pruebas en una consola. El paquete experimental debe usar recursos oficiales coincidentes, no incluye el res.pak ni firmware y no modifica la instalación existente.

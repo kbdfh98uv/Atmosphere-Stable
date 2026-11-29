@@ -54,3 +54,40 @@ jobs:
           git -C hekate-source diff --check
           test "$(git -C hekate-source diff --name-only | wc -l)" -eq 9
           git -C hekate-source diff --stat
+  nyx-build:
+    needs: nyx-localization
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: CTCaer/hekate
+          ref: 8e1392df4569ac501a115867056b13c361429e9e
+          path: hekate-build
+      - name: Localizar codigo fuente
+        run: |
+          python3 scripts/localize_nyx.py hekate-build
+          git -C hekate-build diff --check
+          mkdir -p nyx-artifact
+          git -C hekate-build diff > nyx-artifact/nyx-es.patch
+          cp hekate-build/LICENSE nyx-artifact/LICENSE
+      - name: Compilar Nyx con devkitARM
+        run: |
+          docker pull devkitpro/devkitarm:latest
+          docker image inspect devkitpro/devkitarm:latest --format '{{index .RepoDigests 0}}' > nyx-artifact/toolchain-image.txt
+          docker run --rm -v "$PWD/hekate-build:/src" -w /src devkitpro/devkitarm:latest bash -lc 'export DEVKITPRO=/opt/devkitpro DEVKITARM=/opt/devkitpro/devkitARM; export PATH="$DEVKITARM/bin:$PATH"; arm-none-eabi-gcc --version; make -C nyx -j2; arm-none-eabi-readelf -h build/nyx/nyx.elf'
+      - name: Verificar y preparar artefacto experimental
+        run: |
+          test -s hekate-build/output/nyx.bin
+          cp hekate-build/output/nyx.bin nyx-artifact/nyx.bin
+          printf '%s\n' '8e1392df4569ac501a115867056b13c361429e9e' > nyx-artifact/source-commit.txt
+          printf '%s\n' 'Nyx 1.9.5 ES experimental. No validado en consola. Requiere los recursos oficiales de la misma version.' > nyx-artifact/README.txt
+          cd nyx-artifact
+          sha256sum nyx.bin nyx-es.patch > SHA256SUMS
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nyx-1.9.5-es-experimental
+          path: nyx-artifact/
+          if-no-files-found: error
