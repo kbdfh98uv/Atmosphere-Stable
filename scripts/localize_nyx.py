@@ -2,9 +2,17 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+def display_signature(text):
+    """Non-string syntax and significant display formatting."""
+    literal = r'"(?:\\.|[^"\\])*"'
+    tokens = r'#[0-9A-Fa-f]{6}|\\[nrt]|%(?:[-+0-9.*lhz]*[A-Za-z%])|SYMBOL_\w+'
+    return re.sub(literal, '""', text), re.findall(tokens, text)
+
 
 def translate(source):
     manifest = json.loads((ROOT / "translations/nyx/strings.json").read_text(encoding="utf-8"))
@@ -26,6 +34,8 @@ def translate(source):
             old, new, expected = rule["old"], rule["new"], rule["count"]
             if expected < 1 or text.count(old) != expected or not new.isascii():
                 raise ValueError(f"Cadena o cantidad inesperada: {old}")
+            if rule.get("kind") == "display-only" and display_signature(old) != display_signature(new):
+                raise ValueError(f"Regla de interfaz altera la sintaxis o formato: {old}")
             text = text.replace(old, new)
         changes.append((path, text.encode("utf-8")))
     # The backup/restore dispatch depends on the visible label in upstream.

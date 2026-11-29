@@ -201,6 +201,12 @@
           "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Main configuration#\\n\\n\"\n\t\t\t\"You changed the configuration!\\n\\n\"\n\t\t\t\"Do you want to save it?\");",
           "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuracion principal#\\n\\n\"\n\t\t\t\"Has cambiado la configuracion!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
           "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Do you really want#\\n#FF8000 to reload hekate & Nyx?#\\n\\n\"\n\t\t\"This also checks\\n#96FF00 bootloader/update.bin#\\nfor hekate updates\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Quieres realmente#\\n#FF8000 recargar Hekate y Nyx?#\\n\\n\"\n\t\t\"Esto tambien comprueba\\n#96FF00 bootloader/update.bin#\\npara buscar actualizaciones de Hekate\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -543,6 +549,18 @@
           "old": "lv_label_set_static_text(label_txt6,\n\t\t\"View battery and battery charger related info.\\n\"\n\t\t\"Additionally you can dump battery charger's registers.\\n\");",
           "new": "lv_label_set_static_text(label_txt6,\n\t\t\"Consulta informacion de la bateria y su cargador.\\n\"\n\t\t\"Tambien puedes extraer los registros del cargador.\\n\");",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lb_desc4,\n\t\t\"#00DDFF SDMMC1 Errors:#\\n\"\n\t\t\"Init fails:\\n\"\n\t\t\"Read/Write fails:\\n\"\n\t\t\"Read/Write errors:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc4,\n\t\t\"#00DDFF Errores SDMMC1:#\\n\"\n\t\t\"Fallos al iniciar:\\n\"\n\t\t\"Fallos lect./escr.:\\n\"\n\t\t\"Errores lect./escr.:\"\n\t);",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lb_desc3,\n\t\t\"#00DDFF Found FAT FS:#\\n\"\n\t\t\"Filesystem:\\n\"\n\t\t\"Cluster:\\n\"\n\t\t\"Size free/total:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc3,\n\t\t\"#00DDFF Sistema FAT detectado:#\\n\"\n\t\t\"Sistema de archivos:\\n\"\n\t\t\"Cluster:\\n\"\n\t\t\"Libre/total:\"\n\t);",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -810,6 +828,48 @@
           "old": "emmc_btn_ctxt.restore = false;\n\tif (strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), SYMBOL_UPLOAD\"  Backup eMMC\"))\n\t\temmc_btn_ctxt.restore = true;",
           "new": "const char *action_label = lv_label_get_text(lv_obj_get_child(btn, NULL));\n\tif (!action_label)\n\t\treturn LV_RES_OK;\n\tif (!strcmp(action_label, SYMBOL_UPLOAD\"  Copia eMMC\"))\n\t\temmc_btn_ctxt.restore = false;\n\telse if (!strcmp(action_label, SYMBOL_DOWNLOAD\"  Restaurar eMMC\"))\n\t\temmc_btn_ctxt.restore = true;\n\telse\n\t\treturn LV_RES_OK;",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Allows you to backup the BOOT physical partitions.\\n\"\n\t\t\t\"They contain the BCT, keys and various package1.\\n\"\n\t\t\t\"#FF8000 These are paired with the RAW GPP backup.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite respaldar las particiones fisicas BOOT.\\n\"\n\t\t\t\"Contienen BCT, claves y varios package1.\\n\"\n\t\t\t\"#FF8000 Se usan junto con la copia RAW GPP.#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Allows you to restore the BOOT physical partitions.\\n\"\n\t\t\t\"They contain the BCT, keys and various package1.\\n\"\n\t\t\t\"#FF8000 These are paired with the RAW GPP restore.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite restaurar las particiones fisicas BOOT.\\n\"\n\t\t\t\"Contienen BCT, claves y varios package1.\\n\"\n\t\t\t\"#FF8000 Se usan junto con la restauracion RAW GPP.#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Allows you to backup the GPP physical partition.\\n\"\n\t\t\t\"It contains, CAL0, various package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 This is paired with the BOOT0/1 backups.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite respaldar la particion fisica GPP.\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 Se usa junto con las copias BOOT0/1.#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Allows you to restore the GPP physical partition.\\n\"\n\t\t\t\"It contains, CAL0, various package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 This is paired with the BOOT0/1 restore.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite restaurar la particion fisica GPP.\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 Se usa junto con la restauracion BOOT0/1.#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Allows you to backup the partitions from RAW GPP except\\n\"\n\t\t\t\"USER. It contains, CAL0, various package2, SYSTEM, etc.\\n\"\n\t\t\t\"#FF8000 This is an incomplete backup.#\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Permite respaldar las particiones RAW GPP excepto\\n\"\n\t\t\t\"USER. Contiene CAL0, varios package2, SYSTEM, etc.\\n\"\n\t\t\t\"#FF8000 Esta copia es incompleta.#\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Allows you to restore ALL partitions from RAW GPP\\n\"\n\t\t\t\"It contains, CAL0, various package2, SYSTEM, USER, etc.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Permite restaurar TODAS las particiones de RAW GPP\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Allows you to backup the USER partition from RAW GPP.\\n\"\n\t\t\t\"#FF8000 This is an incomplete backup.#\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Permite respaldar la particion USER de RAW GPP.\\n\"\n\t\t\t\"#FF8000 Esta copia es incompleta.#\\n\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -909,6 +969,24 @@
           "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Choose between images created in the emuMMC folder\\n\"\n\t\t\"or in SD card partitions. You can have at most 3 partition\\n\"\n\t\t\"based and countless file based.\");",
           "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Elige entre imagenes creadas en la carpeta emuMMC\\n\"\n\t\t\"o en particiones de la SD. Hasta 3 emuMMC basadas en\\n\"\n\t\t\"particiones y multiples basadas en archivos.\");",
           "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 emuMMC Configuration#\\n\\n\"\n\t\t\"#96FF00 The emuMMC configuration#\\n#96FF00 was saved to sd card!#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Configuracion de emuMMC#\\n\\n\"\n\t\t\"#96FF00 La configuracion de emuMMC#\\n#96FF00 se guardo en la SD!#\");",
+          "count": 2,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Allows you to create a new #C7EA46 SD File# or #C7EA46 SD Raw Partition#\\n\"\n\t\t\"emuMMC. You can create it from eMMC or a eMMC Backup.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Permite crear una emuMMC en #C7EA46 archivos SD# o #C7EA46 particion SD#\\n\"\n\t\t\"desde eMMC o una copia de eMMC.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Migrate a backup to a #C7EA46 SD File emuMMC# or repair an existing\\n#C7EA46 SD Raw Partition emuMMC#.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Migra una copia a #C7EA46 emuMMC en archivos SD# o repara una\\n#C7EA46 emuMMC en particion SD# existente.\\n\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -1154,6 +1232,54 @@
           "old": "win = nyx_create_standard_window(SYMBOL_CHIP\" eMMC Partition Manager\", NULL);",
           "new": "win = nyx_create_standard_window(SYMBOL_CHIP\" Gestor de particiones eMMC\", NULL);",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status,\n\t\t\"This will flash #C7EA46 Kernel#, #C7EA46 DTB# and #C7EA46 Recovery# if found.\\n\"\n\t\t\"These will be deleted after a successful flash.\\n\"\n\t\t\"Do you want to continue?\");",
+          "new": "lv_label_set_text(lbl_status,\n\t\t\"Instalara #C7EA46 Kernel#, #C7EA46 DTB# y #C7EA46 Recovery# si existen.\\n\"\n\t\t\"Estos archivos se borraran si la instalacion termina bien.\\n\"\n\t\t\"Quieres continuar?\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 SD Partition Manager#\\n\\n\"\n\t\t\"#FFDD00 Warning: Do you really want to continue?!#\\n\\n\"\n\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Gestor de particiones SD#\\n\\n\"\n\t\t\"#FFDD00 Advertencia: Quieres continuar realmente?!#\\n\\n\"\n\t\t\"Pulsa #FF8000 POWER# para continuar.\\nPulsa #FF8000 VOL# para cancelar.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 eMMC Partition Manager#\\n\\n\"\n\t\t\"#FFDD00 Warning: Do you really want to continue?!#\\n\\n\"\n\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Gestor de particiones eMMC#\\n\\n\"\n\t\t\"#FFDD00 Advertencia: Quieres continuar realmente?!#\\n\\n\"\n\t\t\"Pulsa #FF8000 POWER# para continuar.\\nPulsa #FF8000 VOL# para cancelar.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status,\n\t\t\"Please select a partition scheme:\\n\\n\"\n\t\t\"#C7EA46 Dynamic:# Android 13+ (Preferred)\\n\"\n\t\t\"#C7EA46 Legacy:# Android 11\\n\");",
+          "new": "lv_label_set_text(lbl_status,\n\t\t\"Elige un esquema de particiones:\\n\\n\"\n\t\t\"#C7EA46 Dinamico:# Android 13+ (preferido)\\n\"\n\t\t\"#C7EA46 Clasico:# Android 11\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FFDD00 The SD Card cannot be backed up automatically!#\\n\"\n\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\\n\"\n\t\t\t\"You will be asked to back up your files later via UMS.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FFDD00 No se puede respaldar la SD automaticamente!#\\n\"\n\t\t\t\"#FFDD00 Tambien se borraran las demas particiones!#\\n\\n\"\n\t\t\t\"Se te pedira respaldar los archivos mediante UMS.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_text(lbl_status,\n\t\t\"#FF8000 Warning: Do you really want to continue?!#\\n\\n\"\n\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\");",
+          "new": "lv_label_set_text(lbl_status,\n\t\t\"#FF8000 Advertencia: Quieres continuar realmente?!#\\n\\n\"\n\t\t\"Pulsa #FF8000 POWER# para continuar.\\nPulsa #FF8000 VOL# para cancelar.\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Note 1: Only up to #C7EA46 1.2GB# can be backed up. If more, you will be asked to back them manually at the next step.\\n\"\n\t\t\t\"Note 2: Resized emuMMC formats the USER partition. A save data manager can be used to move them over.\\n\"\n\t\t\t\"Note 3: The #C7EA46 Flash Linux# and #C7EA46 Flash Android# will flash files if suitable partitions and installer files are found.\\n\");",
+          "new": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Solo se pueden respaldar hasta #C7EA46 1.2GB#. Si hay mas, se pedira una copia manual en el paso siguiente.\\n\"\n\t\t\t\"Nota 2: Redimensionar emuMMC formatea USER. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Note 1: Any partition existing after the selected ones gets removed from the table.\\n\"\n\t\t\t\"Note 2: The HOS USER partition gets formatted. A save data manager can be used to move them over.\\n\"\n\t\t\t\"Note 3: The #C7EA46 Flash Linux# and #C7EA46 Flash Android# will flash files if suitable partitions and installer files are found.\\n\");",
+          "new": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Las particiones que sigan a las seleccionadas se eliminan de la tabla.\\n\"\n\t\t\t\"Nota 2: Se formatea la particion USER de HOS. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     }

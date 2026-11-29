@@ -43,3 +43,7 @@ CI de fase 7 en verde: https://github.com/kbdfh98uv/Atmosphere-Stable/actions/ru
 ## Fase 9 — diagnóstico de hardware
 
 Se traducen 62 cadenas de presentación dentro de 14 llamadas en gui_info.c, preservando el orden de etiquetas y saltos de línea, formatos, colores y unidades. Total acumulado: 250 sustituciones de reglas (un bloque puede contener varias cadenas). No se modifican registros, claves ni cálculos de diagnóstico. Los textos son todavía ASCII y deben comprobarse visualmente por posibles recortes. CI previo de fase 8: https://github.com/kbdfh98uv/Atmosphere-Stable/actions/runs/46296040052.
+
+## Fase 12 — mensajes de operaciones y advertencias
+
+CI previo: https://github.com/kbdfh98uv/Atmosphere-Stable/actions/runs/46297477803. 22 ocurrencias de bloques de interfaz adicionales, con 66 sustituciones textuales. Total de reglas aplicadas a Nyx: 272. Se contrastaron los ZIP oficiales y español aportados. Los avisos conservan la distinción entre copia completa e incompleta, formateo de USER, eliminación de particiones y borrado posterior de archivos de instalación. Las reglas nuevas se marcan display-only y la herramienta valida automáticamente que no cambien la sintaxis ajena a literales, marcadores de color, escapes, iconos o formatos. Se agregan pruebas unitarias de la firma. No certifica corrección semántica ni ausencia de recortes; no hay prueba en consola.
