@@ -151,11 +151,6 @@
           "kind": "display-call"
         },
         {
-          "old": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
-          "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/a\\370o:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
-          "count": 1
-        },
-        {
           "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revision Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revision prueba final:\\n\"\n\t\t\"Revision prueba del chip:\\n\"\n\t\t\"Revision BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"Codigo producto:\\n\"\n\t\t\"Codigo fabricante:\\n\"\n\t\t\"Codigo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
           "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#FF8000 SoC:#\\n\"\n\t\t\"#FF8000 SKU:#\\n\"\n\t\t\"#FF8000 DRAM ID:#\\n\"\n\t\t\"#FF8000 Fusibles quemados (ODM 7/6):#\\n\"\n\t\t\"Campos ODM (4/6/7):\\n\"\n\t\t\"Clave de arranque seguro (SBK):\\n\"\n\t\t\"Clave del dispositivo (DK):\\n\"\n\t\t\"Clave publica (PK SHA256):\\n\\n\"\n\t\t\"Revisi\\365n Keygen HOS:\\n\"\n\t\t\"Controlador USB (BROM):\\n\"\n\t\t\"Revisi\\365n prueba final:\\n\"\n\t\t\"Revisi\\365n prueba del chip:\\n\"\n\t\t\"Revisi\\365n BootROM:\\n\\n\"\n\t\t\"#FF8000 CPU/GPU/SoC Speedo:#\\n\"\n\t\t\"CPU/GPU/SoC IDDQ:\\n\"\n\t\t\"CPU Speedo 1:\\n\"\n\t\t\"SoC Speedo 2:\\n\\n\"\n\t\t\"C\\365digo producto:\\n\"\n\t\t\"C\\365digo fabricante:\\n\"\n\t\t\"C\\365digo FAB/LOT:\\n\"\n\t\t\"ID oblea:\\n\"\n\t\t\"Coordenada X:\\n\"\n\t\t\"Coordenada Y:\\n\\n\"\n\t\t\"Uptime:\"\n\t);",
           "count": 1
