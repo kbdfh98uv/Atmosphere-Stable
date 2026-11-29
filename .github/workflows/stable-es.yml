@@ -1,0 +1,23 @@
+name: Stable ES - comprobaciones
+on:
+  push:
+    branches: [stable-es, master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar manifiesto
+        run: python -m json.tool stable/components.json > /dev/null
+      - name: Pruebas del ensamblador
+        run: python -m unittest discover -s stable -p 'test_*.py' -v
+      - name: Ensamblar base oficial (verificación SHA-256)
+        run: python scripts/stable_build.py --output "${RUNNER_TEMP}/stable-base"
