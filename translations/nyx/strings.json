@@ -1,0 +1,196 @@
+{
+  "source_repository": "CTCaer/hekate",
+  "source_commit": "8e1392df4569ac501a115867056b13c361429e9e",
+  "version": "6.5.5 / 1.9.5",
+  "status": "partial-ascii",
+  "files": [
+    {
+      "path": "nyx/nyx_gui/frontend/gui.c",
+      "sha256": "1092733706b805139a75ab7ebc1813a99a4a5c631712088562bb49110de7566d",
+      "replacements": [
+        [
+          "+ 8,\"Launch#\"",
+          "+ 8,\"Iniciar#\""
+        ],
+        [
+          "\" Launch#\"",
+          "\" Iniciar#\""
+        ],
+        [
+          "\" More Configs#\"",
+          "\" Otras config.#\""
+        ],
+        [
+          "\"THE ALL IN ONE BOOTLOADER FOR ALL YOUR NEEDS\"",
+          "\"GESTOR DE ARRANQUE TODO EN UNO\""
+        ],
+        [
+          "SYMBOL_SETTINGS\" Nyx Settings\"",
+          "SYMBOL_SETTINGS\" Ajustes Nyx\""
+        ],
+        [
+          "SYMBOL_POWER\" Power Off\"",
+          "SYMBOL_POWER\" Apagar\""
+        ],
+        [
+          "SYMBOL_REBOOT\" Reboot\"",
+          "SYMBOL_REBOOT\" Reiniciar\""
+        ],
+        [
+          "SYMBOL_REFRESH\" Reload\"",
+          "SYMBOL_REFRESH\" Recargar\""
+        ],
+        [
+          "SYMBOL_HOME\" Home\"",
+          "SYMBOL_HOME\" Inicio\""
+        ],
+        [
+          "SYMBOL_TOOLS\" Tools\"",
+          "SYMBOL_TOOLS\" Herramientas\""
+        ],
+        [
+          "SYMBOL_INFO\" Console Info\"",
+          "SYMBOL_INFO\" Info. consola\""
+        ],
+        [
+          "SYMBOL_SETTINGS\" Options\"",
+          "SYMBOL_SETTINGS\" Opciones\""
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_tools.c",
+      "sha256": "bda1ba3755ee25b185f461fd8320926457226545d52861918999738043881a32",
+      "replacements": [
+        [
+          "lv_label_set_static_text(label_txt, \"USB Mass Storage\")",
+          "lv_label_set_static_text(label_txt, \"Almacenamiento USB\")"
+        ],
+        [
+          "SYMBOL_SD\"  SD Card\"",
+          "SYMBOL_SD\"  Tarjeta SD\""
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"USB Input Devices\")",
+          "lv_label_set_static_text(label_txt3, \"Entrada USB\")"
+        ],
+        [
+          "lv_label_set_static_text(label_txt, \"Backup & Restore\")",
+          "lv_label_set_static_text(label_txt, \"Copiar y restaurar\")"
+        ],
+        [
+          "SYMBOL_UPLOAD\"  Backup eMMC\"",
+          "SYMBOL_UPLOAD\"  Copia eMMC\""
+        ],
+        [
+          "SYMBOL_DOWNLOAD\"  Restore eMMC\"",
+          "SYMBOL_DOWNLOAD\"  Restaurar eMMC\""
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"SD Partitions & USB\")",
+          "lv_label_set_static_text(label_txt3, \"Particiones SD y USB\")"
+        ],
+        [
+          "SYMBOL_SD\"  Partition SD Card\"",
+          "SYMBOL_SD\"  Particionar SD\""
+        ],
+        [
+          "SYMBOL_USB\"  USB Tools\"",
+          "SYMBOL_USB\"  Herramientas USB\""
+        ],
+        [
+          "lv_label_set_static_text(label_txt, \"Misc\")",
+          "lv_label_set_static_text(label_txt, \"Varios\")"
+        ],
+        [
+          "SYMBOL_DIRECTORY\"  Fix Archive Bit\"",
+          "SYMBOL_DIRECTORY\"  Reparar bit archivo\""
+        ],
+        [
+          "SYMBOL_KEYBOARD\"  Calibrate Touchscreen\"",
+          "SYMBOL_KEYBOARD\"  Calibrar pantalla\""
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"Others\")",
+          "lv_label_set_static_text(label_txt3, \"Otros\")"
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_info.c",
+      "sha256": "d2f44fa60add633c6a9bee05cafb9abd4b3056a1da57ae208cee6428c13bf6ca",
+      "replacements": [
+        [
+          "lv_label_set_static_text(label_txt, \"SoC & HW Info\")",
+          "lv_label_set_static_text(label_txt, \"Info. del hardware\")"
+        ],
+        [
+          "SYMBOL_CIRCUIT\"  HW & Fuses\"",
+          "SYMBOL_CIRCUIT\"  HW y fusibles\""
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"Storage & Battery Info\")",
+          "lv_label_set_static_text(label_txt3, \"Memoria y carga\")"
+        ],
+        [
+          "SYMBOL_BATTERY_FULL\"  Battery\"",
+          "SYMBOL_BATTERY_FULL\"  Carga\""
+        ]
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_options.c",
+      "sha256": "6fae0245cc26b55551706c01b32c1e4002dc14753705474bef244d6d75b4d94f",
+      "replacements": [
+        [
+          "lv_label_set_static_text(label_txt, \"Main configurations\")",
+          "lv_label_set_static_text(label_txt, \"Ajustes principales\")"
+        ],
+        [
+          "lv_label_set_static_text(label_txt3, \"Ini folder configurations\")",
+          "lv_label_set_static_text(label_txt3, \"Ajustes de carpeta ini\")"
+        ],
+        [
+          "lv_label_set_static_text(acc_label, \"Accent color:\")",
+          "lv_label_set_static_text(acc_label, \"Color de acento:\")"
+        ],
+        [
+          "lv_label_set_static_text(bg_label, \"Theme color:\")",
+          "lv_label_set_static_text(bg_label, \"Color del tema:\")"
+        ],
+        [
+          "SYMBOL_REFRESH\" Grey\"",
+          "SYMBOL_REFRESH\" Gris\""
+        ],
+        [
+          "SYMBOL_BRIGHTNESS\" Black\"",
+          "SYMBOL_BRIGHTNESS\" Negro\""
+        ],
+        [
+          "SYMBOL_LIST\" Custom Color\"",
+          "SYMBOL_LIST\" Color personalizado\""
+        ],
+        [
+          "lv_label_set_static_text(lbl_sample, \"Accent sample:\")",
+          "lv_label_set_static_text(lbl_sample, \"Muestra de acento:\")"
+        ],
+        [
+          "SYMBOL_COPY\" Color Theme\"",
+          "SYMBOL_COPY\" Tema de color\""
+        ],
+        [
+          "SYMBOL_HOME\" Home Screen\"",
+          "SYMBOL_HOME\" Pantalla inicial\""
+        ],
+        [
+          "SYMBOL_CLOCK\" Clock (Offset)\"",
+          "SYMBOL_CLOCK\" Ajuste de reloj\""
+        ],
+        [
+          "SYMBOL_BRIGHTNESS\" Backlight\"",
+          "SYMBOL_BRIGHTNESS\" Brillo\""
+        ]
+      ]
+    }
+  ]
+}

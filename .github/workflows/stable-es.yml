@@ -38,3 +38,19 @@ jobs:
         with:
           name: reference-inventory
           path: ${{ runner.temp }}/inventory.json
+  nyx-localization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: CTCaer/hekate
+          ref: 8e1392df4569ac501a115867056b13c361429e9e
+          path: hekate-source
+      - name: Aplicar traduccion Nyx
+        run: python3 scripts/localize_nyx.py hekate-source
+      - name: Comprobar alcance de cambios
+        run: |
+          git -C hekate-source diff --check
+          test "$(git -C hekate-source diff --name-only | wc -l)" -eq 4
+          git -C hekate-source diff --stat

@@ -1,0 +1,15 @@
+# Nyx en español — primera fase
+
+## Auditoría de los ZIP aportados
+
+Original: CTCaer/hekate commit 8e1392df4569ac501a115867056b13c361429e9e, Hekate 6.5.5/Nyx 1.9.5. Fork Aether: e68d7c7ae3f316c67ae71ac23bf74d687543b82a, Hekate 6.5.3/Nyx 1.9.3. Ambos contienen 438 archivos, 425 idénticos, 13 distintos. Los cambios netos incluyen README, versiones y soporte HOS posterior a 22.x. Los menús gui.c, gui_tools.c y gui_options.c son idénticos y en inglés; gui_info.c solo difiere en la tabla de fusibles y su formato, no aporta una traducción española. No se incorpora código del fork Aether.
+
+## Trabajo propio
+
+41 sustituciones auditadas en cuatro archivos de interfaz. Se conserva el nombre Hekate/Nyx y las tablas de firmware originales. El texto del botón Launch y su comparación de despacho se cambian juntos para preservar el comportamiento. Se mantienen símbolos, rutas, nombres técnicos y funciones. Las fuentes InterUI 20 y 30 de esta base contienen únicamente Unicode 32–126: se usan textos ASCII provisionales sin acentos para evitar glifos ausentes. Falta ampliar fuentes, revisar anchuras, traducir diálogos restantes, compilar con devkitARM y probar en hardware.
+
+`python scripts/localize_nyx.py /ruta/hekate-oficial`
+
+El script exige los SHA-256 exactos de los cuatro originales. No modifica ningún archivo hasta que todas las validaciones previas pasan. La CI comprueba que la localización se aplica al commit fijado; aún no compila el binario. El ensamblador de distribución sigue usando Nyx oficial sin cambios hasta validar la edición localizada.
+
+Licencia del código upstream: GPL-2.0. Crédito: CTCaer y colaboradores.
