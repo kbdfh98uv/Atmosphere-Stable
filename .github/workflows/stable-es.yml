@@ -19,6 +19,14 @@ jobs:
         run: python -m json.tool stable/components.json > /dev/null
       - name: Pruebas del ensamblador
         run: python -m unittest discover -s stable -p 'test_*.py' -v
+      - name: Verificar cobertura de licencias y bloqueo de release
+        run: |
+          python scripts/release_guard.py
+          set +e
+          python scripts/release_guard.py --require-ready
+          status=$?
+          set -e
+          test "$status" -eq 2
       - name: Ensamblar base oficial (verificación SHA-256)
         run: python scripts/stable_build.py --output "${RUNNER_TEMP}/stable-base"
       - name: Ensamblar perfil homebrew de desarrollo

@@ -11,6 +11,7 @@ import urllib.request
 import zipfile
 from stable_inventory import write_inventory
 from stable_brand import build_assets, manifest as brand_manifest
+from release_guard import load as load_audit, validate as validate_audit, selected_copies
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -172,6 +173,16 @@ def install_localized_hekate(stage, binary, expected):
         dest.write_bytes(data)
 
 
+def install_notices(stage, assets, seen):
+    manifest, audit = load_audit()
+    validate_audit(manifest, audit)
+    write_file(stage, "stable-notices/THIRD-PARTY-NOTICES.md",
+               (ROOT / "THIRD-PARTY-NOTICES.md").read_bytes(), seen)
+    for copy in selected_copies(audit, {a["id"] for a in assets}):
+        write_file(stage, "stable-notices/licenses/" + Path(copy).name,
+                   (ROOT / copy).read_bytes(), seen)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
@@ -239,6 +250,7 @@ def main():
                 raise ValueError(f"Falta un archivo base: {name}")
         if output.exists():
             raise FileExistsError(output)
+        install_notices(stage, assets, seen)
         write_inventory(stage, args.profile, assets, args.experimental_boot, bool(args.nyx_bin), bool(args.hekate_bin), args.brand)
         stage.rename(output)
     print(f"Perfil {args.profile} verificado: {output}")

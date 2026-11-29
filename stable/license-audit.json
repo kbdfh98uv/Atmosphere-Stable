@@ -1,153 +1,504 @@
 {
-  "status": "preliminary-not-redistribution-approval",
-  "sources": [
+  "schema": 2,
+  "status": "not-approved-for-redistribution",
+  "scope": "all pinned distribution assets plus embedded HBL/hbmenu",
+  "records": [
     {
+      "id": "atmosphere",
+      "version": "1.12.2",
       "repository": "Atmosphere-NX/Atmosphere",
-      "github_default_branch_license": "GPL-2.0",
-      "source": "https://api.github.com/repos/Atmosphere-NX/Atmosphere",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.12.2",
+      "asset_sha256": "57d0019ff430af4b712899ff58fd341da8d9ed38159c51ade8e29fd42ecb2dda",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
+          "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Revisar fuente correspondiente exacta de los binarios 4e3f37038 y dependencias de la distribución."
     },
     {
+      "id": "fusee",
+      "version": "1.12.2 (2026-11-13)",
+      "repository": "Atmosphere-NX/Atmosphere",
+      "ref": "1.12.2",
+      "asset_sha256": "e8b8d926d5b9d68719a60c2ed40de7c0d9564417b366bdabe9975c2af9956d65",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "ecbc0593737be657aef92e3adcf3bcbd6fdb812e",
+          "copy": "stable/licenses/ecbc0593737be657aef92e3adcf3bcbd6fdb812e.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "El binario corregido se publicó después de la release; confirmar commit exacto y fuente correspondiente."
+    },
+    {
+      "id": "hekate-nyx",
+      "version": "6.5.5 / 1.9.5",
       "repository": "CTCaer/hekate",
-      "github_default_branch_license": "GPL-2.0",
-      "source": "https://api.github.com/repos/CTCaer/hekate",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v6.5.5",
+      "asset_sha256": "e3c6613fc9e099d00683063855812a6059247da6e9d75f2caa203f9e78e5df56",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Revisar dependencias y res.pak; para la variante modificada se conserva fuente completa y licencia en el kit."
     },
     {
+      "id": "hekate-payload",
+      "version": "6.5.5",
+      "repository": "CTCaer/hekate",
+      "ref": "v6.5.5",
+      "asset_sha256": "09752abd207803708add6e22151e94b71ffbaaff769d1bad759584b76ef6f05e",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente oficial de la release y variante localizada por separado; falta confirmar obligaciones completas."
+    },
+    {
+      "id": "jksv",
+      "version": "12/02/2025",
       "repository": "J-D-K/JKSV",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/J-D-K/JKSV",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "12/02/2025",
+      "asset_sha256": "a2b7f6372a4b81f3c3194aa6f96f2824bdea853b9a8ebf8c4a008d0d865a0cbf",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+          "copy": "stable/licenses/94a9ed024d3859793618152ea559a168bbcbb5e2.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y submódulos pendientes."
     },
     {
+      "id": "checkpoint",
+      "version": "5.3.0",
       "repository": "BernardoGiordano/Checkpoint",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/BernardoGiordano/Checkpoint",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v5.3.0",
+      "asset_sha256": "e2c76687df29f845f11a61a62a25327703b22250d4a78dbdbed6dd1401253e48",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
+          "copy": "stable/licenses/9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y dependencias pendientes."
     },
     {
+      "id": "goldleaf",
+      "version": "1.2.1",
       "repository": "XorTroll/Goldleaf",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/XorTroll/Goldleaf",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.2.1",
+      "asset_sha256": "4f05301db5d090d79bf04503af7e1eca587a60709c626e7e67f9e57b2fcc0017",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "3877ae0a7ff6f94ac222fd704e112723db776114",
+          "copy": "stable/licenses/3877ae0a7ff6f94ac222fd704e112723db776114.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y dependencias pendientes."
     },
     {
+      "id": "ascent-toolbox",
+      "version": "1.1.0",
       "repository": "exploitz86/Ascent-Toolbox",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/exploitz86/Ascent-Toolbox",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.1.0",
+      "asset_sha256": "735c2e0a42d0895e4c93165da1889d7fef2cde46c2213310b21a3c90067b8ecb",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+          "copy": "stable/licenses/94a9ed024d3859793618152ea559a168bbcbb5e2.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y dependencias pendientes."
     },
     {
+      "id": "switch-time",
+      "version": "0.1.6",
       "repository": "3096/switch-time",
-      "github_default_branch_license": "MIT",
-      "source": "https://api.github.com/repos/3096/switch-time",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "0.1.6",
+      "asset_sha256": "e8f19340411af6d2b6808d0ce534b346599b785132490e9f09a5f7e6eeb0a742",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "6690be372d7290849e92b4ec52a6b621f8c615f8",
+          "copy": "stable/licenses/6690be372d7290849e92b4ec52a6b621f8c615f8.txt",
+          "license": "MIT"
+        },
+        {
+          "path": "LICENSE-THIRD-PARTY",
+          "blob_sha1": "3cbeb88c9417e9241068a972e9fd52d792bc1b0b",
+          "copy": "stable/licenses/3cbeb88c9417e9241068a972e9fd52d792bc1b0b.txt",
+          "license": "BSD-3-Clause"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar ambos avisos; verificar otras dependencias."
     },
     {
+      "id": "nx-activity-log",
+      "version": "1.6.0",
       "repository": "zdm65477730/NX-Activity-Log",
-      "github_default_branch_license": "MIT",
-      "source": "https://api.github.com/repos/zdm65477730/NX-Activity-Log",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v1.6.0",
+      "asset_sha256": "c04a84744535fc483222593771a8781cef564314a1766e754821b0c69919eea4",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "4c52139382a84bdf477086280d1c3dbff7612b25",
+          "copy": "stable/licenses/4c52139382a84bdf477086280d1c3dbff7612b25.txt",
+          "license": "MIT"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar aviso de tallbl0nde y revisar dependencias."
     },
     {
-      "repository": "ppkantorski/Ultrahand-Overlay",
-      "github_default_branch_license": "GPL-2.0",
-      "source": "https://api.github.com/repos/ppkantorski/Ultrahand-Overlay",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
-    },
-    {
+      "id": "nx-ovlloader",
+      "version": "2.0.4",
       "repository": "ppkantorski/nx-ovlloader",
-      "github_default_branch_license": "ISC",
-      "source": "https://api.github.com/repos/ppkantorski/nx-ovlloader",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v2.0.4",
+      "asset_sha256": "5ec79246281349069d4fae1221d1107acd42f59d4efa65a787a78faa531a8605",
+      "evidence": [
+        {
+          "path": "LICENSE.md",
+          "blob_sha1": "a25f02b5b932d8c8b80c2429fe2273d7979a1684",
+          "copy": "stable/licenses/a25f02b5b932d8c8b80c2429fe2273d7979a1684.txt",
+          "license": "ISC"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar aviso ISC y revisar dependencias."
     },
     {
+      "id": "ultrahand",
+      "version": "2.6.1",
+      "repository": "ppkantorski/Ultrahand-Overlay",
+      "ref": "v2.6.1",
+      "asset_sha256": "b56b905288d4d2136921179e5289b8a1cced90c61ab851f602900251d0ed0718",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "GPL-2.0"
+        },
+        {
+          "path": "SUB_LICENSE",
+          "blob_sha1": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+          "copy": "stable/licenses/2f244ac814036ecd9ba9f69782e89ce6b1dca9eb.txt",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Revisar alcance de SUB_LICENSE, atribuciones, recursos y fuente correspondiente."
+    },
+    {
+      "id": "ovl-sysmodules",
+      "version": "1.3.2",
       "repository": "zdm65477730/ovl-sysmodules",
-      "github_default_branch_license": "GPL-2.0",
-      "source": "https://api.github.com/repos/zdm65477730/ovl-sysmodules",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v1.3.2",
+      "asset_sha256": "66f352f29c731c3736c4ef2d9847d7a69cc106a04d71123d9f0ad0619dde6297",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y dependencias pendientes."
     },
     {
+      "id": "status-monitor",
+      "version": "1.4.1",
       "repository": "masagrator/Status-Monitor-Overlay",
-      "github_default_branch_license": "GPL-2.0",
-      "source": "https://api.github.com/repos/masagrator/Status-Monitor-Overlay",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.4.1",
+      "asset_sha256": "ed785c5d284d1cc6c743fac92d4a99c9ee5565569e1ec7878ec25e91ed1997c0",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+          "copy": "stable/licenses/d159169d1050894d3ea3b98e1c965c4058208fe1.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y dependencias pendientes."
     },
     {
+      "id": "edizon-overlay",
+      "version": "1.0.8",
       "repository": "zdm65477730/EdiZon-Overlay",
-      "github_default_branch_license": null,
-      "source": "https://api.github.com/repos/zdm65477730/EdiZon-Overlay",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v1.0.8",
+      "asset_sha256": "2a0db93c174fcfdb1733fd2a3d727b5d9cfc661c02cb559b4af1cea2df270e22",
+      "evidence": [],
+      "redistribution": "blocked-rights-unresolved",
+      "source_correspondence": "pending",
+      "notes": "No se encontró licencia en raíz de la etiqueta; revisar upstream y autorización del fork."
     },
     {
+      "id": "awoo",
+      "version": "1.3.6",
       "repository": "Huntereb/Awoo-Installer",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/Huntereb/Awoo-Installer",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.3.6",
+      "asset_sha256": "b40c139d1a7eb30bdd2c8b6fe1884f2691dc51a7b73c7c1cbe594bf898f583a3",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "GPL-3.0"
+        },
+        {
+          "path": "Tinfoil.LICENSE",
+          "blob_sha1": "ac79b3290da5709526842d71897e10f4c5b7aa1d",
+          "copy": "stable/licenses/ac79b3290da5709526842d71897e10f4c5b7aa1d.txt",
+          "license": "MIT"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar aviso MIT de Adubbz y fuente correspondiente."
     },
     {
+      "id": "tinwoo",
+      "version": "1.0.28",
       "repository": "mrdude2478/Tinwoo-Release",
-      "github_default_branch_license": null,
-      "source": "https://api.github.com/repos/mrdude2478/Tinwoo-Release",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.0.28",
+      "asset_sha256": "8678877a9018a5f8b3b2a3db68016b2f890325c974c49c1078a584abe747e576",
+      "evidence": [],
+      "redistribution": "blocked-rights-unresolved",
+      "source_correspondence": "pending",
+      "notes": "Repositorio de releases sin LICENSE en raíz; localizar código correspondiente y permisos."
     },
     {
+      "id": "linkalho",
+      "version": "2.0.2",
       "repository": "impeeza/linkalho",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/impeeza/linkalho",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v2.0.2",
+      "asset_sha256": "79463930b9973c1bf3bb23ef22a2dc5d0fa55daf940b1964dcae67839c749bfa",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente y dependencias pendientes."
     },
     {
+      "id": "wiliwili",
+      "version": "1.6.0",
       "repository": "xfangfang/wiliwili",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/xfangfang/wiliwili",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "v1.6.0",
+      "asset_sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Revisar dependencias y recursos para la variante Switch."
     },
     {
+      "id": "sphaira",
+      "version": "1.1.1",
       "repository": "NaGaa95/sphaira",
-      "github_default_branch_license": "GPL-3.0",
-      "source": "https://api.github.com/repos/NaGaa95/sphaira",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "1.1.1",
+      "asset_sha256": "776eed26cfc46545e07ab04379761eec787dbad1fecde09321cc35ff9dbfc9df",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a",
+          "copy": "stable/licenses/e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente a la variante Switch, recursos y dependencias pendientes."
     },
     {
+      "id": "edizon-se",
+      "version": "3.8.37a",
       "repository": "tomvita/EdiZon-SE",
-      "github_default_branch_license": "GPL-2.0",
-      "source": "https://api.github.com/repos/tomvita/EdiZon-SE",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "3.8.37a",
+      "asset_sha256": "6558c51561f685c53c7673a618465d1aa17df33b77eeabf819ab8d2cf10cbced",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "89e08fb002e48e22363b7b3789a5470ffe71fea1",
+          "copy": "stable/licenses/89e08fb002e48e22363b7b3789a5470ffe71fea1.txt",
+          "license": "GPL-2.0"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Fuente correspondiente, recursos y dependencias pendientes."
     },
     {
+      "id": "sys-clk",
+      "version": "2.0.2",
       "repository": "retronx-team/sys-clk",
-      "github_default_branch_license": "NOASSERTION",
-      "source": "https://api.github.com/repos/retronx-team/sys-clk",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "2.0.2",
+      "asset_sha256": "e22506d205fa0cda4c491c7d059efdba33a97fdcc910c8b50e5f8727a7925572",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "72648e0e6d57e091add81626bac7558d2ec00f12",
+          "copy": "stable/licenses/72648e0e6d57e091add81626bac7558d2ec00f12.txt",
+          "license": "Beerware (rev. 42)"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar aviso Beerware; revisar licencias de gestor, overlay, módulo y dependencias."
     },
     {
+      "id": "n-xplorer",
+      "version": "0.7.1-crash-fix (2025-11-15 recompile)",
+      "repository": "Craftyawesome/N-Xplorer",
+      "ref": "0.7.1-crash-fix",
+      "asset_sha256": "6514c5215a6db067044fa16a5e0ff4cd77519b72c10097ed642836aa667941b0",
+      "evidence": [],
+      "redistribution": "blocked-rights-unresolved",
+      "source_correspondence": "pending",
+      "notes": "No LICENSE en raíz de la etiqueta, código y logo derivados de terceros; permiso pendiente."
+    },
+    {
+      "id": "tencent-switcher",
+      "version": "0.1.2",
+      "repository": "CaiMiao/Tencent-switcher-GUI",
+      "ref": "0.1.2",
+      "asset_sha256": "56bd1c6e4c3c82e9963e91229ba7dd1ef8d8bd520bed32b46e1f09fe37ec5c42",
+      "evidence": [
+        {
+          "path": "LICENSE",
+          "blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "copy": "stable/licenses/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7.txt",
+          "license": "GPL-3.0"
+        }
+      ],
+      "redistribution": "blocked-rights-unresolved",
+      "source_correspondence": "pending",
+      "notes": "README añade prohibición de uso comercial que contradice los permisos GPL; aclarar con autor."
+    },
+    {
+      "id": "dbi",
+      "version": "921",
       "repository": "rashevskyv/DBIPatcher",
-      "github_default_branch_license": null,
-      "source": "https://api.github.com/repos/rashevskyv/DBIPatcher",
-      "release_license_review": "pending",
-      "corresponding_source_review": "pending"
+      "ref": "921",
+      "asset_sha256": "1f8ccd8d9d8a944b3be3ef6d3c0ef9f4b433fb94d40747ce0b129be5ad310082",
+      "evidence": [],
+      "redistribution": "blocked-rights-unresolved",
+      "source_correspondence": "pending",
+      "notes": "Licencia del ejecutable DBI no establecida. El README de DBIPatcher no otorga derechos sobre DBI."
+    },
+    {
+      "id": "dbi-es419",
+      "version": "921",
+      "repository": "rashevskyv/DBIPatcher",
+      "ref": "921",
+      "asset_sha256": "567c6ba222b392a48d23ea801d81a02c1f3db02eb04626552fc9596ee84f9749",
+      "evidence": [],
+      "redistribution": "blocked-rights-unresolved",
+      "source_correspondence": "pending",
+      "notes": "README de DBIPatcher declara MIT; falta archivo de licencia y alcance sobre traducción binaria."
     }
   ],
-  "notes": "GitHub metadata is a preliminary signal only; version-specific license, bundled dependencies and corresponding source must be checked. DBIPatcher README claims MIT for translator, not DBI executable."
+  "embedded": [
+    {
+      "id": "hbl",
+      "parent_id": "atmosphere",
+      "version": "2.4.5",
+      "repository": "switchbrew/nx-hbloader",
+      "ref": "v2.4.5",
+      "evidence": [
+        {
+          "path": "LICENSE.md",
+          "blob_sha1": "a25f02b5b932d8c8b80c2429fe2273d7979a1684",
+          "copy": "stable/licenses/a25f02b5b932d8c8b80c2429fe2273d7979a1684.txt",
+          "license": "ISC"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar copyright y revisar dependencias."
+    },
+    {
+      "id": "hbmenu",
+      "parent_id": "atmosphere",
+      "version": "3.6.1",
+      "repository": "switchbrew/nx-hbmenu",
+      "ref": "v3.6.1",
+      "evidence": [
+        {
+          "path": "LICENSE.md",
+          "blob_sha1": "a5704f43635bba0a0c7aef00fd2fbc484293f70e",
+          "copy": "stable/licenses/a5704f43635bba0a0c7aef00fd2fbc484293f70e.txt",
+          "license": "ISC"
+        }
+      ],
+      "redistribution": "pending-compliance",
+      "source_correspondence": "pending",
+      "notes": "Conservar copyright y revisar dependencias."
+    }
+  ],
+  "localized": {
+    "repository": "CTCaer/hekate",
+    "source_commit": "8e1392df4569ac501a115867056b13c361429e9e",
+    "reference": "LopezTutoriales/Hekate-ESP e3b4fbdab79d4ee57d9eff6325d19958c1b41107",
+    "license": "GPL-2.0",
+    "source_kit": "CI artifact with corresponding source, patches, and build instructions",
+    "status": "pending-dependency-review-and-hardware-validation"
+  }
 }
