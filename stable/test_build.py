@@ -116,5 +116,26 @@ class StableBuildTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         install(root, asset, data, {})
 
+    def test_zip_selected_exact_switch_variant(self):
+        stream = io.BytesIO()
+        switch = b"\x00" * 16 + b"NRO0" + b"switch"
+        switch2 = b"\x00" * 16 + b"NRO0" + b"switch2"
+        with zipfile.ZipFile(stream, "w") as archive:
+            archive.writestr("switch/sphaira/sphaira.nro", switch)
+            archive.writestr("nx2/switch/sphaira/sphaira.nro", switch2)
+        data = stream.getvalue()
+        asset = {"id":"sphaira","format":"zip-selected","sha256":hashlib.sha256(data).hexdigest(),
+                 "members":[{"path":"switch/sphaira/sphaira.nro",
+                             "destination":"switch/sphaira/sphaira.nro","nro":True,"exact":True}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            install(root, asset, data, {})
+            self.assertEqual((root / "switch/sphaira/sphaira.nro").read_bytes(), switch)
+            self.assertFalse((root / "nx2").exists())
+        asset["members"][0]["exact"] = False
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(ValueError):
+                install(Path(tmp), asset, data, {})
+
 if __name__ == "__main__":
     unittest.main()

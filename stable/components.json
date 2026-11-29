@@ -424,12 +424,18 @@
       "source": "NaGaa95/sphaira",
       "url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.1/sphaira.zip",
       "sha256": "776eed26cfc46545e07ab04379761eec787dbad1fecde09321cc35ff9dbfc9df",
-      "format": "zip-member",
+      "format": "zip-selected",
       "redistribution": "pending",
-      "member": "sphaira.nro",
-      "destination": "switch/sphaira/sphaira.nro",
       "translation": "native-es-available",
-      "license": "GPL-3.0"
+      "license": "GPL-3.0",
+      "members": [
+        {
+          "path": "switch/sphaira/sphaira.nro",
+          "destination": "switch/sphaira/sphaira.nro",
+          "nro": true,
+          "exact": true
+        }
+      ]
     },
     {
       "id": "edizon-se",
@@ -437,12 +443,18 @@
       "source": "tomvita/EdiZon-SE",
       "url": "https://github.com/tomvita/EdiZon-SE/releases/download/3.8.37a/edizon.zip",
       "sha256": "6558c51561f685c53c7673a618465d1aa17df33b77eeabf819ab8d2cf10cbced",
-      "format": "zip-member",
+      "format": "zip-selected",
       "redistribution": "pending",
-      "member": "EdiZon.nro",
-      "destination": "switch/EdiZon/EdiZon.nro",
       "translation": "pending",
-      "license": "GPL-2.0"
+      "license": "GPL-2.0",
+      "members": [
+        {
+          "path": "switch/edizon/EdiZon.nro",
+          "destination": "switch/EdiZon/EdiZon.nro",
+          "nro": true,
+          "exact": true
+        }
+      ]
     },
     {
       "id": "sys-clk",
@@ -456,17 +468,20 @@
         {
           "path": "switch/sys-clk-manager.nro",
           "destination": "switch/sys-clk-manager.nro",
-          "nro": true
+          "nro": true,
+          "exact": true
         },
         {
           "path": "switch/.overlays/sys-clk-overlay.ovl",
           "destination": "switch/.overlays/sys-clk-overlay.ovl",
-          "nro": true
+          "nro": true,
+          "exact": true
         },
         {
           "path": "atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
           "destination": "atmosphere/contents/00FF0000636C6BFF/exefs.nsp",
-          "nro": false
+          "nro": false,
+          "exact": true
         }
       ],
       "translation": "pending",

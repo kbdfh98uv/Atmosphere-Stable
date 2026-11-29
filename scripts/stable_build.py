@@ -60,7 +60,7 @@ def install(root, asset, data, seen):
             for spec in asset["members"]:
                 wanted = safe_path(spec["path"]).as_posix().casefold()
                 matches = [item for path, item in index.items()
-                           if path == wanted or path.endswith("/" + wanted)]
+                           if path == wanted or (not spec.get("exact", False) and path.endswith("/" + wanted))]
                 if len(matches) != 1:
                     raise ValueError(f"{asset['id']}: miembro ausente o ambiguo: {wanted}")
                 item = matches[0]
