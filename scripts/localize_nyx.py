@@ -30,9 +30,13 @@ def translate(source):
         changes.append((path, text.encode("utf-8")))
     # The backup/restore dispatch depends on the visible label in upstream.
     by_name = {path.name: data for path, data in changes}
-    caption = b'SYMBOL_UPLOAD"  Copia eMMC"'
-    if caption not in by_name["gui_tools.c"] or b'strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), ' + caption not in by_name["gui_emmc_tools.c"]:
-        raise ValueError("El boton de copia eMMC y su comparacion deben coincidir")
+    backup = b'SYMBOL_UPLOAD"  Copia eMMC"'
+    restore = b'SYMBOL_DOWNLOAD"  Restaurar eMMC"'
+    for caption in (backup, restore):
+        if caption not in by_name["gui_tools.c"] or b'strcmp(action_label, ' + caption not in by_name["gui_emmc_tools.c"]:
+            raise ValueError("La etiqueta eMMC y su comparacion deben coincidir")
+    if b'else\n\t\treturn LV_RES_OK;' not in by_name["gui_emmc_tools.c"]:
+        raise ValueError("El selector eMMC debe rechazar acciones desconocidas")
     for path, data in changes:
         path.write_bytes(data)
     print(f"Nyx: {sum(len(i['replacements']) + sum(r['count'] for r in i.get('counted_replacements', [])) for i in manifest['files'])} sustituciones en {len(changes)} archivos")

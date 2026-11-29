@@ -166,6 +166,41 @@
           "old": "static const char * mbox_btn_map[] = { \"\\222Save\", \"\\222Cancel\", \"\" };",
           "new": "static const char * mbox_btn_map[] = { \"\\222Guardar\", \"\\222Cancelar\", \"\" };",
           "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Battery Check#\\n\\n\"\n\t\t\t\"#FFDD00 Battery is not enough to carry on#\\n\"\n\t\t\t\"#FFDD00 with selected operation!#\\n\\n\"\n\t\t\t\"Charge to at least #C7EA46 3650 mV#, and try again!\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Comprobacion de bateria#\\n\\n\"\n\t\t\t\"#FFDD00 Bateria insuficiente para realizar#\\n\"\n\t\t\t\"#FFDD00 la operacion seleccionada!#\\n\\n\"\n\t\t\t\"Carga hasta al menos #C7EA46 3650 mV# y vuelve a intentarlo!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 SD Card Issues Warning#\\n\\n\"\n\t\t\"#FFDD00 The SD Card is initialized in 1-bit mode!#\\n\"\n\t\t\"#FFDD00 This might mean detached or broken connector!#\\n\\n\"\n\t\t\"You might want to check\\n#C7EA46 Console Info# -> #C7EA46 microSD#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Aviso de problemas con la SD#\\n\\n\"\n\t\t\"#FFDD00 SD iniciada en modo de 1 bit!#\\n\"\n\t\t\"#FFDD00 El conector puede estar suelto o roto!#\\n\\n\"\n\t\t\"Consulta\\n#C7EA46 Info. consola# -> #C7EA46 microSD#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 eMMC Issues Warning#\\n\\n\"\n\t\t\t\"#FFDD00 Your eMMC is initialized in a slower mode!#\\n\"\n\t\t\t\"#FFDD00 This might mean hardware issues!#\\n\\n\"\n\t\t\t\"You might want to check\\n#C7EA46 Console Info# -> #C7EA46 eMMC#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Aviso de problemas con eMMC#\\n\\n\"\n\t\t\t\"#FFDD00 La eMMC se inicio en modo lento!#\\n\"\n\t\t\t\"#FFDD00 Puede indicar problemas de hardware!#\\n\\n\"\n\t\t\t\"Consulta\\n#C7EA46 Info. consola# -> #C7EA46 eMMC#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Warning#\\n\\n\"\n\t\t\"#FFDD00 Your real DRAM ID does not match your RAM!#\\n\"\n\t\t\"#FFDD00 Density and rank differ!#\\n\\n\"\n\t\t\"#FFDD00 Choosing to boot that way will cause #\\n\"\n\t\t\"#FFDD00 performance degradation or even crashes.#\\n\\n\"\n\t\t\"Do you really want to boot via OFW method?#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Advertencia#\\n\\n\"\n\t\t\"#FFDD00 El ID de DRAM no coincide con la RAM!#\\n\"\n\t\t\"#FFDD00 Densidad y rango diferentes!#\\n\\n\"\n\t\t\"#FFDD00 Arrancar asi puede causar #\\n\"\n\t\t\"#FFDD00 menor rendimiento o incluso fallos.#\\n\\n\"\n\t\t\"Quieres arrancar mediante el metodo OFW?#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_error,\n\t\t\t\t\"#FFDD00 No main boot entries found...#\\n\"\n\t\t\t\t\"Check that #96FF00 bootloader/hekate_ipl.ini# has boot entries\\n\"\n\t\t\t\t\"or use #C7EA46 More configs# button for more boot entries.\");",
+          "new": "lv_label_set_static_text(label_error,\n\t\t\t\t\"#FFDD00 No hay entradas de arranque principales...#\\n\"\n\t\t\t\t\"Comprueba que #96FF00 bootloader/hekate_ipl.ini# tenga entradas\\n\"\n\t\t\t\t\"o pulsa #C7EA46 Otras config.# para ver mas entradas.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_error,\n\t\t\t\t\"#FFDD00 No .ini or boot entries found...#\\n\"\n\t\t\t\t\"Check that a .ini file exists in #96FF00 bootloader/ini/#\\n\"\n\t\t\t\t\"and that it contains at least one entry.\");",
+          "new": "lv_label_set_static_text(label_error,\n\t\t\t\t\"#FFDD00 No hay archivos .ini o entradas...#\\n\"\n\t\t\t\t\"Comprueba que exista un .ini en #96FF00 bootloader/ini/#\\n\"\n\t\t\t\t\"y que contenga al menos una entrada.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Main configuration#\\n\\n\"\n\t\t\t\"You changed the configuration!\\n\\n\"\n\t\t\t\"Do you want to save it?\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuracion principal#\\n\\n\"\n\t\t\t\"Has cambiado la configuracion!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "count": 1
         }
       ]
     },
@@ -281,6 +316,61 @@
         {
           "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_COPY\" Fix Archive Bit (All folders)\", NULL);",
           "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_COPY\" Reparar bit archivo (todas las carpetas)\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_tip,\n\t\t\t\t\"Note: To end it, #C7EA46 safely eject# from inside the OS.\\n\"\n\t\t\t\t\"       #FFDD00 DO NOT remove the cable!#\");",
+          "new": "lv_label_set_static_text(lbl_tip,\n\t\t\t\t\"Nota: Para terminar, #C7EA46 expulsa de forma segura# desde el SO.\\n\"\n\t\t\t\t\"       #FFDD00 NO retires el cable!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_tip,\n\t\t\t\t\"Note: To end it, #C7EA46 safely eject# from inside the OS.\\n\"\n\t\t\t\t\"       #FFDD00 If it's not mounted, you might need to remove the cable!#\");",
+          "new": "lv_label_set_static_text(lbl_tip,\n\t\t\t\t\"Nota: Para terminar, #C7EA46 expulsa de forma segura# desde el SO.\\n\"\n\t\t\t\t\"       #FFDD00 Si no esta montado, puede ser necesario retirar el cable!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_tip,\n\t\t\t\"Note: To end it, #C7EA46 safely eject# from inside the OS\\n\"\n\t\t\t\"       or by removing the cable!#\");",
+          "new": "lv_label_set_static_text(lbl_tip,\n\t\t\t\"Nota: Para terminar, #C7EA46 expulsa de forma segura# desde el SO\\n\"\n\t\t\t\"       o retira el cable!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to mount the SD Card to a PC/Phone.\\n\"\n\t\t\"#C7EA46 All operating systems are supported. Access is# #FF8000 Read/Write.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite montar la SD en un PC o telefono.\\n\"\n\t\t\"#C7EA46 Compatible con todos los SO. Acceso de# #FF8000 lectura/escritura.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to mount the eMMC/emuMMC.\\n\"\n\t\t\"#C7EA46 Default access is# #FF8000 read-only.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite montar la eMMC/emuMMC.\\n\"\n\t\t\"#C7EA46 Acceso por defecto de# #FF8000 solo lectura.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Plug-in the Joy-Con and convert the device\\n\"\n\t\t\"into a gamepad for PC or Phone.\\n\"\n\t\t\"#C7EA46 Needs both Joy-Con in order to function.#\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Conecta los Joy-Con para usar la consola\\n\"\n\t\t\"como mando para PC o telefono.\\n\"\n\t\t\"#C7EA46 Requiere ambos Joy-Con para funcionar.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FFDD00 Warning: Only run this if you really have issues!#\\n\\n\"\n\t\t\"Press #FF8000 POWER# to Continue.\\nPress #FF8000 VOL# to abort.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FFDD00 Aviso: Usa esto solo si tienes problemas reales!#\\n\\n\"\n\t\t\"Pulsa #FF8000 POWER# para continuar.\\nPulsa #FF8000 VOL# para cancelar.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to backup eMMC/emuMMC partitions individually\\n\"\n\t\t\"or as a whole raw image to the SD card.\\n\"\n\t\t\"#C7EA46 Supports SD cards from# #FF8000 4GB# #C7EA46 and up. #\"\n\t\t\"#FF8000 FAT32# #C7EA46 and ##FF8000 exFAT##C7EA46 .#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite copiar las particiones eMMC/emuMMC por separado\\n\"\n\t\t\"o como una imagen completa en la SD.\\n\"\n\t\t\"#C7EA46 Compatible con SD desde# #FF8000 4GB# #C7EA46 en adelante. #\"\n\t\t\"#FF8000 FAT32# #C7EA46 y ##FF8000 exFAT##C7EA46 .#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to restore eMMC/emuMMC partitions individually\\n\"\n\t\t\"or as a whole raw image from the SD card.\\n\"\n\t\t\"#C7EA46 Supports SD cards from# #FF8000 4GB# #C7EA46 and up. #\"\n\t\t\"#FF8000 FAT32# #C7EA46 and ##FF8000 exFAT##C7EA46 .#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite restaurar particiones eMMC/emuMMC por separado\\n\"\n\t\t\"o como imagen completa desde la SD.\\n\"\n\t\t\"#C7EA46 Compatible con SD desde# #FF8000 4GB# #C7EA46 en adelante. #\"\n\t\t\"#FF8000 FAT32# #C7EA46 y ##FF8000 exFAT##C7EA46 .#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Allows you to partition the SD Card for using it with #C7EA46 emuMMC#,\\n\"\n\t\t\"#C7EA46 Android# and #C7EA46 Linux#. You can also flash Linux and Android.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Permite particionar la SD para #C7EA46 emuMMC#,\\n\"\n\t\t\"#C7EA46 Android# y #C7EA46 Linux#. Tambien permite instalar ambos.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Allows you to calibrate the touchscreen module.\\n\"\n\t\t\"#FF8000 This can fix any issues with touchscreen in Nyx and HOS.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite calibrar la pantalla tactil.\\n\"\n\t\t\"#FF8000 Puede solucionar problemas tactiles en Nyx y HOS.#\");",
           "count": 1
         }
       ]
@@ -517,6 +607,51 @@
           "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_HOME\" Nyx Settings\", _action_win_nyx_options_close);",
           "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_HOME\" Ajustes de Nyx\", _action_win_nyx_options_close);",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_test,\n\t\t\"Lorem ipsum dolor sit amet, consectetur adipisicing elit, \"\n\t\t\"sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\");",
+          "new": "lv_label_set_static_text(lbl_test,\n\t\t\"Texto de ejemplo para comprobar los colores, \"\n\t\t\"el contraste y la legibilidad de la interfaz.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"Enter #C7EA46 Date# and #C7EA46 Time# for Nyx\\n\"\n\t\t\t\t\t\t   \"Used in all file operations and menu.\\n\"\n\t\t\t\t\t\t   \"This doesn't alter the actual HW clock!\");",
+          "new": "lv_mbox_set_text(mbox, \"Introduce #C7EA46 Fecha# y #C7EA46 Hora# para Nyx\\n\"\n\t\t\t\t\t\t   \"Se usan en operaciones de archivos y menus.\\n\"\n\t\t\t\t\t\t   \"No altera el reloj fisico!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Nyx configuration#\\n\\n\"\n\t\t\t\"You changed the configuration!\\n\\n\"\n\t\t\t\"Do you want to save it?\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuracion de Nyx#\\n\\n\"\n\t\t\t\"Has cambiado la configuracion!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Select what screen to show on Nyx boot.\\n\"\n\t\t\"#FF8000 All Configs:# #C7EA46 Combines More configs into Launch empty slots.#\\n\"\n\t\t\"#FF8000 Launch / More Configs:# #C7EA46 Uses the classic divided view.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Elige la pantalla que mostrara Nyx al iniciar.\\n\"\n\t\t\"#FF8000 Todas:# #C7EA46 Combina Otras config. con espacios libres de Iniciar.#\\n\"\n\t\t\"#FF8000 Iniciar / Otras config.:# #C7EA46 Usa la vista dividida clasica.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Sets the boot entries per line to 5. (Default is 4)\\n\"\n\t\t\"#C7EA46 This allows a total of 10 boot entries to be shown in Launch#\\n\"\n\t\t\"#C7EA46 and More Configs sections.#\\n\\n\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Muestra 5 entradas por fila (4 por defecto).\\n\"\n\t\t\"#C7EA46 Permite mostrar 10 entradas en las secciones#\\n\"\n\t\t\"#C7EA46 Iniciar y Otras config.#\\n\\n\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2, \"Set the type of data verification done for backup and restore.\\n\"\n\t\t\"Can be canceled without losing the backup/restore.\\n\");",
+          "new": "lv_label_set_static_text(label_txt2, \"Elige la verificacion de datos para copias y restauraciones.\\n\"\n\t\t\"Puede cancelarse sin perder la copia o restauracion.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Change clock offset manually.\\n\"\n\t\t\"#C7EA46 The entered Date and Time will be converted to an offset#\\n\"\n\t\t\"#C7EA46 automatically. This will be also used for FatFS operations.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Cambia manualmente el desfase del reloj.\\n\"\n\t\t\"#C7EA46 La fecha y hora se convierten en un desfase#\\n\"\n\t\t\"#C7EA46 automaticamente. Se usa tambien en operaciones FatFS.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Set how long to show bootlogo when autoboot is enabled.\\n\"\n\t\t\"#C7EA46 You can press# #FF8000 VOL-# #C7EA46 during that time to enter hekate's menu.#\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Duracion del logo cuando el inicio automatico esta activo.\\n\"\n\t\t\"#C7EA46 Pulsa# #FF8000 VOL-# #C7EA46 durante ese tiempo para entrar en Hekate.#\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"When Shutdown is used from HOS, the device wakes up after\\n\"\n\t\t\"15s. Enable this to automatically power off on the next\\npayload injection.\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Al apagar desde HOS, la consola se activa tras\\n\"\n\t\t\"15 s. Activa esto para apagarla al inyectar el siguiente\\npayload.\");",
+          "count": 1
         }
       ]
     },
@@ -617,8 +752,8 @@
           "count": 1
         },
         {
-          "old": "if (strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), SYMBOL_UPLOAD\"  Backup eMMC\"))",
-          "new": "if (strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), SYMBOL_UPLOAD\"  Copia eMMC\"))",
+          "old": "emmc_btn_ctxt.restore = false;\n\tif (strcmp(lv_label_get_text(lv_obj_get_child(btn, NULL)), SYMBOL_UPLOAD\"  Backup eMMC\"))\n\t\temmc_btn_ctxt.restore = true;",
+          "new": "const char *action_label = lv_label_get_text(lv_obj_get_child(btn, NULL));\n\tif (!action_label)\n\t\treturn LV_RES_OK;\n\tif (!strcmp(action_label, SYMBOL_UPLOAD\"  Copia eMMC\"))\n\t\temmc_btn_ctxt.restore = false;\n\telse if (!strcmp(action_label, SYMBOL_DOWNLOAD\"  Restaurar eMMC\"))\n\t\temmc_btn_ctxt.restore = true;\n\telse\n\t\treturn LV_RES_OK;",
           "count": 1
         }
       ]
@@ -703,6 +838,21 @@
         {
           "old": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_EDIT\"  emuMMC Manage\", NULL);",
           "new": "lv_obj_t *win = nyx_create_standard_window(SYMBOL_EDIT\"  Gestion de emuMMC\", NULL);",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"Welcome to #C7EA46 emuMMC# creation tool!\\n\\n\"\n\t\t\"Please choose what type of emuMMC you want to create.\\n\"\n\t\t\"#FF8000 SD File# is saved as files in the FAT partition.\\n\"\n\t\t\"#FF8000 SD Partition# is saved as raw image in an available partition.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"Herramienta de creacion de #C7EA46 emuMMC#!\\n\\n\"\n\t\t\"Elige el tipo de emuMMC que quieres crear.\\n\"\n\t\t\"#FF8000 Archivo SD# se guarda en archivos de la particion FAT.\\n\"\n\t\t\"#FF8000 Particion SD# se guarda como imagen en una particion libre.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"Welcome to #C7EA46 emuMMC# migration tool!\\n\\n\"\n\t\t\"Please choose what type of migration you want to do.\\n\"\n\t\t\"Anything that was not found will have the button disabled.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"Herramienta de migracion de #C7EA46 emuMMC#!\\n\\n\"\n\t\t\"Elige el tipo de migracion.\\n\"\n\t\t\"Las opciones no disponibles tendran el boton desactivado.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Choose between images created in the emuMMC folder\\n\"\n\t\t\"or in SD card partitions. You can have at most 3 partition\\n\"\n\t\t\"based and countless file based.\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Elige entre imagenes creadas en la carpeta emuMMC\\n\"\n\t\t\"o en particiones de la SD. Hasta 3 emuMMC basadas en\\n\"\n\t\t\"particiones y multiples basadas en archivos.\");",
           "count": 1
         }
       ]
