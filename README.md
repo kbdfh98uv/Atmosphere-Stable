@@ -51,3 +51,5 @@ Cada ensamblado genera `STABLE-INVENTORY.json` para comprobar posteriormente los
 ## Integración conjunta de desarrollo
 
 La opción `--hekate-bin` exige el SHA-256 correspondiente, Nyx localizado y `--experimental-boot`. Solo modifica el directorio temporal nuevo; sustituye conjuntamente `payload.bin` y `bootloader/update.bin` para que las dos copias de Hekate coincidan. El límite de tamaño es el mismo que en CI. El perfil por defecto conserva las versiones oficiales. El CI integra ambos binarios ASCII de la misma ejecución en `tools`, comprueba los hashes, recursos y servicios desactivados y publica únicamente el inventario, no la SD ni los binarios adicionales. No incluye el prototipo de acentos. No se considera un paquete validado en hardware ni se recomienda instalarlo sobre una SD existente.
+
+Fase 19: [variante conjunta acentuada experimental](stable/PHASE-19.md), separada de los perfiles oficiales y ASCII. No probada en hardware.

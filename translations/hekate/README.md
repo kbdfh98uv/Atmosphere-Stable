@@ -7,3 +7,5 @@ El CI compila el cargador con la imagen devkitARM fijada y comprueba los límite
 ## Kit de validación conjunto
 
 El nuevo trabajo experimental-kit depende de las comprobaciones, la compilación de Hekate y la integración de Nyx. Verifica hashes y reconstruye los árboles de fuentes correspondientes a partir del commit fijado y los scripts de localización. Comprueba que el parche publicado se puede revertir sobre cada árbol, y empaqueta los binarios, fuentes, parches, licencias e instrucciones sin archivos binarios de terceros adicionales. No sustituye un payload oficial ni publica una release.
+
+La variante experimental con caracteres españoles de un byte se describe en [fase 19](../../stable/PHASE-19.md).

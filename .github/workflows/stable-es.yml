@@ -279,3 +279,70 @@ jobs:
         run: |
           docker run --rm -v "$PWD/font-source:/src" -w /src devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5 bash -lc 'export DEVKITPRO=/opt/devkitpro DEVKITARM=/opt/devkitpro/devkitARM; export PATH="$DEVKITARM/bin:$PATH"; make -C nyx -j2'
           test -s font-source/output/nyx.bin
+  accented-integration:
+    needs: [test, combined-integration, nyx-font-experiment]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: CTCaer/hekate
+          ref: 8e1392df4569ac501a115867056b13c361429e9e
+          path: accented-source
+      - name: Aplicar las dos localizaciones experimentales
+        run: |
+          python3 scripts/localize_hekate.py accented-source
+          python3 scripts/experiment_hekate_font.py accented-source
+          python3 scripts/localize_nyx.py accented-source
+          python3 scripts/experiment_nyx_font.py accented-source
+          git -C accented-source add -N .
+          git -C accented-source diff --check
+      - name: Probar renderizador Hekate real en memoria
+        run: |
+          for sign in signed unsigned; do
+            cc -std=gnu99 -fno-builtin -f$sign-char -fsanitize=address,undefined -Istable/host-gfx -Iaccented-source/bootloader/gfx accented-source/bootloader/gfx/gfx.c stable/test_hekate_glyphs.c -o "${RUNNER_TEMP}/hekate-$sign"
+            "${RUNNER_TEMP}/hekate-$sign"
+          done
+      - name: Guardar fuentes correspondientes antes de compilar
+        run: |
+          mkdir -p accented-kit
+          git -C accented-source diff > accented-kit/localization.patch
+          tar --exclude=.git -czf accented-kit/source.tar.gz -C accented-source .
+          cp accented-source/LICENSE accented-kit/LICENSE
+          printf '%s\n' '8e1392df4569ac501a115867056b13c361429e9e' > accented-kit/source-commit.txt
+          printf '%s\n' "$GITHUB_SHA" > accented-kit/distribution-commit.txt
+          printf '%s\n' 'devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5' > accented-kit/toolchain-image.txt
+          cp stable/PHASE-19.md accented-kit/README.md
+      - name: Compilar Hekate y Nyx acentuados
+        run: |
+          docker run --rm -v "$PWD/accented-source:/src" -w /src devkitpro/devkitarm@sha256:116afba8df8453961de2936ffab20dd441edf4d682856c1ec8b0e53d7ed0bbf5 bash -lc 'set -e; export DEVKITPRO=/opt/devkitpro DEVKITARM=/opt/devkitpro/devkitARM; export PATH="$DEVKITARM/bin:$PATH"; make -j2; make -C nyx -j2'
+          test -s accented-source/output/hekate.bin
+          test -s accented-source/output/hekate_unc.bin
+          test -s accented-source/output/nyx.bin
+          test "$(wc -c < accented-source/output/hekate.bin)" -le 126296
+          test "$(wc -c < accented-source/output/hekate_unc.bin)" -le 140288
+          test "$(wc -c < accented-source/output/nyx.bin)" -le 8388608
+          wc -c accented-source/output/{hekate,hekate_unc,nyx}.bin
+          cp accented-source/output/hekate.bin accented-kit/hekate-es-accented.bin
+          cp accented-source/output/nyx.bin accented-kit/nyx-es-accented.bin
+      - name: Integración y verificación SHA-256
+        run: |
+          h=$(sha256sum accented-kit/hekate-es-accented.bin | cut -d ' ' -f 1)
+          n=$(sha256sum accented-kit/nyx-es-accented.bin | cut -d ' ' -f 1)
+          stage="${RUNNER_TEMP}/stable-accented"
+          python3 scripts/stable_build.py --profile tools --experimental-boot --hekate-bin accented-kit/hekate-es-accented.bin --hekate-sha256 "$h" --nyx-bin accented-kit/nyx-es-accented.bin --nyx-sha256 "$n" --output "$stage"
+          cmp "$stage/payload.bin" "$stage/bootloader/update.bin"
+          cmp "$stage/payload.bin" accented-kit/hekate-es-accented.bin
+          cmp "$stage/bootloader/sys/nyx.bin" accented-kit/nyx-es-accented.bin
+          test -s "$stage/bootloader/sys/res.pak"
+          test ! -e "$stage/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
+          test ! -e "$stage/atmosphere/contents/420000000007E51A/flags/boot2.flag"
+          python3 scripts/stable_inventory.py "$stage"
+          cp "$stage/STABLE-INVENTORY.json" accented-kit/
+          (cd accented-kit && sha256sum *.bin source.tar.gz localization.patch STABLE-INVENTORY.json > SHA256SUMS && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hekate-nyx-es-accented-validation
+          path: accented-kit/
+          if-no-files-found: error

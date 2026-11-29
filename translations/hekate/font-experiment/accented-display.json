@@ -1,0 +1,121 @@
+{
+  "source_commit": "8e1392df4569ac501a115867056b13c361429e9e",
+  "glyphs": {
+    "á": 242,
+    "é": 243,
+    "í": 244,
+    "ó": 245,
+    "ú": 246,
+    "ü": 247,
+    "ñ": 248,
+    "¡": 249,
+    "¿": 250
+  },
+  "files": [
+    {
+      "path": "bootloader/main.c",
+      "rules": [
+        {
+          "old": "WPRINTF(\"Falta la biblioteca LP0 (suspension)!\\n\");",
+          "new": "WPRINTF(\"Falta la biblioteca LP0 (suspensi\\365n)!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTFARGS(\"Excepcion de Hekate (LR %08X):\\n\", *excp_lr);",
+          "new": "WPRINTFARGS(\"Excepci\\365n de Hekate (LR %08X):\\n\", *excp_lr);",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"Fallo critico del kernel L4T!\\n\");",
+          "new": "WPRINTF(\"Fallo cr\\364tico del kernel L4T!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "WPRINTF(\"Fallo critico de HOS!\\n\");",
+          "new": "WPRINTF(\"Fallo cr\\364tico de HOS!\\n\");",
+          "count": 1
+        },
+        {
+          "old": "MDEF_HANDLER(\"Bateria\", print_battery_info),",
+          "new": "MDEF_HANDLER(\"Bater\\364a\", print_battery_info),",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/frontend/fe_tools.c",
+      "rules": [
+        {
+          "old": "WPRINTF(\"El RCM de esta consola esta parcheado y la\\nfuncion se desactiva para evitar DANOS!\\n\");",
+          "new": "WPRINTF(\"El RCM de esta consola est\\362 parcheado y la\\nfuncion se desactiva para evitar inutilizar la consola!\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "bootloader/frontend/fe_info.c",
+      "rules": [
+        {
+          "old": "gfx_puts(\"Leyendo informacion del volumen FAT...\\n\\n\");",
+          "new": "gfx_puts(\"Leyendo informaci\\365n del volumen FAT...\\n\\n\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%kMedidor de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%kMedidor de bater\\364a:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Voltaje min. alcanzado:    %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje m\\364n. alcanzado:    %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Voltaje max. alcanzado:    %4d mV\\n\", value);",
+          "new": "gfx_printf(\"Voltaje m\\362x. alcanzado:    %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Temperatura bateria:    %d.%d oC\\n\", value / 10,",
+          "new": "gfx_printf(\"Temperatura bater\\364a:    %d.%d oC\\n\", value / 10,",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%k\\n\\nInfo. cargador de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%k\\n\\nInfo. cargador de bater\\364a:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Limite corriente entrada:  %4d mA\\n\", value);",
+          "new": "gfx_printf(\"L\\364mite corriente entrada:  %4d mA\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Limite voltaje sistema: %4d mV\\n\", value);",
+          "new": "gfx_printf(\"L\\364mite voltaje sistema: %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Limite corriente carga: %4d mA\\n\", value);",
+          "new": "gfx_printf(\"L\\364mite corriente carga: %4d mA\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Limite voltaje carga: %4d mV\\n\", value);",
+          "new": "gfx_printf(\"L\\364mite voltaje carga: %4d mV\\n\", value);",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"Carga rapida\\n\");",
+          "new": "gfx_printf(\"Carga r\\362pida\\n\");",
+          "count": 1
+        },
+        {
+          "old": "gfx_printf(\"%k\\n\\nRegistros medidor de bateria:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "new": "gfx_printf(\"%k\\n\\nRegistros medidor de bater\\364a:\\n%k\", TXT_CLR_CYAN_L, TXT_CLR_DEFAULT);",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
