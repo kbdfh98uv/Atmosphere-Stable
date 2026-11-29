@@ -1,0 +1,337 @@
+{
+  "source_commit": "8e1392df4569ac501a115867056b13c361429e9e",
+  "encoding": "nyx-private-byte",
+  "glyphs": {
+    "á": 242,
+    "é": 243,
+    "í": 244,
+    "ó": 245,
+    "ú": 246,
+    "ü": 247,
+    "ñ": 248,
+    "¡": 249,
+    "¿": 250
+  },
+  "files": [
+    {
+      "path": "nyx/nyx_gui/frontend/gui.c",
+      "rules": [
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Hekate#\\n\\n#96FF00 Configuracion guardada en la SD!#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Configuraci\\365n de Hekate#\\n\\n#96FF00 Configuraci\\365n guardada en la SD!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Hekate#\\n\\n#FFDD00 Error al guardar la configuracion#\\n#FFDD00 en la SD!#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Configuraci\\365n de Hekate#\\n\\n#FFDD00 Error al guardar la configuraci\\365n#\\n#FFDD00 en la SD!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Comprobacion de bateria#\\n\\n\"\n\t\t\t\"#FFDD00 Bateria insuficiente para realizar#\\n\"\n\t\t\t\"#FFDD00 la operacion seleccionada!#\\n\\n\"\n\t\t\t\"Carga hasta al menos #C7EA46 3650 mV# y vuelve a intentarlo!\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Comprobaci\\365n de bater\\364a#\\n\\n\"\n\t\t\t\"#FFDD00 Bater\\364a insuficiente para realizar#\\n\"\n\t\t\t\"#FFDD00 la operaci\\365n seleccionada!#\\n\\n\"\n\t\t\t\"Carga hasta al menos #C7EA46 3650 mV# y vuelve a intentarlo!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Advertencia#\\n\\n\"\n\t\t\"#FFDD00 El ID de DRAM no coincide con la RAM!#\\n\"\n\t\t\"#FFDD00 Densidad y rango diferentes!#\\n\\n\"\n\t\t\"#FFDD00 Arrancar asi puede causar #\\n\"\n\t\t\"#FFDD00 menor rendimiento o incluso fallos.#\\n\\n\"\n\t\t\"Quieres arrancar mediante el metodo OFW?#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Advertencia#\\n\\n\"\n\t\t\"#FFDD00 El ID de DRAM no coincide con la RAM!#\\n\"\n\t\t\"#FFDD00 Densidad y rango diferentes!#\\n\\n\"\n\t\t\"#FFDD00 Arrancar asi puede causar #\\n\"\n\t\t\"#FFDD00 menor rendimiento o incluso fallos.#\\n\\n\"\n\t\t\"Quieres arrancar mediante el m\\363todo OFW?#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuracion principal#\\n\\n\"\n\t\t\t\"Has cambiado la configuracion!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuraci\\365n principal#\\n\\n\"\n\t\t\t\"Has cambiado la configuraci\\365n!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_tools.c",
+      "rules": [
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Almacenamiento USB#\\n\\n#FFFF00 emuMMC activa no basada en particion!#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Almacenamiento USB#\\n\\n#FFFF00 emuMMC activa no basada en partici\\365n!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#C7EA46 Calibracion de pantalla finalizada!\");",
+          "new": "lv_mbox_set_text(mbox, \"#C7EA46 Calibraci\\365n de pantalla finalizada!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite montar la SD en un PC o telefono.\\n\"\n\t\t\"#C7EA46 Compatible con todos los SO. Acceso de# #FF8000 lectura/escritura.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite montar la SD en un PC o tel\\363fono.\\n\"\n\t\t\"#C7EA46 Compatible con todos los SO. Acceso de# #FF8000 lectura/escritura.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Conecta los Joy-Con para usar la consola\\n\"\n\t\t\"como mando para PC o telefono.\\n\"\n\t\t\"#C7EA46 Requiere ambos Joy-Con para funcionar.#\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Conecta los Joy-Con para usar la consola\\n\"\n\t\t\"como mando para PC o tel\\363fono.\\n\"\n\t\t\"#C7EA46 Requiere ambos Joy-Con para funcionar.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Permite particionar la SD para #C7EA46 emuMMC#,\\n\"\n\t\t\"#C7EA46 Android# y #C7EA46 Linux#. Tambien permite instalar ambos.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Permite particionar la SD para #C7EA46 emuMMC#,\\n\"\n\t\t\"#C7EA46 Android# y #C7EA46 Linux#. Tambi\\363n permite instalar ambos.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite calibrar la pantalla tactil.\\n\"\n\t\t\"#FF8000 Puede solucionar problemas tactiles en Nyx y HOS.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Permite calibrar la pantalla t\\362ctil.\\n\"\n\t\t\"#FF8000 Puede solucionar problemas t\\362ctiles en Nyx y HOS.#\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_info.c",
+      "rules": [
+        {
+          "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"Rev. producto:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Vel. bus max.:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Area mejorada:\\n\"\n\t\t\"Cache escritura:\\n\\n\"\n\t\t\"Mantenimiento:\\n\"\n\t\t\"Vida estimada:\\n\"\n\t\t\"Reserva usada:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF CID:#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"Rev. producto:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/a\\370o:\\n\\n\"\n\t\t\"#00DDFF Ext CSD:#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Vel. bus m\\362x.:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Area mejorada:\\n\"\n\t\t\"Cach\\363 escritura:\\n\\n\"\n\t\t\"Mantenimiento:\\n\"\n\t\t\"Vida estimada:\\n\"\n\t\t\"Reserva usada:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/ano:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "new": "lv_label_set_text(lb_desc,\n\t\t\"#00DDFF Card ID#\\n\"\n\t\t\"ID fabricante:\\n\"\n\t\t\"Modelo:\\n\"\n\t\t\"OEM ID:\\n\"\n\t\t\"HW rev:\\n\"\n\t\t\"FW rev:\\n\"\n\t\t\"S/N:\\n\"\n\t\t\"Mes/a\\370o:\\n\\n\"\n\t\t\"Max Power:\\n\"\n\t\t\"Initial bus:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Datos de tarjeta#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Capacidad:\\n\"\n\t\t\"Capacidad (LBA):\\n\"\n\t\t\"Ancho bus:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Vel. bus max.:\\n\"\n\t\t\"Clase velocidad:\\n\"\n\t\t\"Clases UHS:\\n\"\n\t\t\"Prot. escritura:\\n\"\n\t\t\"Info fabricante:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Datos de tarjeta#\\n\"\n\t\t\"Clases CMD:\\n\"\n\t\t\"Capacidad:\\n\"\n\t\t\"Capacidad (LBA):\\n\"\n\t\t\"Ancho bus:\\n\"\n\t\t\"Vel. actual:\\n\"\n\t\t\"Vel. bus m\\362x.:\\n\"\n\t\t\"Clase velocidad:\\n\"\n\t\t\"Clases UHS:\\n\"\n\t\t\"Prot. escritura:\\n\"\n\t\t\"Info fabricante:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF Medidor de bateria:#\\n\"\n\t\t\"Capacidad actual:\\n\"\n\t\t\"Capacidad total:\\n\"\n\t\t\"Capacidad nominal:\\n\"\n\t\t\"Corriente actual:\\n\"\n\t\t\"Corriente media:\\n\"\n\t\t\"Voltaje actual:\\n\"\n\t\t\"Voltaje circuito abierto:\\n\"\n\t\t\"Voltaje min. alcanzado:\\n\"\n\t\t\"Voltaje max. alcanzado:\\n\"\n\t\t\"Voltaje de descarga:\\n\"\n\t\t\"Temp. bateria:\\n\\n\"\n\t\t\"#00DDFF Info del PMIC:#\\n\"\n\t\t\"PMIC principal:\\n\\n\"\n\t\t\"CPU/GPU PMIC:\\n\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc,\n\t\t\"#00DDFF Medidor de bater\\364a:#\\n\"\n\t\t\"Capacidad actual:\\n\"\n\t\t\"Capacidad total:\\n\"\n\t\t\"Capacidad nominal:\\n\"\n\t\t\"Corriente actual:\\n\"\n\t\t\"Corriente media:\\n\"\n\t\t\"Voltaje actual:\\n\"\n\t\t\"Voltaje circuito abierto:\\n\"\n\t\t\"Voltaje m\\364n. alcanzado:\\n\"\n\t\t\"Voltaje m\\362x. alcanzado:\\n\"\n\t\t\"Voltaje de descarga:\\n\"\n\t\t\"Temp. bater\\364a:\\n\\n\"\n\t\t\"#00DDFF Info del PMIC:#\\n\"\n\t\t\"PMIC principal:\\n\\n\"\n\t\t\"CPU/GPU PMIC:\\n\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Info del cargador:#\\n\"\n\t\t\"Limite corriente entrada:\\n\"\n\t\t\"Limite voltaje sistema:\\n\"\n\t\t\"Limite corriente carga:\\n\"\n\t\t\"Limite voltaje carga:\\n\"\n\t\t\"Estado de carga:\\n\"\n\t\t\"Estado temperatura:\\n\\n\"\n\t\t\"#00DDFF Info USB-PD:#\\n\"\n\t\t\"Estado conexion:\\n\"\n\t\t\"Limite potencia entrada:\\n\"\n\t\t\"Perfiles USB-PD:\"\n\t);",
+          "new": "lv_label_set_static_text(lb_desc2,\n\t\t\"#00DDFF Info del cargador:#\\n\"\n\t\t\"L\\364mite corriente entrada:\\n\"\n\t\t\"L\\364mite voltaje sistema:\\n\"\n\t\t\"L\\364mite corriente carga:\\n\"\n\t\t\"L\\364mite voltaje carga:\\n\"\n\t\t\"Estado de carga:\\n\"\n\t\t\"Estado temperatura:\\n\\n\"\n\t\t\"#00DDFF Info USB-PD:#\\n\"\n\t\t\"Estado conexi\\365n:\\n\"\n\t\t\"L\\364mite potencia entrada:\\n\"\n\t\t\"Perfiles USB-PD:\"\n\t);",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt5,\n\t\t\"Consulta info de eMMC o microSD y sus particiones.\\n\"\n\t\t\"Tambien puedes medir la velocidad de lectura.\");",
+          "new": "lv_label_set_static_text(label_txt5,\n\t\t\"Consulta info de eMMC o microSD y sus particiones.\\n\"\n\t\t\"Tambi\\363n puedes medir la velocidad de lectura.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt6,\n\t\t\"Consulta informacion de la bateria y su cargador.\\n\"\n\t\t\"Tambien puedes extraer los registros del cargador.\\n\");",
+          "new": "lv_label_set_static_text(label_txt6,\n\t\t\"Consulta informaci\\365n de la bater\\364a y su cargador.\\n\"\n\t\t\"Tambi\\363n puedes extraer los registros del cargador.\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_options.c",
+      "rules": [
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Nyx#\\n\\n#96FF00 Configuracion guardada en la SD!#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Configuraci\\365n de Nyx#\\n\\n#96FF00 Configuraci\\365n guardada en la SD!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Configuracion de Nyx#\\n\\n#FFDD00 Error al guardar la configuracion#\\n#FFDD00 en la SD!#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Configuraci\\365n de Nyx#\\n\\n#FFDD00 Error al guardar la configuraci\\365n#\\n#FFDD00 en la SD!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"Introduce #C7EA46 Fecha# y #C7EA46 Hora# para Nyx\\n\"\n\t\t\t\t\t\t   \"Se usan en operaciones de archivos y menus.\\n\"\n\t\t\t\t\t\t   \"No altera el reloj fisico!\");",
+          "new": "lv_mbox_set_text(mbox, \"Introduce #C7EA46 Fecha# y #C7EA46 Hora# para Nyx\\n\"\n\t\t\t\t\t\t   \"Se usan en operaciones de archivos y menus.\\n\"\n\t\t\t\t\t\t   \"No altera el reloj f\\364sico!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuracion de Nyx#\\n\\n\"\n\t\t\t\"Has cambiado la configuracion!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FF8000 Configuraci\\365n de Nyx#\\n\\n\"\n\t\t\t\"Has cambiado la configuraci\\365n!\\n\\n\"\n\t\t\t\"Quieres guardarla?\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2, \"Elige la verificacion de datos para copias y restauraciones.\\n\"\n\t\t\"Puede cancelarse sin perder la copia o restauracion.\\n\");",
+          "new": "lv_label_set_static_text(label_txt2, \"Elige la verificaci\\365n de datos para copias y restauraciones.\\n\"\n\t\t\"Puede cancelarse sin perder la copia o restauraci\\365n.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Cambia manualmente el desfase del reloj.\\n\"\n\t\t\"#C7EA46 La fecha y hora se convierten en un desfase#\\n\"\n\t\t\"#C7EA46 automaticamente. Se usa tambien en operaciones FatFS.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Cambia manualmente el desfase del reloj.\\n\"\n\t\t\"#C7EA46 La fecha y hora se convierten en un desfase#\\n\"\n\t\t\"#C7EA46 autom\\362ticamente. Se usa tambi\\363n en operaciones FatFS.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Duracion del logo cuando el inicio automatico esta activo.\\n\"\n\t\t\"#C7EA46 Pulsa# #FF8000 VOL-# #C7EA46 durante ese tiempo para entrar en Hekate.#\\n\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Duraci\\365n del logo cuando el inicio autom\\362tico esta activo.\\n\"\n\t\t\"#C7EA46 Pulsa# #FF8000 VOL-# #C7EA46 durante ese tiempo para entrar en Hekate.#\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/fe_emmc_tools.c",
+      "rules": [
+        {
+          "old": "lv_label_set_text(gui->label_info, \"#FFDD00 Restauracion cancelada!#\");",
+          "new": "lv_label_set_text(gui->label_info, \"#FFDD00 Restauraci\\365n cancelada!#\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/fe_emummc_tools.c",
+      "rules": [
+        {
+          "old": "lv_mbox_set_text(mbox, \"#C7EA46 Generacion de claves BIS#\");",
+          "new": "lv_mbox_set_text(mbox, \"#C7EA46 Generaci\\365n de claves BIS#\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_emmc_tools.c",
+      "rules": [
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite respaldar las particiones fisicas BOOT.\\n\"\n\t\t\t\"Contienen BCT, claves y varios package1.\\n\"\n\t\t\t\"#FF8000 Se usan junto con la copia RAW GPP.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite respaldar las particiones f\\364sicas BOOT.\\n\"\n\t\t\t\"Contienen BCT, claves y varios package1.\\n\"\n\t\t\t\"#FF8000 Se usan junto con la copia RAW GPP.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite restaurar las particiones fisicas BOOT.\\n\"\n\t\t\t\"Contienen BCT, claves y varios package1.\\n\"\n\t\t\t\"#FF8000 Se usan junto con la restauracion RAW GPP.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite restaurar las particiones f\\364sicas BOOT.\\n\"\n\t\t\t\"Contienen BCT, claves y varios package1.\\n\"\n\t\t\t\"#FF8000 Se usan junto con la restauraci\\365n RAW GPP.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite respaldar la particion fisica GPP.\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 Se usa junto con las copias BOOT0/1.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite respaldar la partici\\365n f\\364sica GPP.\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 Se usa junto con las copias BOOT0/1.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite restaurar la particion fisica GPP.\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 Se usa junto con la restauracion BOOT0/1.#\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\t\"Permite restaurar la partici\\365n f\\364sica GPP.\\n\"\n\t\t\t\"Contiene CAL0, varios package2, SYSTEM, USER, etc.\\n\"\n\t\t\t\"#FF8000 Se usa junto con la restauraci\\365n BOOT0/1.#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Permite respaldar la particion USER de RAW GPP.\\n\"\n\t\t\t\"#FF8000 Esta copia es incompleta.#\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\t\"Permite respaldar la partici\\365n USER de RAW GPP.\\n\"\n\t\t\t\"#FF8000 Esta copia es incompleta.#\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_emummc_tools.c",
+      "rules": [
+        {
+          "old": "lv_label_set_static_text(label_txt, \"Info y seleccion emuMMC\");",
+          "new": "lv_label_set_static_text(label_txt, \"Info y selecci\\365n emuMMC\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"Herramienta de creacion de #C7EA46 emuMMC#!\\n\\n\"\n\t\t\"Elige el tipo de emuMMC que quieres crear.\\n\"\n\t\t\"#FF8000 Archivo SD# se guarda en archivos de la particion FAT.\\n\"\n\t\t\"#FF8000 Particion SD# se guarda como imagen en una particion libre.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"Herramienta de creaci\\365n de #C7EA46 emuMMC#!\\n\\n\"\n\t\t\"Elige el tipo de emuMMC que quieres crear.\\n\"\n\t\t\"#FF8000 Archivo SD# se guarda en archivos de la partici\\365n FAT.\\n\"\n\t\t\"#FF8000 Partici\\365n SD# se guarda como imagen en una partici\\365n libre.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"Herramienta de migracion de #C7EA46 emuMMC#!\\n\\n\"\n\t\t\"Elige el tipo de migracion.\\n\"\n\t\t\"Las opciones no disponibles tendran el boton desactivado.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"Herramienta de migraci\\365n de #C7EA46 emuMMC#!\\n\\n\"\n\t\t\"Elige el tipo de migraci\\365n.\\n\"\n\t\t\"Las opciones no disponibles tendran el boton desactivado.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt2,\n\t\t\"Elige entre imagenes creadas en la carpeta emuMMC\\n\"\n\t\t\"o en particiones de la SD. Hasta 3 emuMMC basadas en\\n\"\n\t\t\"particiones y multiples basadas en archivos.\");",
+          "new": "lv_label_set_static_text(label_txt2,\n\t\t\"Elige entre im\\362genes creadas en la carpeta emuMMC\\n\"\n\t\t\"o en particiones de la SD. Hasta 3 emuMMC basadas en\\n\"\n\t\t\"particiones y m\\366ltiples basadas en archivos.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Configuracion de emuMMC#\\n\\n\"\n\t\t\"#96FF00 La configuracion de emuMMC#\\n#96FF00 se guardo en la SD!#\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\"#FF8000 Configuraci\\365n de emuMMC#\\n\\n\"\n\t\t\"#96FF00 La configuraci\\365n de emuMMC#\\n#96FF00 se guardo en la SD!#\");",
+          "count": 2
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Permite crear una emuMMC en #C7EA46 archivos SD# o #C7EA46 particion SD#\\n\"\n\t\t\"desde eMMC o una copia de eMMC.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Permite crear una emuMMC en #C7EA46 archivos SD# o #C7EA46 partici\\365n SD#\\n\"\n\t\t\"desde eMMC o una copia de eMMC.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_txt4,\n\t\t\"Migra una copia a #C7EA46 emuMMC en archivos SD# o repara una\\n#C7EA46 emuMMC en particion SD# existente.\\n\");",
+          "new": "lv_label_set_static_text(label_txt4,\n\t\t\"Migra una copia a #C7EA46 emuMMC en archivos SD# o repara una\\n#C7EA46 emuMMC en partici\\365n SD# existente.\\n\");",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "path": "nyx/nyx_gui/frontend/gui_tools_partition_manager.c",
+      "rules": [
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encuentran archivos de instalacion!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encuentran archivos de instalaci\\365n!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro la particion!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# No se encontro la partici\\365n!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Imagen mayor que la particion!\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Error:# Imagen mayor que la partici\\365n!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Formateando particion FAT32...\");",
+          "new": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Formateando partici\\365n FAT32...\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Archivos restaurados, pero la operacion fallo!\");",
+          "new": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Archivos restaurados, pero la operaci\\365n fallo!\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_extra, \"#FFDD00 Para formatear la particion USER,#\\n#FFDD00 se necesitan las claves BIS!#\");",
+          "new": "lv_label_set_text(lbl_extra, \"#FFDD00 Para formatear la partici\\365n USER,#\\n#FFDD00 se necesitan las claves BIS!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Formateando particion USER...\");",
+          "new": "lv_label_set_text(lbl_status, \"#00DDFF Estado:# Formateando partici\\365n USER...\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox, \"#FF8000 Reparar MBR hibrido#\");",
+          "new": "lv_mbox_set_text(mbox, \"#FF8000 Reparar MBR h\\364brido#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#96FF00 Aviso:# MBR hibrido no requiere cambios!#\");",
+          "new": "lv_label_set_text(lbl_status, \"#96FF00 Aviso:# MBR h\\364brido no requiere cambios!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#96FF00 Nuevo MBR hibrido escrito correctamente!#\");",
+          "new": "lv_label_set_text(lbl_status, \"#96FF00 Nuevo MBR h\\364brido escrito correctamente!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status, \"#FFDD00 Aviso: Reparacion de MBR cancelada!#\");",
+          "new": "lv_label_set_text(lbl_status, \"#FFDD00 Aviso: Reparaci\\365n de MBR cancelada!#\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status,\n\t\t\"Instalara #C7EA46 Kernel#, #C7EA46 DTB# y #C7EA46 Recovery# si existen.\\n\"\n\t\t\"Estos archivos se borraran si la instalacion termina bien.\\n\"\n\t\t\"Quieres continuar?\");",
+          "new": "lv_label_set_text(lbl_status,\n\t\t\"Instalara #C7EA46 Kernel#, #C7EA46 DTB# y #C7EA46 Recovery# si existen.\\n\"\n\t\t\"Estos archivos se borraran si la instalaci\\365n termina bien.\\n\"\n\t\t\"Quieres continuar?\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_text(lbl_status,\n\t\t\"Elige un esquema de particiones:\\n\\n\"\n\t\t\"#C7EA46 Dinamico:# Android 13+ (preferido)\\n\"\n\t\t\"#C7EA46 Clasico:# Android 11\\n\");",
+          "new": "lv_label_set_text(lbl_status,\n\t\t\"Elige un esquema de particiones:\\n\\n\"\n\t\t\"#C7EA46 Din\\362mico:# Android 13+ (preferido)\\n\"\n\t\t\"#C7EA46 Cl\\362sico:# Android 11\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_mbox_set_text(mbox,\n\t\t\t\"#FFDD00 No se puede respaldar la SD automaticamente!#\\n\"\n\t\t\t\"#FFDD00 Tambien se borraran las demas particiones!#\\n\\n\"\n\t\t\t\"Se te pedira respaldar los archivos mediante UMS.\");",
+          "new": "lv_mbox_set_text(mbox,\n\t\t\t\"#FFDD00 No se puede respaldar la SD autom\\362ticamente!#\\n\"\n\t\t\t\"#FFDD00 Tambi\\363n se borraran las demas particiones!#\\n\\n\"\n\t\t\t\"Se te pedira respaldar los archivos mediante UMS.\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Solo se pueden respaldar hasta #C7EA46 1.2GB#. Si hay mas, se pedira una copia manual en el paso siguiente.\\n\"\n\t\t\t\"Nota 2: Redimensionar emuMMC formatea USER. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "new": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Solo se pueden respaldar hasta #C7EA46 1.2GB#. Si hay m\\362s, se pedira una copia manual en el paso siguiente.\\n\"\n\t\t\t\"Nota 2: Redimensionar emuMMC formatea USER. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Las particiones que sigan a las seleccionadas se eliminan de la tabla.\\n\"\n\t\t\t\"Nota 2: Se formatea la particion USER de HOS. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "new": "lv_label_set_static_text(lbl_notes,\n\t\t\t\"Nota 1: Las particiones que sigan a las seleccionadas se eliminan de la tabla.\\n\"\n\t\t\t\"Nota 2: Se formatea la partici\\365n USER de HOS. Puedes transferir las partidas con un gestor de guardados.\\n\"\n\t\t\t\"Nota 3: #C7EA46 Instalar Linux# e #C7EA46 Instalar Android# escriben los archivos si hay particiones e instaladores adecuados.\\n\");",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

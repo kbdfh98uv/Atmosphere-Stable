@@ -1,6 +1,8 @@
 """Opt-in font experiment, applied only after the regular Nyx translation."""
 import argparse
 import hashlib
+import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,27 +28,37 @@ def patch(source):
         if txt.count(old) != 1:
             raise ValueError(f"Unexpected initialization: {base}")
         txt = txt.replace(old, old + f"\n    es_font_extend(&{base}, &{ext});")
-    # Only change existing translated diagnostic labels; do not use these
-    # byte values as a keyboard or button-map control prefix.
-    info = source / "nyx/nyx_gui/frontend/gui_info.c"
-    labels = info.read_text(encoding="utf-8")
-    edits = [
-        ("Mes/ano:", r"Mes/a\370o:", 2),
-        ("Medidor de bateria:", r"Medidor de bater\364a:", 1),
-        ("Temp. bateria:", r"Temp. bater\364a:", 1),
-        ("Vel. bus max.:", r"Vel. bus m\362x.:", 2),
-        ("Limite corriente entrada:", r"L\364mite corriente entrada:", 1),
-        ("Estado conexion:", r"Estado conexi\365n:", 1),
-    ]
-    for old, new, expected in edits:
-        if labels.count(old) != expected:
-            raise ValueError(f"Unexpected diagnostic label count: {old} ({labels.count(old)})")
-        labels = labels.replace(old, new)
+    # Apply only exact reviewed display calls after the ASCII localization.
+    manifest = json.loads((HERE / "accented-display.json").read_text(encoding="utf-8"))
+    changes = []
+    total = 0
+    literal = r'"(?:\\.|[^"\\])*"'
+    escapes = r'\\(?:[0-7]{3}|x[0-9A-Fa-f]+|.)'
+    for item in manifest["files"]:
+        path = source / item["path"]
+        labels = path.read_text(encoding="utf-8")
+        for rule in item["rules"]:
+            old, new, expected = rule["old"], rule["new"], rule["count"]
+            if not re.match(r'^lv_(?:label_set_(?:static_)?text|mbox_set_text)\(', old):
+                raise ValueError("Not a display call")
+            if re.sub(literal, '""', old) != re.sub(literal, '""', new):
+                raise ValueError("Nonliteral syntax changed")
+            old_escapes = re.findall(escapes, old)
+            new_escapes = [e for e in re.findall(escapes, new)
+                           if not re.fullmatch(r'\\(?:36[2-7]|37[0-2])', e)]
+            if old_escapes != new_escapes:
+                raise ValueError("Original escape changed")
+            if labels.count(old) != expected:
+                raise ValueError(f"Unexpected display count: {old[:80]} ({labels.count(old)})")
+            labels = labels.replace(old, new)
+            total += expected
+        changes.append((path, labels))
     builtin.write_text(txt, encoding="utf-8")
-    info.write_text(labels, encoding="utf-8")
+    for path, labels in changes:
+        path.write_text(labels, encoding="utf-8")
     for name in ("es_glyph_compose.h", "es_font_extension.h"):
         (builtin.parent / name).write_bytes((HERE / name).read_bytes())
-    print("Font experiment: 9 glyphs, 3 font pages; only diagnostic labels enabled.")
+    print(f"Font experiment: 9 glyphs, 3 font pages; {total} display calls accented.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
