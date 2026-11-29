@@ -13,7 +13,12 @@ for asset in manifest["tools_assets"]:
         data = response.read(64 * 1024 * 1024 + 1)
     if len(data) > 64 * 1024 * 1024 or hashlib.sha256(data).hexdigest() != asset["sha256"]:
         raise ValueError(f"Invalid digest: {asset['id']}")
-    print("ARCHIVE", asset["id"])
+    print("ASSET", asset["id"])
+    if asset["format"] == "file":
+        if Path(asset["destination"]).suffix.casefold() == ".nro" and data[16:20] != b"NRO0":
+            raise ValueError("Invalid NRO header")
+        print(json.dumps({"path":asset["destination"],"size":len(data),"sha256":asset["sha256"]},ensure_ascii=False))
+        continue
     with zipfile.ZipFile(io.BytesIO(data)) as archive:
         for item in archive.infolist():
             if not item.is_dir():

@@ -171,8 +171,9 @@
     {
       "name": "Tencent Switcher GUI",
       "version": "0.1.2",
-      "review": "prerelease-found-digest-audit-pending",
-      "translation": "pending"
+      "review": "pinned-local-development-prerelease",
+      "translation": "pending",
+      "asset_id": "tencent-switcher"
     },
     {
       "name": "TinWoo",
@@ -532,6 +533,28 @@
       "translation": "pending",
       "redistribution": "blocked-license-not-found",
       "release_asset_id": 316929259,
+      "prerelease": true
+    },
+    {
+      "id": "tencent-switcher",
+      "version": "0.1.2",
+      "source": "CaiMiao/Tencent-switcher-GUI",
+      "url": "https://github.com/CaiMiao/Tencent-switcher-GUI/releases/download/0.1.2/tencent-switcher-gui.zip",
+      "sha256": "56bd1c6e4c3c82e9963e91229ba7dd1ef8d8bd520bed32b46e1f09fe37ec5c42",
+      "format": "zip-selected",
+      "members": [
+        {
+          "path": "tencent-switcher-gui.nro",
+          "destination": "switch/tencent-switcher-gui/tencent-switcher-gui.nro",
+          "nro": true,
+          "exact": true,
+          "sha256": "ff86f03234d5db22ea06f74b5a3a36cbbd6897c3b26b871143ff9eed82bf5ff0"
+        }
+      ],
+      "digest_source": "computed-two-https-downloads-run-46305057114",
+      "release_asset_id": 75315057,
+      "translation": "pending",
+      "redistribution": "blocked-conflicting-license-terms",
       "prerelease": true
     }
   ],

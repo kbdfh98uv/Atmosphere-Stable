@@ -70,6 +70,8 @@ def install(root, asset, data, seen):
                 payload = archive.read(item)
                 if not payload or (spec["nro"] and payload[16:20] != b"NRO0"):
                     raise ValueError("Cabecera de miembro invalida")
+                if "sha256" in spec:
+                    verify(payload, spec["sha256"])
                 write_file(root, spec["destination"], payload, seen)
     elif asset["format"] == "zip-member":
         with zipfile.ZipFile(io.BytesIO(data)) as archive:

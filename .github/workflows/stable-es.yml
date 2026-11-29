@@ -29,6 +29,13 @@ jobs:
         run: python scripts/stable_build.py --profile extras --output "${RUNNER_TEMP}/stable-extras"
       - name: Ensamblar perfil tools experimental
         run: python scripts/stable_build.py --profile tools --output "${RUNNER_TEMP}/stable-tools"
+      - name: Verificar perfil tools con DBI local opcional (no publicar)
+        run: |
+          python scripts/stable_build.py --profile tools --local-dbi --output "${RUNNER_TEMP}/stable-tools-dbi"
+          python scripts/stable_inventory.py "${RUNNER_TEMP}/stable-tools-dbi"
+          test -s "${RUNNER_TEMP}/stable-tools-dbi/switch/DBI/translation.bin"
+          test ! -e "${RUNNER_TEMP}/stable-tools-dbi/atmosphere/contents/00FF0000636C6BFF/flags/boot2.flag"
+          test ! -e "${RUNNER_TEMP}/stable-tools-dbi/atmosphere/contents/420000000007E51A/flags/boot2.flag"
       - name: Verificar servicios desactivados
         run: |
           test -f "${RUNNER_TEMP}/stable-tools/atmosphere/contents/00FF0000636C6BFF/exefs.nsp"
