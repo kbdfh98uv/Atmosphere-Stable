@@ -66,5 +66,29 @@ class StableBuildTests(unittest.TestCase):
             self.assertEqual(text.count("emummc_force_disable=1"), 2)
 
 
+    def test_zip_member(self):
+        payload = b"\x00" * 16 + b"NRO0" + b"sample"
+        asset = {"format": "zip-member", "id": "example", "member": "app.nro",
+                 "destination": "switch/app.nro"}
+        for names, valid in [(["root/app.nro", "flags/boot2.flag"], True),
+                             (["a/app.nro", "b/app.nro"], False),
+                             (["root/unrelated.nro"], False),
+                             (["../bad", "root/app.nro"], False)]:
+            stream = io.BytesIO()
+            with zipfile.ZipFile(stream, "w") as archive:
+                for name in names:
+                    archive.writestr(name, payload)
+            data = stream.getvalue()
+            asset["sha256"] = hashlib.sha256(data).hexdigest()
+            with tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                if valid:
+                    install(root, asset, data, {})
+                    self.assertEqual((root / "switch/app.nro").read_bytes(), payload)
+                    self.assertFalse((root / "flags").exists())
+                else:
+                    with self.assertRaises(ValueError):
+                        install(root, asset, data, {})
+
 if __name__ == "__main__":
     unittest.main()

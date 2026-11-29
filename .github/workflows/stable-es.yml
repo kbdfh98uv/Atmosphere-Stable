@@ -25,6 +25,8 @@ jobs:
         run: python scripts/stable_build.py --profile homebrew --output "${RUNNER_TEMP}/stable-homebrew"
       - name: Ensamblar perfil overlays en español
         run: python scripts/stable_build.py --profile overlays --output "${RUNNER_TEMP}/stable-overlays"
+      - name: Ensamblar perfil extras experimental
+        run: python scripts/stable_build.py --profile extras --output "${RUNNER_TEMP}/stable-extras"
   inventory:
     runs-on: ubuntu-latest
     steps:

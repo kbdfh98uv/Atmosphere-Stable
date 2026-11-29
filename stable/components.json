@@ -59,14 +59,16 @@
     {
       "name": "ovl-sysmodules",
       "version": "2026-10-26",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "ovl-sysmodules"
     },
     {
       "name": "EdiZon Overlay",
       "version": "2026-10-26",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "edizon-overlay"
     },
     {
       "name": "sys-clk",
@@ -77,14 +79,16 @@
     {
       "name": "Status Monitor",
       "version": "2026-11-10",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "status-monitor"
     },
     {
       "name": "Awoo Installer",
       "version": "1.3.6",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "awoo"
     },
     {
       "name": "Checkpoint",
@@ -129,8 +133,9 @@
     {
       "name": "Linkalho",
       "version": "2.0.2",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "linkalho"
     },
     {
       "name": "N-Xplorer",
@@ -167,14 +172,16 @@
     {
       "name": "TinWoo",
       "version": "1.0.28",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "tinwoo"
     },
     {
       "name": "Wiliwili",
       "version": "1.6.0",
-      "review": "pending",
-      "translation": "pending"
+      "review": "pinned-experimental",
+      "translation": "pending",
+      "asset_id": "wiliwili"
     },
     {
       "name": "CommonProblemResolver",
@@ -311,6 +318,99 @@
       "format": "file",
       "destination": "switch/.overlays/ovlmenu.ovl",
       "redistribution": "pending"
+    }
+  ],
+  "extra_assets": [
+    {
+      "id": "ovl-sysmodules",
+      "version": "1.3.2",
+      "source": "zdm65477730/ovl-sysmodules",
+      "url": "https://github.com/zdm65477730/ovl-sysmodules/releases/download/v1.3.2/ovl-sysmodules.zip",
+      "sha256": "66f352f29c731c3736c4ef2d9847d7a69cc106a04d71123d9f0ad0619dde6297",
+      "format": "zip-member",
+      "member": "ovl-sysmodules.ovl",
+      "destination": "switch/.overlays/ovl-sysmodules.ovl",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
+    },
+    {
+      "id": "status-monitor",
+      "version": "1.4.1",
+      "source": "masagrator/Status-Monitor-Overlay",
+      "url": "https://github.com/masagrator/Status-Monitor-Overlay/releases/download/1.4.1/Status-Monitor-Overlay.zip",
+      "sha256": "ed785c5d284d1cc6c743fac92d4a99c9ee5565569e1ec7878ec25e91ed1997c0",
+      "format": "zip-member",
+      "member": "Status-Monitor-Overlay.ovl",
+      "destination": "switch/.overlays/StatusMonitor.ovl",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
+    },
+    {
+      "id": "edizon-overlay",
+      "version": "1.0.8",
+      "source": "zdm65477730/EdiZon-Overlay",
+      "url": "https://github.com/zdm65477730/EdiZon-Overlay/releases/download/v1.0.8/EdiZon.zip",
+      "sha256": "2a0db93c174fcfdb1733fd2a3d727b5d9cfc661c02cb559b4af1cea2df270e22",
+      "format": "zip-member",
+      "member": "EdiZon.ovl",
+      "destination": "switch/.overlays/EdiZon.ovl",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
+    },
+    {
+      "id": "awoo",
+      "version": "1.3.6",
+      "source": "Huntereb/Awoo-Installer",
+      "url": "https://github.com/Huntereb/Awoo-Installer/releases/download/1.3.6/Awoo-Installer.zip",
+      "sha256": "b40c139d1a7eb30bdd2c8b6fe1884f2691dc51a7b73c7c1cbe594bf898f583a3",
+      "format": "zip-member",
+      "member": "Awoo-Installer.nro",
+      "destination": "switch/Awoo-Installer/Awoo-Installer.nro",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
+    },
+    {
+      "id": "tinwoo",
+      "version": "1.0.28",
+      "source": "mrdude2478/Tinwoo-Release",
+      "url": "https://github.com/mrdude2478/Tinwoo-Release/releases/download/1.0.28/Tinwoo-Installer.zip",
+      "sha256": "8678877a9018a5f8b3b2a3db68016b2f890325c974c49c1078a584abe747e576",
+      "format": "zip-member",
+      "member": "Tinwoo.nro",
+      "destination": "switch/tinwoo/Tinwoo.nro",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
+    },
+    {
+      "id": "linkalho",
+      "version": "2.0.2",
+      "source": "impeeza/linkalho",
+      "url": "https://github.com/impeeza/linkalho/releases/download/v2.0.2/linkalho-v2.0.2.zip",
+      "sha256": "79463930b9973c1bf3bb23ef22a2dc5d0fa55daf940b1964dcae67839c749bfa",
+      "format": "zip-member",
+      "member": "linkalho.nro",
+      "destination": "switch/linkalho/linkalho.nro",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
+    },
+    {
+      "id": "wiliwili",
+      "version": "1.6.0",
+      "source": "xfangfang/wiliwili",
+      "url": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-NintendoSwitch.zip",
+      "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
+      "format": "zip-member",
+      "member": "wiliwili.nro",
+      "destination": "switch/wiliwili/wiliwili.nro",
+      "translation": "pending",
+      "redistribution": "pending",
+      "status": "experimental"
     }
   ]
 }

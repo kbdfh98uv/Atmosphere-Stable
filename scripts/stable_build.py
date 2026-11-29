@@ -48,6 +48,24 @@ def install(root, asset, data, seen):
                     raise ValueError("Enlace simbólico no permitido")
                 if not item.is_dir():
                     write_file(root, item.filename, archive.read(item), seen)
+    elif asset["format"] == "zip-member":
+        with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            matches = []
+            for item in archive.infolist():
+                path = safe_path(item.filename)
+                if not item.is_dir() and path.name.casefold() == asset["member"].casefold():
+                    if stat.S_ISLNK(item.external_attr >> 16):
+                        raise ValueError("Enlace simbolico no permitido")
+                    matches.append(item)
+            if len(matches) != 1:
+                raise ValueError(f"{asset['id']}: se esperaba un unico {asset['member']}, encontrados {len(matches)}")
+            item = matches[0]
+            if item.file_size > 64 * 1024 * 1024:
+                raise ValueError("Archivo seleccionado demasiado grande")
+            payload = archive.read(item)
+            if payload[16:20] != b"NRO0":
+                raise ValueError("El archivo seleccionado no es un NRO/OVL")
+            write_file(root, asset["destination"], payload, seen)
     elif asset["format"] == "file":
         write_file(root, asset["destination"], data, seen)
     else:
@@ -100,7 +118,7 @@ def install_localized_nyx(stage, binary, expected):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--profile", choices=("base", "homebrew", "overlays"), default="base")
+    parser.add_argument("--profile", choices=("base", "homebrew", "overlays", "extras"), default="base")
     parser.add_argument("--experimental-boot", action="store_true")
     parser.add_argument("--nyx-bin", type=Path, help="Binario experimental de Nyx generado por CI")
     parser.add_argument("--nyx-sha256", help="SHA-256 esperado, obtenido del CI de confianza")
@@ -118,9 +136,11 @@ def main():
         stage = Path(work) / "sd"
         stage.mkdir()
         seen = {}
-        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile in ("homebrew", "overlays") else [])
-        if args.profile == "overlays":
+        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile in ("homebrew", "overlays", "extras") else [])
+        if args.profile in ("overlays", "extras"):
             assets += manifest["overlay_assets"]
+        if args.profile == "extras":
+            assets += manifest["extra_assets"]
         for asset in assets:
             print(f"Verificando {asset['id']}...", flush=True)
             with urllib.request.urlopen(asset["url"], timeout=90) as response:
@@ -128,7 +148,7 @@ def main():
             if len(data) > 64 * 1024 * 1024:
                 raise ValueError("Descarga excede el límite")
             install(stage, asset, data, seen)
-        if args.profile == "overlays":
+        if args.profile in ("overlays", "extras"):
             configure_overlays(stage, seen)
         if args.experimental_boot:
             configure_boot(stage, seen)

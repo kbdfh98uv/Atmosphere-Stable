@@ -39,3 +39,5 @@ Este comando no instala nada en la consola. No incluye todavía las aplicaciones
 ## Prueba de integración Nyx (desarrollo)
 
 El CI genera un artefacto de Nyx 1.9.5 ES experimental y verifica su integración con los recursos oficiales de Hekate 6.5.5. Las entradas CFW emuMMC, CFW sysMMC y OFW se generan solo con `--experimental-boot`; el arranque automático está desactivado y emuMMC exige una configuración existente. No se crea ni modifica una emuMMC. No se garantiza protección frente a bloqueos. La variante normal no cambia. El binario localizado requiere `--nyx-bin` y `--nyx-sha256` de un CI de confianza. No instalar el resultado como release estable.
+
+El perfil `extras` experimental añade aplicaciones y overlays seleccionados de archivos ZIP verificados. Solo extrae un miembro NRO/OVL identificado por nombre; no importa configuraciones ni banderas de arranque de terceros. La funcionalidad, recursos adicionales, traducciones y licencias de redistribución siguen pendientes de revisión. No se publica como release.
