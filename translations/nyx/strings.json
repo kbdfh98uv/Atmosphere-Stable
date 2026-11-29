@@ -423,7 +423,7 @@
         },
         {
           "old": "s_printf(txt_buf, \"#FF8000 HID Emulation#\\n\\n#C7EA46 Device:# \");",
-          "new": "s_printf(txt_buf, \"#FF8000 HID Emulation#\\n\\n#C7EA46 Equipo:# \");",
+          "new": "s_printf(txt_buf, \"#FF8000 Emulacion HID#\\n\\n#C7EA46 Equipo:# \");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -702,7 +702,7 @@
         },
         {
           "old": "strcat(txt_buf, \"Unknown #FFDD00 Contact me!#\");",
-          "new": "strcat(txt_buf, \"Descon. #FFDD00 Contact me!#\");",
+          "new": "strcat(txt_buf, \"Descon. #FFDD00 Contactame!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -726,7 +726,7 @@
         },
         {
           "old": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Empty!#\");",
-          "new": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Vacio!#\");",
+          "new": "strcpy(txt_buf2, \"#00DDFF Estado avanzado#\\n#FFDD00 Vacio!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -1603,13 +1603,13 @@
         },
         {
           "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\"Partition table:\\n\"\n\t\t\"#C0C0C0 Part 0: Type: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 1: Type: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 2: Type: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 3: Type: %02x, Start: %08x, Size: %08x#\",\n\t\tmbr->partitions[0].type, mbr->partitions[0].start_sct, mbr->partitions[0].size_sct,\n\t\t(mbr_ctx.available & BIT(0)) ? (mbr_ctx.resized_cnt[0] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[1].type, mbr->partitions[1].start_sct, mbr->partitions[1].size_sct,\n\t\t(mbr_ctx.available & BIT(1)) ? (mbr_ctx.resized_cnt[1] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[2].type, mbr->partitions[2].start_sct, mbr->partitions[2].size_sct,\n\t\t(mbr_ctx.available & BIT(2)) ? (mbr_ctx.resized_cnt[2] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[3].type, mbr->partitions[3].start_sct, mbr->partitions[3].size_sct);",
-          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\"Partition table:\\n\"\n\t\t\"#C0C0C0 Part 0: Tipo: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 1: Tipo: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 2: Tipo: %02x, Start: %08x, Size: %08x#\\n\"\n\t\t\"#%s Part 3: Tipo: %02x, Start: %08x, Size: %08x#\",\n\t\tmbr->partitions[0].type, mbr->partitions[0].start_sct, mbr->partitions[0].size_sct,\n\t\t(mbr_ctx.available & BIT(0)) ? (mbr_ctx.resized_cnt[0] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[1].type, mbr->partitions[1].start_sct, mbr->partitions[1].size_sct,\n\t\t(mbr_ctx.available & BIT(1)) ? (mbr_ctx.resized_cnt[1] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[2].type, mbr->partitions[2].start_sct, mbr->partitions[2].size_sct,\n\t\t(mbr_ctx.available & BIT(2)) ? (mbr_ctx.resized_cnt[2] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[3].type, mbr->partitions[3].start_sct, mbr->partitions[3].size_sct);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\"Tabla partic.:\\n\"\n\t\t\"#C0C0C0 Part 0: Tipo: %02x, Ini.: %08x, Tam.: %08x#\\n\"\n\t\t\"#%s Part 1: Tipo: %02x, Ini.: %08x, Tam.: %08x#\\n\"\n\t\t\"#%s Part 2: Tipo: %02x, Ini.: %08x, Tam.: %08x#\\n\"\n\t\t\"#%s Part 3: Tipo: %02x, Ini.: %08x, Tam.: %08x#\",\n\t\tmbr->partitions[0].type, mbr->partitions[0].start_sct, mbr->partitions[0].size_sct,\n\t\t(mbr_ctx.available & BIT(0)) ? (mbr_ctx.resized_cnt[0] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[1].type, mbr->partitions[1].start_sct, mbr->partitions[1].size_sct,\n\t\t(mbr_ctx.available & BIT(1)) ? (mbr_ctx.resized_cnt[1] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[2].type, mbr->partitions[2].start_sct, mbr->partitions[2].size_sct,\n\t\t(mbr_ctx.available & BIT(2)) ? (mbr_ctx.resized_cnt[2] ? \"FFDD00\" : \"C7EA46\") : \"C0C0C0\",\n\t\t mbr->partitions[3].type, mbr->partitions[3].start_sct, mbr->partitions[3].size_sct);",
           "count": 1,
           "kind": "display-buffer"
         },
         {
           "old": "strcat(txt_buf, \"\\n#FF8000 Do you want to partition the SD card?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (You will be asked on how to proceed)#\");",
-          "new": "strcat(txt_buf, \"\\n#FF8000 Quieres particionar la SD?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (You will be asked on how to proceed)#\");",
+          "new": "strcat(txt_buf, \"\\n#FF8000 Quieres particionar la SD?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (Se te preguntara como continuar)#\");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -1986,7 +1986,7 @@
         },
         {
           "old": "s_printf(txt_buf, \"#FF8000 Warning:# Kernel image too big!\\n\");",
-          "new": "s_printf(txt_buf, \"#FF8000 Aviso:# Imagen kernel grande!\\n\");",
+          "new": "s_printf(txt_buf, \"#FF8000 Aviso:# Kernel excede tam.!\\n\");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -2010,7 +2010,7 @@
         },
         {
           "old": "strcat(txt_buf, \"#FF8000 Warning:# Recovery image too big!\\n\");",
-          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Imagen Recovery grande!\\n\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Recovery excede tam.!\\n\");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -2034,7 +2034,7 @@
         },
         {
           "old": "strcat(txt_buf, \"#FF8000 Warning:# DTB image too big!\");",
-          "new": "strcat(txt_buf, \"#FF8000 Aviso:# Imagen DTB grande!\");",
+          "new": "strcat(txt_buf, \"#FF8000 Aviso:# DTB excede tam.!\");",
           "count": 1,
           "kind": "display-buffer"
         },
@@ -2070,19 +2070,19 @@
         },
         {
           "old": "strcat(txt_buf, \"#C7EA46 Your files will be backed up and restored!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
-          "new": "strcat(txt_buf, \"#C7EA46 Se copiaran y restauraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Se copiaran y restauraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Se borrara toda otra particion!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
         {
           "old": "strcat(txt_buf, \"#FFDD00 Your files will be wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
-          "new": "strcat(txt_buf, \"#FFDD00 Se borraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Se borraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Tambien se borraran otras particiones!#\\n\"\n\t\t\t\t\"#FFDD00 Copia tus archivos por UMS!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
         {
           "old": "s_printf(txt_buf, \"#FFDD00 Warning: This will partition the eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
-          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 Tambien se formateara la particion USER!#\");",
           "count": 1,
           "kind": "display-buffer"
         },

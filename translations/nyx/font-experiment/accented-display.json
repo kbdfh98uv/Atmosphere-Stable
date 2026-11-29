@@ -121,6 +121,12 @@
           "new": "s_printf(txt_buf + strlen(txt_buf), \"- Extra\\364do %s.kip1\\n\", kip_name);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"#FF8000 Emulacion HID#\\n\\n#C7EA46 Equipo:# \");",
+          "new": "s_printf(txt_buf, \"#FF8000 Emulaci\\365n HID#\\n\\n#C7EA46 Equipo:# \");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -180,14 +186,20 @@
           "kind": "display-buffer"
         },
         {
-          "old": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Vacio!#\");",
-          "new": "strcpy(txt_buf2, \"#00DDFF Advanced Health Status#\\n#FFDD00 Vac\\364o!#\");",
+          "old": "strcpy(txt_buf2, \"#00DDFF Estado avanzado#\\n#FFDD00 Vacio!#\");",
+          "new": "strcpy(txt_buf2, \"#00DDFF Estado avanzado#\\n#FFDD00 Vac\\364o!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
         {
           "old": "s_printf(txt_buf2 + strlen(txt_buf2), \"\\n#FF8000 %08X:# Vacio\", health_rpt_args[i]);",
           "new": "s_printf(txt_buf2 + strlen(txt_buf2), \"\\n#FF8000 %08X:# Vac\\364o\", health_rpt_args[i]);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Descon. #FFDD00 Contactame!#\");",
+          "new": "strcat(txt_buf, \"Descon. #FFDD00 Cont\\362ctame!#\");",
           "count": 1,
           "kind": "display-buffer"
         }
@@ -414,6 +426,12 @@
           "new": "s_printf(txt_buf, \"#FFDD00 No se encontr\\365 partici\\365n apta!#\\n\\n\");",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"\\n#FF8000 Quieres particionar la SD?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (Se te preguntara como continuar)#\");",
+          "new": "strcat(txt_buf, \"\\n#FF8000 Quieres particionar la SD?#\\n\"\n\t\t\t\t\t\t  \"#FF8000 (Se te preguntar\\362 c\\365mo continuar)#\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -535,20 +553,20 @@
           "kind": "display-buffer"
         },
         {
-          "old": "strcat(txt_buf, \"#C7EA46 Se copiaran y restauraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
-          "new": "strcat(txt_buf, \"#C7EA46 Se copiar\\362n y restaurar\\362n tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be wiped!#\");",
+          "old": "strcat(txt_buf, \"#C7EA46 Se copiaran y restauraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Se borrara toda otra particion!#\");",
+          "new": "strcat(txt_buf, \"#C7EA46 Se copiar\\362n y restaurar\\362n tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Se borrar\\362 toda otra partici\\365n!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
         {
-          "old": "strcat(txt_buf, \"#FFDD00 Se borraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
-          "new": "strcat(txt_buf, \"#FFDD00 Se borrar\\362n tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Any other partition will be also wiped!#\\n\"\n\t\t\t\t\"#FFDD00 Use USB UMS to copy them over!#\");",
+          "old": "strcat(txt_buf, \"#FFDD00 Se borraran tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Tambien se borraran otras particiones!#\\n\"\n\t\t\t\t\"#FFDD00 Copia tus archivos por UMS!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Se borrar\\362n tus archivos!#\\n\"\n\t\t\t\t\"#FFDD00 Tambi\\363n se borrar\\362n otras particiones!#\\n\"\n\t\t\t\t\"#FFDD00 Copia tus archivos por UMS!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
         {
-          "old": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
-          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionar\\362 la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 The USER partition will also be formatted!#\");",
+          "old": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionara la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 Tambien se formateara la particion USER!#\");",
+          "new": "s_printf(txt_buf, \"#FFDD00 Aviso: Se particionar\\362 la eMMC!#\\n\\n\"\n\t\t\t\t\t\t  \"#FFDD00 Tambi\\363n se formatear\\362 la partici\\365n USER!#\");",
           "count": 1,
           "kind": "display-buffer"
         },
