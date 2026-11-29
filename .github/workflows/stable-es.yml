@@ -126,7 +126,7 @@ jobs:
       - name: Comprobar alcance de cambios
         run: |
           git -C hekate-source diff --check
-          test "$(git -C hekate-source diff --name-only | wc -l)" -eq 9
+          python3 -c 'import json,subprocess; expected={x["path"] for x in json.load(open("translations/nyx/strings.json",encoding="utf-8"))["files"]}; actual=set(subprocess.check_output(["git","-C","hekate-source","diff","--name-only"],text=True).splitlines()); assert expected==actual, (sorted(expected-actual),sorted(actual-expected))'
           git -C hekate-source diff --stat
   nyx-build:
     needs: nyx-localization
