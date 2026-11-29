@@ -78,6 +78,17 @@ class LicenseAuditTests(unittest.TestCase):
         r=next(r for r in changed["records"] if r["id"]=="atmosphere")
         r["evidence"]=[e for e in r["evidence"] if e["path"]!="troposphere/daybreak/nanovg/LICENSE"]
         with self.assertRaises(ValueError): validate(manifest,changed)
+    def test_release_asset_snapshot(self):
+        from release_asset_evidence import validate_release_asset_evidence
+        manifest,audit=load()
+        result=validate_release_asset_evidence(manifest,audit)
+        self.assertEqual(result["upstream_asset_digest_snapshot_matches"],20)
+        self.assertEqual(result["upstream_mutable_release_assets"],20)
+        self.assertFalse(result["binary_source_correspondence_verified"])
+        changed=copy.deepcopy(manifest)
+        changed["assets"][0]["sha256"]="0"*64
+        with self.assertRaises(ValueError):
+            validate_release_asset_evidence(changed,audit)
     def test_missing_or_stale_record(self):
         manifest,audit=load()
         changed=copy.deepcopy(audit)

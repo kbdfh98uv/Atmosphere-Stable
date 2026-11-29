@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from release_asset_evidence import validate_release_asset_evidence
 from source_provenance import validate_provenance, selected_dependencies, selected_nested_dependencies
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -50,6 +51,7 @@ def validate(manifest,audit,root=ROOT):
             if actual!=e["blob_sha1"]:
                 raise ValueError("License copy changed: "+e["copy"])
     validate_provenance(audit,root)
+    validate_release_asset_evidence(manifest,audit,root)
     return records
 
 def select_assets(manifest,profile,local_modules=(),local_dbi=False):

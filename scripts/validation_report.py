@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 from source_provenance import summarize
+from release_asset_evidence import validate_release_asset_evidence
 from release_guard import load,validate,blockers,ROOT,select_assets,LOCAL_ONLY,public_profile_plan
 
 PROFILES=("base","homebrew","overlays","extras","tools","tools-dbi","tools-local-all")
@@ -77,6 +78,7 @@ def collect(evidence,commit):
             "public_redistribution_approved":public_approved and not public_pending,
             "public_profile_plans":public_plans,
             "source_provenance":summarize(a),
+            "upstream_release_asset_evidence":validate_release_asset_evidence(m,a),
             "physical_console_validated":state["physical_console_validated"],
             "physical_validation_current_binary":state.get("physical_validation_current_binary",False),
             "localization_complete":state["localization_complete"],
