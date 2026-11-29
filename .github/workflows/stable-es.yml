@@ -8,6 +8,22 @@ on:
 permissions:
   contents: read
 jobs:
+  windows-license-evidence:
+    runs-on: windows-latest
+    steps:
+      - name: Configurar conversión CRLF de Git
+        run: git config --global core.autocrlf true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar evidencias con bytes originales
+        run: |
+          python scripts/release_guard.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python scripts/source_provenance.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m unittest discover -s stable -p 'test_release_guard.py' -v
   test:
     runs-on: ubuntu-latest
     steps:
@@ -423,7 +439,7 @@ jobs:
           path: brand-artifact/
           if-no-files-found: error
   validation-report:
-    needs: [test, combined-integration, accented-integration, experimental-kit, brand-assets, tools-inventory, inventory, tencent-prerelease-audit]
+    needs: [test, combined-integration, accented-integration, experimental-kit, brand-assets, tools-inventory, inventory, tencent-prerelease-audit, windows-license-evidence]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

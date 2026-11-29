@@ -12,3 +12,7 @@ emummc/** linguist-vendored
 # Mark fatfs as vendored
 exosphere/mariko_fatal/source/fatfs/** linguist-vendored
 fusee/program/source/fatfs/** linguist-vendored
+
+# These files are byte-for-byte upstream Git blob evidence, not normal text.
+stable/licenses/** -text
+stable/source-provenance/evidence/** -text

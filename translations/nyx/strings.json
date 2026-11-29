@@ -213,6 +213,18 @@
           "new": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Agradecimientos: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Saludos a: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Paquetes libres y de codigo abierto:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "gfx_printf(\"Press -/+ to close\");",
+          "new": "gfx_printf(\"Pulsa -/+ para cerrar\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "lv_label_set_static_text(label_quick_launch, SYMBOL_EDIT\" Quick Launch\");",
+          "new": "lv_label_set_static_text(label_quick_launch, SYMBOL_EDIT\" Inicio rapido\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },
@@ -460,6 +472,24 @@
         {
           "old": "s_printf(txt_buf + strlen(txt_buf), \"- Extracted %s.kip1\\n\", kip_name);",
           "new": "s_printf(txt_buf + strlen(txt_buf), \"- Extraido %s.kip1\\n\", kip_name);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf, \"\\n\\n#FFDD00 Errors: folder accesses: %d, arc bit fixes: %d!#\\n\"\n\t\t\t\t\t          \"#FFDD00 Filesystem should be checked for errors.#\",\n\t\t\t\t\t          total[2], total[3]);",
+          "new": "s_printf(txt_buf, \"\\n\\n#FFDD00 Errores: carpetas: %d, bits arc: %d!#\\n\"\n\t\t\t\t\t          \"#FFDD00 Filesystem should be checked for errors.#\",\n\t\t\t\t\t          total[2], total[3]);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"Unknown\");",
+          "new": "strcat(txt_buf, \"Descon.\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Unknown pkg1 version!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Descon. pkg1 version!#\");",
           "count": 1,
           "kind": "display-buffer"
         }
@@ -789,6 +819,18 @@
           "new": "s_printf(txt_buf + strlen(txt_buf), \"Descon. (%d)\", value);",
           "count": 1,
           "kind": "display-buffer"
+        },
+        {
+          "old": "lv_label_set_static_text(wafer_txt, (die_x == -1) ? \"Error\" : \"Wafer\");",
+          "new": "lv_label_set_static_text(wafer_txt, (die_x == -1) ? \"Error\" : \"Oblea\");",
+          "count": 1,
+          "kind": "display-only"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf), \"#FFBA00 Idx Name                            Size     Offset    Sectors#\\n\");",
+          "new": "s_printf(txt_buf + strlen(txt_buf), \"#FFBA00 Idx Nombre                          Tam.     Inicio    Sect.#\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
         }
       ]
     },
@@ -1017,6 +1059,18 @@
         {
           "old": "s_printf(txt_buf, \"#FFDD00 Failed to get Lite Gamepad info!#\\n#FFDD00 Error: %d#\", error);",
           "new": "s_printf(txt_buf, \"#FFDD00 Error al leer datos mando Lite!#\\n#FFDD00 Error: %d#\", error);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Saved to: #C7EA46 switchroot/joycon_mac.[bin/ini]#\\n\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/joycon_mac.[bin/ini]#\\n\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Saved to: #C7EA46 switchroot/switch.cal#\\n\\n\");",
+          "new": "s_printf(txt_buf,\n\t\t\t\t\"Dumping to SD card finished!\\n\"\n\t\t\t\t\"Guardado: #C7EA46 switchroot/switch.cal#\\n\\n\");",
           "count": 1,
           "kind": "display-buffer"
         }
@@ -2113,6 +2167,24 @@
         {
           "old": "s_printf(txt_buf + strlen(txt_buf), \"- emuMMC GPT Partition address and size\\n\");",
           "new": "s_printf(txt_buf + strlen(txt_buf), \"- Direccion y tamano de GPT emuMMC\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"Partition 0 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\"Partition 1 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\"Partition 2 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\"Partition 3 - Type: %02x, Start: %08x, Size: %08x\",\n\t\tmbr.partitions[0].type, mbr.partitions[0].start_sct, mbr.partitions[0].size_sct,\n\t\tmbr.partitions[1].type, mbr.partitions[1].start_sct, mbr.partitions[1].size_sct,\n\t\tmbr.partitions[2].type, mbr.partitions[2].start_sct, mbr.partitions[2].size_sct,\n\t\tmbr.partitions[3].type, mbr.partitions[3].start_sct, mbr.partitions[3].size_sct);",
+          "new": "s_printf(txt_buf,\n\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\tmbr.partitions[0].type, mbr.partitions[0].start_sct, mbr.partitions[0].size_sct,\n\t\tmbr.partitions[1].type, mbr.partitions[1].start_sct, mbr.partitions[1].size_sct,\n\t\tmbr.partitions[2].type, mbr.partitions[2].start_sct, mbr.partitions[2].size_sct,\n\t\tmbr.partitions[3].type, mbr.partitions[3].start_sct, mbr.partitions[3].size_sct);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Partition 0 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 1 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 2 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 3 - Type: %02x, Start: %08x, Size: %08x\\n\\n\",\n\t\t\tmbr[0].partitions[0].type, mbr[0].partitions[0].start_sct, mbr[0].partitions[0].size_sct,\n\t\t\tmbr[0].partitions[1].type, mbr[0].partitions[1].start_sct, mbr[0].partitions[1].size_sct,\n\t\t\tmbr[0].partitions[2].type, mbr[0].partitions[2].start_sct, mbr[0].partitions[2].size_sct,\n\t\t\tmbr[0].partitions[3].type, mbr[0].partitions[3].start_sct, mbr[0].partitions[3].size_sct);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\\n\",\n\t\t\tmbr[0].partitions[0].type, mbr[0].partitions[0].start_sct, mbr[0].partitions[0].size_sct,\n\t\t\tmbr[0].partitions[1].type, mbr[0].partitions[1].start_sct, mbr[0].partitions[1].size_sct,\n\t\t\tmbr[0].partitions[2].type, mbr[0].partitions[2].start_sct, mbr[0].partitions[2].size_sct,\n\t\t\tmbr[0].partitions[3].type, mbr[0].partitions[3].start_sct, mbr[0].partitions[3].size_sct);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Partition 0 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 1 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 2 - Type: %02x, Start: %08x, Size: %08x\\n\"\n\t\t\t\"Partition 3 - Type: %02x, Start: %08x, Size: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
           "count": 1,
           "kind": "display-buffer"
         }

@@ -819,6 +819,12 @@
           "new": "EPRINTF(\"\\nError al iniciar HOS!\");",
           "count": 1,
           "kind": "display-only"
+        },
+        {
+          "old": "EPRINTFARGS(\"%s pkg1 on %s!\",\n\t\t\t\t!h_cfg.t210b01 ? \"Mariko\" : \"Erista\", !h_cfg.t210b01 ? \"Erista\" : \"Mariko\");",
+          "new": "EPRINTFARGS(\"pkg1 %s en %s!\",\n\t\t\t\t!h_cfg.t210b01 ? \"Mariko\" : \"Erista\", !h_cfg.t210b01 ? \"Erista\" : \"Mariko\");",
+          "count": 1,
+          "kind": "display-only"
         }
       ]
     },

@@ -52,6 +52,12 @@
           "old": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Agradecimientos: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Saludos a: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Paquetes libres y de codigo abierto:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
           "new": "lv_label_set_static_text(lbl_credits,\n\t\t\"#C7EA46 hekate# (c) 2018,      #C7EA46 naehrwert#, #C7EA46 st4rk#\\n\"\n\t\t\"       (c) 2018-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"#C7EA46 Nyx#    (c) 2019-2026, #C7EA46 CTCaer#\\n\"\n\t\t\"\\n\"\n\t\t\"Agradecimientos: #00CCFF derrek, nedwill, plutoo, #\\n\"\n\t\t\"           #00CCFF shuffle2, smea, thexyz, yellows8 #\\n\"\n\t\t\"\\n\"\n\t\t\"Saludos a: fincs, hexkyz, SciresM,\\n\"\n\t\t\"              Shiny Quagsire, WinterMute\\n\"\n\t\t\"\\n\"\n\t\t\"Paquetes libres y de c\\365digo abierto:                    \\n\" // Label width alignment padding.\n\t\t\" - Littlev Graphics Library,\\n\"\n\t\t\"   Copyright (c) 2016-2018, Gabor Kiss-Vamosi\\n\\n\"\n\t\t\" - FatFs R0.13c,\\n\"\n\t\t\"   Copyright (c) 2006-2018, ChaN\\n\"\n\t\t\"   Copyright (c) 2018-2022, CTCaer\\n\\n\"\n\t\t\" - bcl-1.2.0,\\n\"\n\t\t\"   Copyright (c) 2003-2006, Marcus Geelnard\\n\\n\"\n\t\t\" - blz,\\n\"\n\t\t\"   Copyright (c) 2018, SciresM\\n\\n\"\n\t\t\" - elfload,\\n\"\n\t\t\"   Copyright (c) 2014, Owen Shepherd\\n\"\n\t\t\"   Copyright (c) 2018, M4xw\"\n\t);",
           "count": 1
+        },
+        {
+          "old": "lv_label_set_static_text(label_quick_launch, SYMBOL_EDIT\" Inicio rapido\");",
+          "new": "lv_label_set_static_text(label_quick_launch, SYMBOL_EDIT\" Inicio r\\362pido\");",
+          "count": 1,
+          "kind": "display-call"
         }
       ]
     },
@@ -125,6 +131,12 @@
         {
           "old": "s_printf(txt_buf, \"#FF8000 Emulacion HID#\\n\\n#C7EA46 Equipo:# \");",
           "new": "s_printf(txt_buf, \"#FF8000 Emulaci\\365n HID#\\n\\n#C7EA46 Equipo:# \");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "strcat(txt_buf, \"#FFDD00 Descon. pkg1 version!#\");",
+          "new": "strcat(txt_buf, \"#FFDD00 Descon. pkg1 versi\\365n!#\");",
           "count": 1,
           "kind": "display-buffer"
         }
@@ -573,6 +585,24 @@
         {
           "old": "s_printf(txt_buf + strlen(txt_buf), \"- Direccion y tamano de GPT emuMMC\\n\");",
           "new": "s_printf(txt_buf + strlen(txt_buf), \"- Direcci\\365n y tama\\370o de GPT emuMMC\\n\");",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf,\n\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\tmbr.partitions[0].type, mbr.partitions[0].start_sct, mbr.partitions[0].size_sct,\n\t\tmbr.partitions[1].type, mbr.partitions[1].start_sct, mbr.partitions[1].size_sct,\n\t\tmbr.partitions[2].type, mbr.partitions[2].start_sct, mbr.partitions[2].size_sct,\n\t\tmbr.partitions[3].type, mbr.partitions[3].start_sct, mbr.partitions[3].size_sct);",
+          "new": "s_printf(txt_buf,\n\t\t\"Partici\\365n 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Partici\\365n 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Partici\\365n 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\"Partici\\365n 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\tmbr.partitions[0].type, mbr.partitions[0].start_sct, mbr.partitions[0].size_sct,\n\t\tmbr.partitions[1].type, mbr.partitions[1].start_sct, mbr.partitions[1].size_sct,\n\t\tmbr.partitions[2].type, mbr.partitions[2].start_sct, mbr.partitions[2].size_sct,\n\t\tmbr.partitions[3].type, mbr.partitions[3].start_sct, mbr.partitions[3].size_sct);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\\n\",\n\t\t\tmbr[0].partitions[0].type, mbr[0].partitions[0].start_sct, mbr[0].partitions[0].size_sct,\n\t\t\tmbr[0].partitions[1].type, mbr[0].partitions[1].start_sct, mbr[0].partitions[1].size_sct,\n\t\t\tmbr[0].partitions[2].type, mbr[0].partitions[2].start_sct, mbr[0].partitions[2].size_sct,\n\t\t\tmbr[0].partitions[3].type, mbr[0].partitions[3].start_sct, mbr[0].partitions[3].size_sct);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Partici\\365n 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\\n\",\n\t\t\tmbr[0].partitions[0].type, mbr[0].partitions[0].start_sct, mbr[0].partitions[0].size_sct,\n\t\t\tmbr[0].partitions[1].type, mbr[0].partitions[1].start_sct, mbr[0].partitions[1].size_sct,\n\t\t\tmbr[0].partitions[2].type, mbr[0].partitions[2].start_sct, mbr[0].partitions[2].size_sct,\n\t\t\tmbr[0].partitions[3].type, mbr[0].partitions[3].start_sct, mbr[0].partitions[3].size_sct);",
+          "count": 1,
+          "kind": "display-buffer"
+        },
+        {
+          "old": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Particion 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Particion 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
+          "new": "s_printf(txt_buf + strlen(txt_buf),\n\t\t\t\"Partici\\365n 0 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 1 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 2 - Tipo: %02x, Ini.: %08x, Tam.: %08x\\n\"\n\t\t\t\"Partici\\365n 3 - Tipo: %02x, Ini.: %08x, Tam.: %08x\",\n\t\t\tmbr[1].partitions[0].type, mbr[1].partitions[0].start_sct, mbr[1].partitions[0].size_sct,\n\t\t\tmbr[1].partitions[1].type, mbr[1].partitions[1].start_sct, mbr[1].partitions[1].size_sct,\n\t\t\tmbr[1].partitions[2].type, mbr[1].partitions[2].start_sct, mbr[1].partitions[2].size_sct,\n\t\t\tmbr[1].partitions[3].type, mbr[1].partitions[3].start_sct, mbr[1].partitions[3].size_sct);",
           "count": 1,
           "kind": "display-buffer"
         }
