@@ -21,3 +21,18 @@ jobs:
         run: python -m unittest discover -s stable -p 'test_*.py' -v
       - name: Ensamblar base oficial (verificación SHA-256)
         run: python scripts/stable_build.py --output "${RUNNER_TEMP}/stable-base"
+      - name: Ensamblar perfil homebrew de desarrollo
+        run: python scripts/stable_build.py --profile homebrew --output "${RUNNER_TEMP}/stable-homebrew"
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar referencia sin ejecutar su contenido
+        run: |
+          curl --fail --location --retry 2 --max-time 180 'https://github.com/rumla3434/Atmosphere-Stable/releases/download/1.12.2/AMS1.12.2-Stable-v261112.7z' -o "${RUNNER_TEMP}/reference.7z"
+          command -v 7z
+          python scripts/audit_reference.py "${RUNNER_TEMP}/reference.7z" "${RUNNER_TEMP}/inventory.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reference-inventory
+          path: ${{ runner.temp }}/inventory.json

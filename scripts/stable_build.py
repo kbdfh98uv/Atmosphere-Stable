@@ -55,6 +55,7 @@ def install(root, asset, data, seen):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--profile", choices=("base", "homebrew"), default="base")
     args = parser.parse_args()
     output = args.output.resolve()
     if output.exists():
@@ -65,7 +66,8 @@ def main():
         stage = Path(work) / "sd"
         stage.mkdir()
         seen = {}
-        for asset in manifest["assets"]:
+        assets = manifest["assets"] + (manifest["homebrew_assets"] if args.profile == "homebrew" else [])
+        for asset in assets:
             print(f"Verificando {asset['id']}...", flush=True)
             with urllib.request.urlopen(asset["url"], timeout=90) as response:
                 data = response.read(64 * 1024 * 1024 + 1)
@@ -79,7 +81,7 @@ def main():
         if output.exists():
             raise FileExistsError(output)
         stage.rename(output)
-    print(f"Base oficial verificada: {output}")
+    print(f"Perfil {args.profile} verificado: {output}")
 
 if __name__ == "__main__":
     main()
